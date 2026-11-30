@@ -497,10 +497,12 @@ Item
 
     function startSlideshow()
     {
+        const currentUrl = control.activePixGridItemUrl || _pixViewer.currentPicUrl
         _pixViewer.sourceModel = null
         _pixViewer.model.list.recursive = mainGalleryList.recursive
         _pixViewer.model.list.urls = mainGalleryList.urls
-        _pixViewer.view(0)
+        const currentIndex = _pixViewer.model.getAll().findIndex((item) => String(item.url) === currentUrl)
+        _pixViewer.view(Math.max(currentIndex, 0))
         if (!_pixViewer.active)
             toggleViewer()
         _pixViewer.slideshowActive = true
@@ -508,10 +510,12 @@ Item
 
     function startSlideshowFromModel(galleryList)
     {
+        const currentUrl = control.activePixGridItemUrl || _pixViewer.currentPicUrl
         _pixViewer.sourceModel = null
         _pixViewer.model.list.recursive = galleryList.recursive
         _pixViewer.model.list.urls = galleryList.urls
-        _pixViewer.view(0)
+        const currentIndex = _pixViewer.model.getAll().findIndex((item) => String(item.url) === currentUrl)
+        _pixViewer.view(Math.max(currentIndex, 0))
         if (!_pixViewer.active)
             toggleViewer()
         _pixViewer.slideshowActive = true
