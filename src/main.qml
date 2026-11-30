@@ -55,6 +55,7 @@ Maui.ApplicationWindow
     property bool browserSearchExpanded: false
     property string browserSearchText: ""
     readonly property bool verticallyBiasedLayout: root.height > root.width * 1.15
+    readonly property bool useSplitToolBars: !appView.viewerVisible && !appView.editorVisible && root.height > root.width
     readonly property var previewSizes: ({small: 72,
                                              medium: 90,
                                              large: 120,
@@ -121,7 +122,6 @@ Maui.ApplicationWindow
         Maui.SearchField
         {
             enabled: appView.browserSearchVisible
-            implicitWidth: Math.min(320, Math.max(220, root.width * 0.24))
             placeholderText: browserSearchPlaceholder
 
             Component.onCompleted: text = root.browserSearchText
@@ -423,7 +423,7 @@ Maui.ApplicationWindow
         headBar.visible: !appView.editorVisible && (!fullScreenToolbarAutoHide || fullScreenToolbarOpacity > 0.01)
         headBar.enabled: fullScreenToolbarOpacity > 0.01
         headBar.opacity: fullScreenToolbarOpacity
-        headBar.forceCenterMiddleContent: false
+        headBar.forceCenterMiddleContent: appView.browserSearchVisible && (root.useSplitToolBars || root.browserSearchExpanded)
         headBar.preferredHeight: Maui.Style.rowHeightAlt
         headBar.topPadding: Maui.Style.defaultPadding
         headBar.bottomPadding: Maui.Style.defaultPadding
@@ -432,6 +432,7 @@ Maui.ApplicationWindow
         autoHideHeader: appView.viewerVisible && !root.fullScreen && appView.pixViewer.viewer.imageZooming
         headerMargins: Maui.Style.contentMargins
         footerMargins: Maui.Style.contentMargins
+        floatingFooter: root.useSplitToolBars
 
         Shortcut
         {
@@ -500,6 +501,18 @@ Maui.ApplicationWindow
             onActivated: setPreviousPreviewSize()
         }
 
+        headBar.middleContent: Loader
+        {
+            id: _topSearchFieldLoader
+            active: true
+            visible: appView.browserSearchVisible && (root.useSplitToolBars || root.browserSearchExpanded)
+            Layout.fillWidth: true
+            Layout.maximumWidth: Maui.Style.units.gridUnit * 20
+            Layout.alignment: Qt.AlignHCenter
+            sourceComponent: _browserSearchFieldComponent
+            onLoaded: if (root.browserSearchExpanded) item.forceActiveFocus()
+        }
+
         headBar.leftContent: [
             ToolButton
             {
@@ -515,20 +528,56 @@ Maui.ApplicationWindow
                 topPadding: 10
             },
 
+            Maui.ToolButtonMenu
+            {
+                visible: root.useSplitToolBars
+                icon.name: appView.tagsVisible ? "tag" : appView.collectionsVisible ? "folder" : "view-preview"
+
+                MenuItem
+                {
+                    text: i18n("Gallery")
+                    icon.name: "view-preview"
+                    checkable: true
+                    checked: appView.galleryVisible
+                    onTriggered: showGallery()
+                }
+
+                MenuItem
+                {
+                    text: i18n("Collections")
+                    icon.name: "folder"
+                    checkable: true
+                    checked: appView.collectionsVisible
+                    onTriggered: showCollections()
+                }
+
+                MenuItem
+                {
+                    text: i18n("Tags")
+                    icon.name: "tag"
+                    checkable: true
+                    checked: appView.tagsVisible
+                    onTriggered: showTags()
+                }
+            },
+
             ToolButton
             {
+                visible: !root.useSplitToolBars
                 icon.name: "view-preview"
                 onClicked: showGallery()
             },
 
             ToolButton
             {
+                visible: !root.useSplitToolBars
                 icon.name: "folder"
                 onClicked: showCollections()
             },
 
             ToolButton
             {
+                visible: !root.useSplitToolBars
                 icon.name: "tag"
                 onClicked: showTags()
             }
@@ -544,7 +593,7 @@ Maui.ApplicationWindow
 
             ToolButton
             {
-                visible: !appView.viewerVisible && !appView.editorVisible && appView.currentSlideshowModel
+                visible: !root.useSplitToolBars && !appView.viewerVisible && !appView.editorVisible && appView.currentSlideshowModel
                 icon.name: "media-playback-start"
                 onClicked: startSlideshowForCurrentRoute()
             },
@@ -580,7 +629,7 @@ Maui.ApplicationWindow
 
             ToolButton
             {
-                visible: appView.browserSearchVisible
+                visible: appView.browserSearchVisible && !root.useSplitToolBars
                 icon.name: "edit-find"
                 checkable: true
                 checked: root.browserSearchExpanded
@@ -597,7 +646,7 @@ Maui.ApplicationWindow
             Loader
             {
                 active: true
-                sourceComponent: appView.browserSortVisible
+                sourceComponent: !root.useSplitToolBars && appView.browserSortVisible
                                  ? (appView.tagsGridActive
                                     ? _tagsSortOverflowMenuComponent
                                     : _browserSortOverflowMenuComponent)
@@ -605,7 +654,7 @@ Maui.ApplicationWindow
             }
         ]
 
-        footBar.visible: footerControlsVisible
+        footBar.visible: footerControlsVisible || (root.useSplitToolBars && (appView.browserSortVisible || appView.currentSlideshowModel))
         footBar.preferredHeight: Maui.Style.rowHeightAlt
         footBar.topPadding: Maui.Style.defaultPadding
         footBar.bottomPadding: Maui.Style.defaultPadding
@@ -614,6 +663,42 @@ Maui.ApplicationWindow
         footBar.leftContent: []
 
         footBar.middleContent: [
+            RowLayout
+            {
+                visible: root.useSplitToolBars && appView.browserSortVisible
+                Layout.alignment: Qt.AlignCenter
+                spacing: Maui.Style.space.small
+
+                Label
+                {
+                    text: i18n("Sort")
+                    font.weight: Font.DemiBold
+                    verticalAlignment: Text.AlignVCenter
+                }
+
+                ComboBox
+                {
+                    implicitContentWidthPolicy: ComboBox.WidestText
+                    readonly property var sortKeys: ["title", "modified", "size", "date"]
+                    model: appView.tagsGridActive
+                           ? [i18n("Name (A-Z)"), i18n("Name (Z-A)"), i18n("Date (newest)"), i18n("Date (oldest)")]
+                           : [i18n("Title (A-Z)"), i18n("Title (Z-A)"), i18n("Modified (oldest)"), i18n("Modified (newest)"), i18n("Size (smallest)"), i18n("Size (largest)"), i18n("Date (oldest)"), i18n("Date (newest)")]
+                    currentIndex: appView.tagsGridActive
+                                  ? currentBrowserSortIndex()
+                                  : sortKeys.indexOf(browserSettings.sortBy) * 2 + (browserSettings.sortOrder === Qt.AscendingOrder ? 0 : 1)
+                    onActivated: (index) =>
+                    {
+                        if (appView.tagsGridActive)
+                            applyBrowserSort(index)
+                        else
+                        {
+                            browserSettings.sortBy = sortKeys[Math.floor(index / 2)]
+                            browserSettings.sortOrder = index % 2 === 0 ? Qt.AscendingOrder : Qt.DescendingOrder
+                        }
+                    }
+                }
+            },
+
             Item
             {
                 visible: root.verticallyBiasedLayout && appView.viewerVisible
@@ -666,47 +751,17 @@ Maui.ApplicationWindow
             }
         ]
 
-        footBar.rightContent: []
-
-        Item
+        footBar.rightContent: ToolButton
         {
-            id: _browserSearchBar
-            visible: appView.browserSearchVisible && root.browserSearchExpanded
-            anchors.top: parent.top
-            anchors.left: parent.left
-            anchors.right: parent.right
-            height: visible ? (_browserSearchBarLayout.implicitHeight + (Maui.Style.contentMargins * 2)) : 0
-
-            Rectangle
-            {
-                anchors.fill: parent
-                color: Maui.Theme.backgroundColor
-                border.color: Maui.Theme.alternateBackgroundColor
-                radius: Maui.Style.radiusV
-            }
-
-            Item
-            {
-                id: _browserSearchBarLayout
-                anchors.fill: parent
-                anchors.margins: Maui.Style.contentMargins
-                implicitHeight: _topSearchFieldLoader.implicitHeight
-
-                Loader
-                {
-                    id: _topSearchFieldLoader
-                    anchors.centerIn: parent
-                    active: _browserSearchBar.visible
-                    visible: active
-                    sourceComponent: _browserSearchFieldComponent
-                }
-            }
+            visible: root.useSplitToolBars && appView.currentSlideshowModel
+            icon.name: "media-playback-start"
+            onClicked: startSlideshowForCurrentRoute()
         }
 
         AppView
         {
             id: appView
-            anchors.top: _browserSearchBar.visible ? _browserSearchBar.bottom : parent.top
+            anchors.top: parent.top
             anchors.left: parent.left
             anchors.right: parent.right
             anchors.bottom: parent.bottom
