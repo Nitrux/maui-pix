@@ -126,7 +126,6 @@ Item
             objectName: "Viewer"
             useInternalChrome: false
             readonly property bool active: StackView.status === StackView.Active
-            background: null
 
             onCloseRequested:
         {
@@ -410,6 +409,23 @@ Item
 
         Maui.InfoDialog
         {
+            id: _removeDialog
+            padding: 0
+            spacing: Maui.Style.space.small
+            width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+            height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+            Binding
+            {
+                target: _removeDialog.contentItem
+                property: "rightPadding"
+                value: Maui.Style.contentMargins + _removeDialog.contentItem.effectiveScrollBarWidth
+            }
+            Binding
+            {
+                target: _removeDialog.footer
+                property: "padding"
+                value: Maui.Style.contentMargins
+            }
             property var urls: []
 
             title: i18n("Delete")

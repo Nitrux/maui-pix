@@ -382,6 +382,11 @@ Maui.Page
                 width: Math.round(parent.width * 0.08)
                 propagateComposedEvents: true
                 onClicked: control.previous()
+                onDoubleClicked: (mouse) =>
+                {
+                    mouse.accepted = true
+                    control.previous()
+                }
 
                 HoverHandler { id: _prevHover }
 
@@ -418,6 +423,11 @@ Maui.Page
                 width: Math.round(parent.width * 0.08)
                 propagateComposedEvents: true
                 onClicked: control.next()
+                onDoubleClicked: (mouse) =>
+                {
+                    mouse.accepted = true
+                    control.next()
+                }
 
                 HoverHandler { id: _nextHover }
 
@@ -477,13 +487,23 @@ Maui.Page
         Loader
         {
             id: _tagsbarLoader
+            parent: viewer
+            anchors.left: parent.left
+            anchors.right: parent.right
+            anchors.bottom: parent.bottom
             asynchronous: true
             active: !holder.visible && viewerSettings.tagBarVisible && !root.fullScreen
             visible: active
-            Layout.fillWidth: true
 
             sourceComponent: FB.TagsBar
             {
+                id: _tagsBar
+                Binding
+                {
+                    target: _tagsBar.listView.StackView.view
+                    property: "background"
+                    value: null
+                }
                 allowEditMode: true
                 list.urls: currentPicUrl.length > 0 ? [currentPicUrl] : []
                 list.strict: false
