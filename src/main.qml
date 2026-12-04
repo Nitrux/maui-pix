@@ -170,7 +170,7 @@ Maui.ApplicationWindow
 
             MenuItem
             {
-                text: i18n("Preferences")
+                text: i18n("Settings")
                 icon.name: "settings-configure"
                 onTriggered: openSettingsDialog()
             }
@@ -561,6 +561,13 @@ Maui.ApplicationWindow
                 }
             },
 
+            ToolSeparator
+            {
+                visible: root.useSplitToolBars
+                bottomPadding: _toolbarSeparator.bottomPadding
+                topPadding: _toolbarSeparator.topPadding
+            },
+
             ToolButton
             {
                 visible: !root.useSplitToolBars
@@ -638,6 +645,7 @@ Maui.ApplicationWindow
 
             ToolSeparator
             {
+                id: _toolbarSeparator
                 visible: appView.viewerVisible || appView.browserSearchVisible || appView.browserSortVisible
                 bottomPadding: 10
                 topPadding: 10
