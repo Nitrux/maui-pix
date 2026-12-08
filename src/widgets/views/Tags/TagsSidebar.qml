@@ -118,30 +118,9 @@ StackView
                     topPadding: 10
                 },
 
-                Maui.ToolButtonMenu
+                Loader
                 {
-                    icon.name: "overflow-menu"
-
-                    MenuItem
-                    {
-                        text: i18n("Shortcuts")
-                        icon.name: "configure-shortcuts"
-                        onTriggered: ApplicationWindow.window.openShortcutsDialog()
-                    }
-
-                    MenuItem
-                    {
-                        text: i18n("Preferences")
-                        icon.name: "settings-configure"
-                        onTriggered: ApplicationWindow.window.openSettingsDialog()
-                    }
-
-                    MenuItem
-                    {
-                        text: i18n("About")
-                        icon.name: "documentinfo"
-                        onTriggered: Maui.App.aboutDialog()
-                    }
+                    sourceComponent: ApplicationWindow.window.commonOverflowMenuComponent
                 }
             ]
         }
@@ -244,30 +223,9 @@ Component
                     topPadding: 10
                 },
 
-                Maui.ToolButtonMenu
+                Loader
                 {
-                    icon.name: "overflow-menu"
-
-                    MenuItem
-                    {
-                        text: i18n("Shortcuts")
-                        icon.name: "configure-shortcuts"
-                        onTriggered: ApplicationWindow.window.openShortcutsDialog()
-                    }
-
-                    MenuItem
-                    {
-                        text: i18n("Preferences")
-                        icon.name: "settings-configure"
-                        onTriggered: ApplicationWindow.window.openSettingsDialog()
-                    }
-
-                    MenuItem
-                    {
-                        text: i18n("About")
-                        icon.name: "documentinfo"
-                        onTriggered: Maui.App.aboutDialog()
-                    }
+                    sourceComponent: ApplicationWindow.window.commonOverflowMenuComponent
                 }
             ]
 

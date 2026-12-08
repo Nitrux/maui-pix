@@ -51,6 +51,7 @@ Maui.ApplicationWindow
     readonly property bool fullScreenToolbarVisible: !fullScreenToolbarAutoHide || _fullScreenTopRevealArea.containsMouse
     property real fullScreenToolbarOpacity: fullScreenToolbarVisible ? 1 : 0
     readonly property alias selectionBox : _selectionBar
+    readonly property alias commonOverflowMenuComponent: _commonOverflowMenuComponent
     property bool selectionMode : false
     property bool browserSearchExpanded: false
     property string browserSearchText: ""
@@ -153,46 +154,57 @@ Maui.ApplicationWindow
         }
     }
 
+    component OverflowMenu: Maui.ToolButtonMenu
+    {
+        property Menu sortMenu: null
+        readonly property MenuSeparator _sortSeparator: MenuSeparator {}
+
+        icon.name: "overflow-menu"
+
+        Component.onCompleted:
+        {
+            if (sortMenu)
+            {
+                menu.insertMenu(0, sortMenu)
+                menu.insertItem(1, _sortSeparator)
+            }
+        }
+
+        MenuItem
+        {
+            text: i18n("Shortcuts")
+            icon.name: "configure-shortcuts"
+            onTriggered: openShortcutsDialog()
+        }
+
+        MenuItem
+        {
+            text: i18n("Settings")
+            icon.name: "settings-configure"
+            onTriggered: openSettingsDialog()
+        }
+
+        MenuItem
+        {
+            text: i18n("About")
+            icon.name: "documentinfo"
+            onTriggered: Maui.App.aboutDialog()
+        }
+    }
+
     Component
     {
         id: _commonOverflowMenuComponent
-
-        Maui.ToolButtonMenu
-        {
-            icon.name: "overflow-menu"
-
-            MenuItem
-            {
-                text: i18n("Shortcuts")
-                icon.name: "configure-shortcuts"
-                onTriggered: openShortcutsDialog()
-            }
-
-            MenuItem
-            {
-                text: i18n("Settings")
-                icon.name: "settings-configure"
-                onTriggered: openSettingsDialog()
-            }
-
-            MenuItem
-            {
-                text: i18n("About")
-                icon.name: "documentinfo"
-                onTriggered: Maui.App.aboutDialog()
-            }
-        }
+        OverflowMenu {}
     }
 
     Component
     {
         id: _browserSortOverflowMenuComponent
 
-        Maui.ToolButtonMenu
+        OverflowMenu
         {
-            icon.name: "overflow-menu"
-
-            Menu
+            sortMenu: Menu
             {
                 title: i18n("Sort")
                 icon.name: "view-sort"
@@ -264,29 +276,6 @@ Maui.ApplicationWindow
                     onTriggered: browserSettings.sortOrder = Qt.DescendingOrder
                 }
             }
-
-            MenuSeparator {}
-
-            MenuItem
-            {
-                text: i18n("Shortcuts")
-                icon.name: "configure-shortcuts"
-                onTriggered: openShortcutsDialog()
-            }
-
-            MenuItem
-            {
-                text: i18n("Preferences")
-                icon.name: "settings-configure"
-                onTriggered: openSettingsDialog()
-            }
-
-            MenuItem
-            {
-                text: i18n("About")
-                icon.name: "documentinfo"
-                onTriggered: Maui.App.aboutDialog()
-            }
         }
     }
 
@@ -294,11 +283,9 @@ Maui.ApplicationWindow
     {
         id: _tagsSortOverflowMenuComponent
 
-        Maui.ToolButtonMenu
+        OverflowMenu
         {
-            icon.name: "overflow-menu"
-
-            Menu
+            sortMenu: Menu
             {
                 title: i18n("Sort")
                 icon.name: "view-sort"
@@ -347,29 +334,6 @@ Maui.ApplicationWindow
                     autoExclusive: true
                     onTriggered: applyBrowserSort(3)
                 }
-            }
-
-            MenuSeparator {}
-
-            MenuItem
-            {
-                text: i18n("Shortcuts")
-                icon.name: "configure-shortcuts"
-                onTriggered: openShortcutsDialog()
-            }
-
-            MenuItem
-            {
-                text: i18n("Preferences")
-                icon.name: "settings-configure"
-                onTriggered: openSettingsDialog()
-            }
-
-            MenuItem
-            {
-                text: i18n("About")
-                icon.name: "documentinfo"
-                onTriggered: Maui.App.aboutDialog()
             }
         }
     }
