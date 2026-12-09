@@ -1,0 +1,740 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the maui-pix package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: maui-pix\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-pix/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/widgets/SettingsDialog.qml:330
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/main.qml:189
+msgid "About"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:389
+msgid "Add"
+msgstr ""
+
+#: src/widgets/views/Folders/FoldersView.qml:84
+msgid "Add new image sources."
+msgstr ""
+
+#: src/view_models/PixMenu.qml:54
+msgid "Add to '%1'"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:108
+msgid "Animated"
+msgstr ""
+
+#: src/models/gallery/gallery.cpp:427
+msgid "Another file operation is already running."
+msgstr ""
+
+#: src/main.qml:261 src/view_models/PixGrid.qml:246
+msgid "Ascending"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:16
+msgid "Auto"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:97
+#: src/widgets/views/Viewer/PixViewer.qml:307
+msgid "Auto Reload"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:21
+msgid "Auto with Orientation"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:93
+msgid "Behavior"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:38
+msgid "Best for a single paragraph or one compact block of text."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:28
+msgid ""
+"Best for article-style pages or screenshots with one vertical column of "
+"text."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:33
+msgid ""
+"Best for captions, labels, or any image that only contains one line of text."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:43
+msgid "Best for isolated words, buttons, and short labels."
+msgstr ""
+
+#: src/widgets/views/Viewer/OCROverlay.qml:119
+msgid "Call"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:20
+msgid "Camera"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:108
+#: src/models/folders/placesmodel.cpp:110
+#: src/models/folders/placesmodel.cpp:112
+#: src/models/folders/placesmodel.cpp:114
+#: src/models/folders/placesmodel.cpp:116
+#: src/models/folders/placesmodel.cpp:118
+msgid "Categories"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:21 src/widgets/SettingsDialog.qml:111
+#: src/widgets/ShortcutsDialog.qml:33
+msgid "Collection"
+msgstr ""
+
+#: src/main.qml:511
+msgid "Collections"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:200
+msgid "Confidence Threshold"
+msgstr ""
+
+#: src/view_models/PixMenu.qml:99
+msgid "Copy Path to Clipboard"
+msgstr ""
+
+#: src/models/gallery/gallery.cpp:440
+msgid "Could not delete the selected files."
+msgstr ""
+
+#: src/models/gallery/gallery.cpp:466
+msgid "Could not start deleting the selected files."
+msgstr ""
+
+#: src/widgets/views/Viewer/OCROverlay.qml:161
+msgid "Create Event"
+msgstr ""
+
+#: src/main.qml:250 src/view_models/PixGrid.qml:234
+msgid "Date"
+msgstr ""
+
+#: src/main.qml:322 src/main.qml:656 src/main.qml:657
+msgid "Date (newest)"
+msgstr ""
+
+#: src/main.qml:331 src/main.qml:656 src/main.qml:657
+msgid "Date (oldest)"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:123
+msgid "Decrease Thumbnail Size"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:214
+msgid "Delete Image"
+msgstr ""
+
+#: src/main.qml:271 src/view_models/PixGrid.qml:255
+msgid "Descending"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:23
+msgid "Detect both the page layout and its rotation before reading the text."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:160
+msgid "Detect selectable text in images while viewing them."
+msgstr ""
+
+#: src/main.cpp:119 src/main.cpp:120
+msgid "Developer"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:17
+msgid "Downloads"
+msgstr ""
+
+#: src/widgets/AppView.qml:279
+msgid "Drag and drop images here."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:291
+msgid "Easy way to add, remove and modify the tags of the current image."
+msgstr ""
+
+#: src/view_models/PixMenu.qml:71
+msgid "Edit"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:159
+msgid "Enable Text Detection"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:16
+msgid "Favorites"
+msgstr ""
+
+#: src/widgets/AppView.qml:327
+msgid "File Information"
+msgstr ""
+
+#: src/widgets/AppView.qml:350
+msgid "File was tagged successfully"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:115
+msgid "Fit"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:116
+msgid "Fit the previews and preserve the aspect ratio."
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:264
+msgid "Focus Tag Bar"
+msgstr ""
+
+#: src/widgets/views/Folders/FoldersView.qml:195
+msgid "Folder is empty!"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:257
+msgid "Free"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:247
+msgid "Fullscreen"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:141
+msgid "GPS Tags"
+msgstr ""
+
+#: src/main.qml:502
+msgid "Gallery"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:282
+msgid "General"
+msgstr ""
+
+#: src/view_models/PixMenu.qml:83
+msgid "Go to Folder"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:278
+msgid "Hide Viewer Chrome in Full Screen"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:279
+msgid "Hide the header while viewing images in full screen."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:215
+msgid "Highlight Units"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:68 src/widgets/SettingsDialog.qml:74
+msgid "Highlight each detected word separately."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:70
+msgid "Highlight full lines of text for easier reading."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:72
+msgid "Highlight larger paragraph blocks instead of smaller fragments."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:85
+msgid ""
+"Hold Shift and drag a rectangle to select every detected block inside the "
+"area."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:83 src/widgets/SettingsDialog.qml:87
+msgid ""
+"Hold Shift and drag across text blocks to add them one by one to the "
+"selection."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:321
+msgid "How long each image is shown before advancing."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:201
+msgid ""
+"Ignore OCR results below this confidence percentage. Lower values keep more "
+"text but may include more mistakes."
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:56
+msgid "Image Info"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:172
+msgid "Image Preprocessing"
+msgstr ""
+
+#: src/view_models/PixGrid.qml:146
+msgid "Image Text (OCR)"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:128
+msgid "Image Titles"
+msgstr ""
+
+#: src/widgets/views/Viewer/Viewer.qml:145
+msgid "Image file copied!"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:173
+msgid ""
+"Improve contrast before recognition. Helpful for photos and low-contrast "
+"scans, but it can be slower."
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:106
+msgid "Increase Thumbnail Size"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:18
+msgid "Let Pix choose the most suitable page layout automatically."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:231
+msgid "Line"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:91
+msgid "Locations"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:337
+msgid "Loop"
+msgstr ""
+
+#: src/view_models/PixGrid.qml:177
+msgid "M"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:289
+msgid "Main View"
+msgstr ""
+
+#: src/widgets/views/Viewer/OCROverlay.qml:138
+msgid "Message"
+msgstr ""
+
+#: src/main.qml:232 src/view_models/PixGrid.qml:214
+msgid "Modified"
+msgstr ""
+
+#: src/main.qml:657
+msgid "Modified (newest)"
+msgstr ""
+
+#: src/main.qml:657
+msgid "Modified (oldest)"
+msgstr ""
+
+#: src/main.qml:304 src/main.qml:656
+msgid "Name (A-Z)"
+msgstr ""
+
+#: src/main.qml:313 src/main.qml:656
+msgid "Name (Z-A)"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:148
+msgid "Next Image"
+msgstr ""
+
+#: src/widgets/views/Folders/FoldersView.qml:83
+msgid "No Folders!"
+msgstr ""
+
+#: src/widgets/views/Tags/TagsView.qml:27
+msgid "No Pics in %1!"
+msgstr ""
+
+#: src/widgets/views/Gallery/GalleryView.qml:28
+#: src/widgets/views/Viewer/PixViewer.qml:336
+msgid "No Pics!"
+msgstr ""
+
+#: src/widgets/views/Tags/TagsSidebar.qml:267
+msgid "No Tags!"
+msgstr ""
+
+#: src/widgets/views/Folders/FoldersView.qml:218
+msgid "No images."
+msgid_plural "%1 images"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/models/gallery/gallery.cpp:231
+msgid "No sources found to scan."
+msgstr ""
+
+#: src/widgets/views/Folders/FoldersView.qml:83
+msgid "Nothing Here!"
+msgstr ""
+
+#: src/widgets/views/Gallery/GalleryView.qml:29
+msgid "Nothing here. You can add new sources or open an image."
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:180
+msgid "Open Editor"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:40
+msgid "Open Image"
+msgstr ""
+
+#: src/widgets/views/Viewer/OCROverlay.qml:151
+msgid "Open Link"
+msgstr ""
+
+#: src/widgets/views/Viewer/PixViewer.qml:337
+msgid "Open an image from your collection"
+msgstr ""
+
+#: src/widgets/AppView.qml:278
+msgid "Open images"
+msgstr ""
+
+#: src/main.cpp:115
+msgid "Organize, browse, and edit your images."
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:112
+msgid "PNG"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:114
+msgid "PSD"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:185
+msgid "Page Segmentation"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:118
+msgid "Paintings"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:238
+msgid "Paragraph"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:18
+msgid "Pictures"
+msgstr ""
+
+#: src/main.cpp:113
+msgid "Pix"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:69
+msgid "Places"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:306
+msgid "Preferences"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:316
+msgid "Presentation"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:303
+msgid "Preview Bar"
+msgstr ""
+
+#: src/view_models/PixGrid.qml:158
+msgid "Preview Size"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:164
+msgid "Previous Image"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:264
+msgid "Rectangular"
+msgstr ""
+
+#: src/widgets/views/Viewer/PixViewer.qml:295
+msgid "Reload"
+msgstr ""
+
+#: src/view_models/PixMenu.qml:108
+msgid "Remove"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:338
+msgid "Restart from the first image after reaching the end."
+msgstr ""
+
+#: src/view_models/PixGrid.qml:170
+msgid "S"
+msgstr ""
+
+#: src/widgets/views/Viewer/PixViewer.qml:321
+msgid "Save"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:197
+msgid "Save As"
+msgstr ""
+
+#: src/widgets/views/Viewer/OCROverlay.qml:131
+msgid "Save as Contact"
+msgstr ""
+
+#: src/widgets/views/Viewer/OCROverlay.qml:168
+msgid "Save to Note"
+msgstr ""
+
+#: src/widgets/AppView.qml:244
+msgid "Saved"
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:19
+#: src/models/folders/placesmodel.cpp:110
+msgid "Screenshots"
+msgstr ""
+
+#: src/widgets/views/Viewer/OCROverlay.qml:175
+msgid "Search Selected Text on Google..."
+msgstr ""
+
+#: src/main.qml:68 src/widgets/views/CollectionView.qml:117
+msgid "Search collections"
+msgstr ""
+
+#: src/view_models/PixGrid.qml:107 src/widgets/views/Tags/TagsSidebar.qml:95
+msgid "Search image"
+msgid_plural "Search %1 images"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/main.qml:66 src/main.qml:68 src/main.qml:69
+#: src/widgets/views/CollectionView.qml:117
+#: src/widgets/views/Gallery/GalleryView.qml:57
+msgid "Search pictures"
+msgstr ""
+
+#: src/main.qml:66
+msgid "Search tags"
+msgstr ""
+
+#: src/view_models/PixMenu.qml:32
+msgid "Select"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:72
+msgid "Select Current Image"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:89
+#: src/widgets/views/Viewer/OCROverlay.qml:113
+msgid "Select all"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:248
+msgid "Selection Mode"
+msgstr ""
+
+#: src/main.qml:182 src/widgets/AppView.qml:67
+msgid "Settings"
+msgstr ""
+
+#: src/main.qml:175 src/widgets/ShortcutsDialog.qml:26
+msgid "Shortcuts"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:142
+msgid "Show GPS tags."
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:323
+msgid "Show Shortcuts"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:304
+msgid "Show a strip of nearby images while viewing the current one."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:129
+msgid "Show the file name of the images."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:36
+msgid "Single Block"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:26
+msgid "Single Column"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:31
+msgid "Single Line"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:41
+msgid "Single Word"
+msgstr ""
+
+#: src/main.qml:241 src/view_models/PixGrid.qml:224
+msgid "Size"
+msgstr ""
+
+#: src/main.qml:657
+msgid "Size (largest)"
+msgstr ""
+
+#: src/main.qml:657
+msgid "Size (smallest)"
+msgstr ""
+
+#: src/view_models/PixGrid.qml:159
+msgid "Size of the thumbnails in the collection views."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:320
+msgid "Slide Interval"
+msgstr ""
+
+#: src/main.qml:209 src/main.qml:290 src/main.qml:646
+msgid "Sort"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:351
+msgid "Sources"
+msgstr ""
+
+#: src/widgets/SelectionBar.qml:53
+msgid "Tag"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:290
+msgid "Tag Bar"
+msgstr ""
+
+#: src/widgets/AppView.qml:349
+msgid "Tagged"
+msgstr ""
+
+#: src/main.qml:520 src/models/folders/placesmodel.cpp:54
+#: src/models/folders/placesmodel.cpp:134
+msgid "Tags"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:155
+msgid "Text Detection"
+msgstr ""
+
+#: src/widgets/views/Viewer/Viewer.qml:141
+msgid "Text copied!"
+msgstr ""
+
+#: src/widgets/views/Viewer/PixViewer.qml:288
+msgid "The current image file has been modified or removed externally"
+msgstr ""
+
+#: src/widgets/AppView.qml:245
+msgid "The image has been saved correctly."
+msgstr ""
+
+#: src/widgets/views/Viewer/PixViewer.qml:289
+msgid "The image was deleted"
+msgstr ""
+
+#: src/widgets/views/Viewer/PixViewer.qml:289
+msgid "The image was modified"
+msgstr ""
+
+#: src/widgets/views/Folders/FoldersView.qml:196
+msgid "There're no images in this folder. %1"
+msgstr ""
+
+#: src/widgets/views/Tags/TagsView.qml:28
+msgid "There're no pics associated with the tag"
+msgstr ""
+
+#: src/main.qml:223 src/view_models/PixGrid.qml:205
+msgid "Title"
+msgstr ""
+
+#: src/main.qml:657
+msgid "Title (A-Z)"
+msgstr ""
+
+#: src/main.qml:657
+msgid "Title (Z-A)"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:231
+msgid "Toggle Slideshow"
+msgstr ""
+
+#: src/widgets/views/Folders/FoldersView.qml:84
+msgid "Try something different."
+msgstr ""
+
+#: src/models/folders/placesmodel.cpp:116
+msgid "Vectors"
+msgstr ""
+
+#: src/widgets/AppView.qml:249 src/widgets/SelectionBar.qml:45
+msgid "View"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:274 src/widgets/ShortcutsDialog.qml:141
+msgid "Viewer"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:98
+msgid "Watch for changes in the collection sources."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:224
+msgid "Word"
+msgstr ""
+
+#: src/view_models/PixGrid.qml:185
+msgid "X"
+msgstr ""
+
+#: src/view_models/PixGrid.qml:193
+msgid "XL"
+msgstr ""
+
+#: src/widgets/views/Tags/TagsSidebar.qml:268
+msgid "You can create new tags to organize your gallery"
+msgstr ""
+
+#: src/main.cpp:117
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr ""

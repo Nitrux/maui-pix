@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: maui-pix\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-pix/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2026-01-10 19:13+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
@@ -13,815 +13,1236 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: TolkTolk\n"
 
-#: src/main.cpp:118
-#, kde-format
-msgid "Organize, browse, and edit your images."
-msgstr "Organiser, naviguer et modifier vos images."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6011486e72ef3e97f2b8c90b258f2f4d2a8d3e22bf98c64d1ce8c436d02faa3c",
+# "contextual:09e70808e91fbf68d0d6c57b9c0f683d86b294895e232d90714ed7bce851cbad"],
+# ["b9081c949a5a0d59cc6f531d3b133e35252407bd2f634e9410c8962390df7c74",
+# "contextual:3a23157cf0954a4b8479b050cf0213130eb7d0a58514e425238956b4a69335a5"]]
+#: src/widgets/SettingsDialog.qml:330
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 seconde"
+msgstr[1] "%1 secondes"
 
-#: src/main.cpp:122
-#, kde-format
-msgid "Developer"
-msgstr "Développeur"
-
-#: src/main.qml:68
-#, kde-format
-msgid ""
-"There are multiple windows still open. Are you sure you want to close the "
-"application?"
-msgstr ""
-"Plusieurs fenêtres sont encore ouvertes. Voulez-vous vraiment fermer la "
-"fenêtre de l'application ?"
-
-#: src/main.qml:133
-#, kde-format
-msgid "Gallery"
-msgstr "Galerie"
-
-#: src/models/folders/placesmodel.cpp:15
-#, kde-format
-msgid "Favorites"
-msgstr "Favoris"
-
-#: src/models/folders/placesmodel.cpp:16
-#, kde-format
-msgid "Downloads"
-msgstr "Téléchargements"
-
-#: src/models/folders/placesmodel.cpp:17
-#, kde-format
-msgid "Pictures"
-msgstr "Images"
-
-#: src/models/folders/placesmodel.cpp:18 src/models/folders/placesmodel.cpp:109
-#: src/widgets/views/Tags/TagsSidebar.qml:231
-#, kde-format
-msgid "Screenshots"
-msgstr "Copies d'écran"
-
-#: src/models/folders/placesmodel.cpp:19
-#, kde-format
-msgid "Camera"
-msgstr "Appareil photo"
-
-#: src/models/folders/placesmodel.cpp:20 src/widgets/SettingsDialog.qml:34
-#, kde-format
-msgid "Collection"
-msgstr "Collection"
-
-#: src/models/folders/placesmodel.cpp:53 src/models/folders/placesmodel.cpp:132
-#, kde-format
-msgid "Tags"
-msgstr "Étiquettes"
-
-#: src/models/folders/placesmodel.cpp:68
-#: src/widgets/views/Tags/TagsSidebar.qml:165
-#, kde-format
-msgid "Places"
-msgstr "Emplacements"
-
-#: src/models/folders/placesmodel.cpp:90
-#, kde-format
-msgid "Locations"
-msgstr "Emplacements"
-
-#: src/models/folders/placesmodel.cpp:107
-#: src/widgets/views/Tags/TagsSidebar.qml:218
-#, kde-format
-msgid "Animated"
-msgstr "Animé"
-
-#: src/models/folders/placesmodel.cpp:107
-#: src/models/folders/placesmodel.cpp:109
-#: src/models/folders/placesmodel.cpp:111
-#: src/models/folders/placesmodel.cpp:113
-#: src/models/folders/placesmodel.cpp:115
-#: src/models/folders/placesmodel.cpp:117
-#, kde-format
-msgid "Categories"
-msgstr "Catégories"
-
-#: src/models/folders/placesmodel.cpp:111
-#, kde-format
-msgid "PNG"
-msgstr "PNG"
-
-#: src/models/folders/placesmodel.cpp:113
-#: src/widgets/views/Tags/TagsSidebar.qml:255
-#, kde-format
-msgid "PSD"
-msgstr "PSD"
-
-#: src/models/folders/placesmodel.cpp:115
-#: src/widgets/views/Tags/TagsSidebar.qml:263
-#, kde-format
-msgid "Vectors"
-msgstr "Vecteurs"
-
-#: src/models/folders/placesmodel.cpp:117
-#, kde-format
-msgid "Paintings"
-msgstr "Dessins"
-
-#: src/models/gallery/gallery.cpp:120
-#, kde-format
-msgid "No sources found to scan."
-msgstr "Aucune source trouvée à analyser."
-
-#: src/view_models/PixGrid.qml:48
-#, kde-format
-msgid "Search image"
-msgid_plural "Search %1 images"
-msgstr[0] "Rechercher une image"
-msgstr[1] "Rechercher %1 images"
-
-#: src/view_models/PixGrid.qml:88
-#, kde-format
-msgid "Image Text (OCR)"
-msgstr "Texte d'image (OCR)"
-
-#: src/view_models/PixGrid.qml:100
-#, kde-format
-msgid "Preview Size"
-msgstr "Présenter la taille"
-
-#: src/view_models/PixGrid.qml:101
-#, kde-format
-msgid "Size of the thumbnails in the collection views."
-msgstr "Taille des vignettes dans les affichages des collections."
-
-#: src/view_models/PixGrid.qml:112
-#, kde-format
-msgid "S"
-msgstr "S"
-
-#: src/view_models/PixGrid.qml:119
-#, kde-format
-msgid "M"
-msgstr "M"
-
-#: src/view_models/PixGrid.qml:127
-#, kde-format
-msgid "X"
-msgstr "X"
-
-#: src/view_models/PixGrid.qml:135
-#, kde-format
-msgid "XL"
-msgstr "XL"
-
-#: src/view_models/PixGrid.qml:147
-#, kde-format
-msgid "Title"
-msgstr "Titre"
-
-#: src/view_models/PixGrid.qml:156
-#, kde-format
-msgid "Modified"
-msgstr "Modifié"
-
-#: src/view_models/PixGrid.qml:166
-#, kde-format
-msgid "Size"
-msgstr "Taille"
-
-#: src/view_models/PixGrid.qml:176
-#, kde-format
-msgid "Date"
-msgstr "Date"
-
-#: src/view_models/PixGrid.qml:188
-#, kde-format
-msgid "Ascending"
-msgstr "Croissant"
-
-#: src/view_models/PixGrid.qml:198
-#, kde-format
-msgid "Descending"
-msgstr "Décroissant"
-
-#: src/view_models/PixMenu.qml:44
-#, kde-format
-msgid "UnFav it"
-msgstr "Retirer des signets"
-
-#: src/view_models/PixMenu.qml:53
-#, kde-format
-msgid "Info"
-msgstr "Informations"
-
-#: src/view_models/PixMenu.qml:63 src/widgets/SelectionBar.qml:73
-#, kde-format
-msgid "Share"
-msgstr "Partager"
-
-#: src/view_models/PixMenu.qml:79
-#, kde-format
-msgid "Select"
-msgstr "Sélectionner"
-
-#: src/view_models/PixMenu.qml:92
-#, kde-format
-msgid "Open in new window"
-msgstr "Ouvrir dans une nouvelle fenêtre"
-
-#: src/view_models/PixMenu.qml:107
-#, kde-format
-msgid "Add to '%1'"
-msgstr "Ajouter à « %1 »."
-
-#: src/view_models/PixMenu.qml:117
-#, kde-format
-msgid "Add to Album"
-msgstr "Ajouter à l'album"
-
-#: src/view_models/PixMenu.qml:133
-#, kde-format
-msgid "Edit"
-msgstr "Modifier"
-
-#: src/view_models/PixMenu.qml:145
-#, kde-format
-msgid "Save as"
-msgstr "Enregistrer sous"
-
-#: src/view_models/PixMenu.qml:152
-#, kde-format
-msgid "Open with"
-msgstr "Ouvrir avec"
-
-#: src/view_models/PixMenu.qml:160
-#, kde-format
-msgid "Go to Folder"
-msgstr "Se déplacer dans un dossier"
-
-#: src/view_models/PixMenu.qml:177
-#, kde-format
-msgid "Open Location"
-msgstr "Ouvrir un emplacement"
-
-#: src/view_models/PixMenu.qml:189 src/widgets/AppView.qml:421
-#: src/widgets/SelectionBar.qml:110
-#, kde-format
-msgid "Remove"
-msgstr "Supprimer"
-
-#: src/widgets/AppView.qml:34
-#, kde-format
-msgid "Settings"
-msgstr "Configuration"
-
-#: src/widgets/AppView.qml:50 src/widgets/views/Gallery/GalleryView.qml:25
-#, kde-format
-msgid "Open"
-msgstr "Ouvrir"
-
-#: src/widgets/AppView.qml:65
-#, kde-format
+#: src/main.qml:189
 msgid "About"
 msgstr "À propos"
 
-#: src/widgets/AppView.qml:137
-#, kde-format
-msgid "Image Modified"
-msgstr "Image modifiée"
+#: src/widgets/SettingsDialog.qml:389
+msgid "Add"
+msgstr "Ajouter"
 
-#: src/widgets/AppView.qml:138
-#, kde-format
-msgid ""
-"The image has been edited. Save or discard the changes before continuing"
-msgstr ""
-"L'image a été modifiée. Veuillez enregistrer ou annuler les modifications "
-"avant de poursuivre."
+#: src/widgets/views/Folders/FoldersView.qml:84
+msgid "Add new image sources."
+msgstr "Ajouter de nouvelles sources d'images."
 
-#: src/widgets/AppView.qml:142
-#, kde-format
-msgid "Discard"
-msgstr "Annuler"
+#: src/view_models/PixMenu.qml:54
+msgid "Add to '%1'"
+msgstr "Ajouter à « %1 »."
 
-#: src/widgets/AppView.qml:257
-#, kde-format
-msgid "Saved"
-msgstr "Enregistré"
+#: src/models/folders/placesmodel.cpp:108
+msgid "Animated"
+msgstr "Animé"
 
-#: src/widgets/AppView.qml:258
-#, kde-format
-msgid "The image has been saved correctly."
-msgstr "L'image a été enregistrée correctement."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e79a83a600561d219e5faf5a86cd58d8e5d8665907431bf64cf190c99b52f7f2",
+# "contextual:9d3db98aeedf1cb7ad5560f9e3f327904e2f585dd426bf633614bf64d7a12329"]]
+#: src/models/gallery/gallery.cpp:427
+msgid "Another file operation is already running."
+msgstr "Une autre opération sur des fichiers est déjà en cours."
 
-#: src/widgets/AppView.qml:262 src/widgets/SelectionBar.qml:55
-#, kde-format
-msgid "View"
-msgstr "Affichage"
+#: src/main.qml:261 src/view_models/PixGrid.qml:246
+msgid "Ascending"
+msgstr "Croissant"
 
-#: src/widgets/AppView.qml:291
-#, kde-format
-msgid "Open images"
-msgstr "Ouvrir des images"
-
-#: src/widgets/AppView.qml:292
-#, kde-format
-msgid "Drag and drop images here."
-msgstr "Glisser et déposer des images ici."
-
-#: src/widgets/AppView.qml:348
-#, kde-format
-msgid "Tagged"
-msgstr "Étiqueté"
-
-#: src/widgets/AppView.qml:349
-#, kde-format
-msgid "File was tagged successfully"
-msgstr "Le fichier a été étiqueté avec succès."
-
-#: src/widgets/AppView.qml:408
-#, kde-format
-msgid "Delete %1 file?"
-msgid_plural "Delete %1 files?"
-msgstr[0] "Supprimer le fichier %1 ?"
-msgstr[1] "Supprimer les %1 fichiers ?"
-
-#: src/widgets/AppView.qml:409
-#, kde-format
-msgid "Are sure you want to delete this file? This action can not be undone."
-msgid_plural ""
-"Are sure you want to delete these files? This action can not be undone."
-msgstr[0] ""
-"Voulez-vous vraiment supprimer ce fichier ? Cette action ne peut être "
-"annulée."
-msgstr[1] ""
-"Voulez-vous vraiment supprimer ces fichiers ? Cette action ne peut être "
-"annulée."
-
-#: src/widgets/AppView.qml:415
-#, kde-format
-msgid "Cancel"
-msgstr "Annuler"
-
-#: src/widgets/OCRSettingsPage.qml:12 src/widgets/SettingsDialog.qml:110
-#, kde-format
-msgid "Text Detection"
-msgstr "Détection de texte"
-
-#: src/widgets/OCRSettingsPage.qml:83
-#, kde-format
-msgid "Enable Auto Detection"
-msgstr "Activer la détection automatique"
-
-#: src/widgets/OCRSettingsPage.qml:94
-#, kde-format
-msgid "Image Preprocessing"
-msgstr "Prétraitement d'image"
-
-#: src/widgets/OCRSettingsPage.qml:95
-#, kde-format
-msgid "Enable image preprocessing."
-msgstr "Activer le prétraitement d'image."
-
-#: src/widgets/OCRSettingsPage.qml:105
-#, kde-format
-msgid "Page Segmentation"
-msgstr "Segmentation de page"
-
-#: src/widgets/OCRSettingsPage.qml:116
-#, kde-format
+#: src/widgets/SettingsDialog.qml:16
 msgid "Auto"
 msgstr "Auto"
 
-#: src/widgets/OCRSettingsPage.qml:117
-#, kde-format
-msgid "Auto OSD"
-msgstr "Incrustation Vidéo Auto"
-
-#: src/widgets/OCRSettingsPage.qml:118
-#, kde-format
-msgid "Single Column"
-msgstr "Colonne unique"
-
-#: src/widgets/OCRSettingsPage.qml:119
-#, kde-format
-msgid "Single Line"
-msgstr "Ligne unique"
-
-#: src/widgets/OCRSettingsPage.qml:120
-#, kde-format
-msgid "Single Block"
-msgstr "Bloc unique"
-
-#: src/widgets/OCRSettingsPage.qml:121
-#, kde-format
-msgid "Single Word"
-msgstr "Mot unique"
-
-#: src/widgets/OCRSettingsPage.qml:128
-#, kde-format
-msgid "Confidence Threshold"
-msgstr "Seuil de confiance"
-
-#: src/widgets/OCRSettingsPage.qml:144
-#, kde-format
-msgid "Text Block Detection"
-msgstr "Détection de bloc de texte"
-
-#: src/widgets/OCRSettingsPage.qml:152
-#, kde-format
-msgid "Word"
-msgstr "Mot"
-
-#: src/widgets/OCRSettingsPage.qml:159
-#, kde-format
-msgid "Line"
-msgstr "Ligne"
-
-#: src/widgets/OCRSettingsPage.qml:166
-#, kde-format
-msgid "Paragraph"
-msgstr "Paragraphe"
-
-#: src/widgets/OCRSettingsPage.qml:175
-#, kde-format
-msgid "Text Block Selection"
-msgstr "Sélection de bloc de texte"
-
-#: src/widgets/OCRSettingsPage.qml:176
-#, kde-format
-msgid ""
-"For selecting multiple blocks in the free mode, hold down the Shift key "
-"while moving around."
-msgstr ""
-"Pour sélectionner plusieurs blocs en mode libre, veuillez maintenir la "
-"touche « Maj » enfoncée tout en vous déplaçant."
-
-#: src/widgets/OCRSettingsPage.qml:184
-#, kde-format
-msgid "Free"
-msgstr "Libre"
-
-#: src/widgets/OCRSettingsPage.qml:191
-#, kde-format
-msgid "Rectangular"
-msgstr "Rectangulaire"
-
-#: src/widgets/SelectionBar.qml:63
-#, kde-format
-msgid "Tag"
-msgstr "Étiqueter"
-
-#: src/widgets/SelectionBar.qml:85
-#, kde-format
-msgid "Un/Fav"
-msgstr "Ajouter / Retirer des signets"
-
-#: src/widgets/SelectionBar.qml:92
-#, kde-format
-msgid "Export"
-msgstr "Exporter"
-
-#: src/widgets/SettingsDialog.qml:15
-#, kde-format
-msgid "Behavior"
-msgstr "Comportement"
-
-#: src/widgets/SettingsDialog.qml:20 src/widgets/views/Viewer/PixViewer.qml:181
-#, kde-format
+#: src/widgets/SettingsDialog.qml:97
+#: src/widgets/views/Viewer/PixViewer.qml:307
 msgid "Auto Reload"
 msgstr "Recharger automatiquement"
 
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dcae6387df5b6f38705be959199b1e2213d50aeb06225b17037e9e98eba5b68e",
+# "contextual:53d56af5f0817dbb805b95ccda5add071c0ea0a034b9cf7fe15bdd290e59b082"]]
 #: src/widgets/SettingsDialog.qml:21
-#, kde-format
-msgid "Watch for changes in the collection sources."
-msgstr "Surveiller les modifications dans les sources de la collection."
+msgid "Auto with Orientation"
+msgstr "Auto avec orientation"
 
-#: src/widgets/SettingsDialog.qml:39
-#, kde-format
-msgid "Fit"
-msgstr "Adapter"
+#: src/widgets/SettingsDialog.qml:93
+msgid "Behavior"
+msgstr "Comportement"
 
-#: src/widgets/SettingsDialog.qml:40
-#, kde-format
-msgid "Fit the previews and preserve the aspect ratio."
-msgstr "Ajuster les aperçus et maintenir le rapport d'aspect."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bc4155ffe9941a5cf66060c999023129b29fac22bf7bdd3b97a6ee452c8bfc1d",
+# "contextual:fe9f86d85b120be6cc444c5e2ad22d806d570014e1f419273589b0b3ee674bca"]]
+#: src/widgets/SettingsDialog.qml:38
+msgid "Best for a single paragraph or one compact block of text."
+msgstr "Idéal pour un paragraphe unique ou un bloc de texte compact"
 
-#: src/widgets/SettingsDialog.qml:52
-#, kde-format
-msgid "Image Titles"
-msgstr "Titres des images"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["766deea5c44684706dfb70ef665ad06e4b2d6ec6533f55084ed9341c131f2de7",
+# "contextual:5755d16da85a5b230884b6b01ae97f3934d2f842d9bfb1852471dac1273a5c89"]]
+#: src/widgets/SettingsDialog.qml:28
+msgid ""
+"Best for article-style pages or screenshots with one vertical column of "
+"text."
+msgstr ""
+"Idéal pour les pages au format article ou les captures d'écran avec une "
+"seule colonne de texte"
 
-#: src/widgets/SettingsDialog.qml:53
-#, kde-format
-msgid "Show the file name of the images."
-msgstr "Afficher le nom des fichiers d'images"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3b2aa785a1238dcb42b726e6fd009b2b6f7458caa02f605d5828ba3f0e86587d",
+# "contextual:1801736dd90823f7b285c5094ebe0a988649873ff7a87b4f3855a9480ac2cb6c"]]
+#: src/widgets/SettingsDialog.qml:33
+msgid ""
+"Best for captions, labels, or any image that only contains one line of text."
+msgstr ""
+"Idéal pour les légendes, les étiquettes ou toute image ne contenant qu'une "
+"seule ligne de texte"
 
-#: src/widgets/SettingsDialog.qml:65
-#, kde-format
-msgid "GPS Tags"
-msgstr "Étiquettes GPS"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["36460135e9bf20ee6155aed2028f8282cda9a542a90d085c50607321e5c90a86",
+# "contextual:70870ff0eeb009d6cba4a3e52f2503069e5ef1758fa19a99561ba813d02183e1"]]
+#: src/widgets/SettingsDialog.qml:43
+msgid "Best for isolated words, buttons, and short labels."
+msgstr "Idéal pour les mots isolés, les boutons et les étiquettes courtes"
 
-#: src/widgets/SettingsDialog.qml:66
-#, kde-format
-msgid "Show GPS tags."
-msgstr "Afficher les étiquettes GPS"
+#: src/widgets/views/Viewer/OCROverlay.qml:119
+msgid "Call"
+msgstr "Appel"
 
-#: src/widgets/SettingsDialog.qml:80
-#, kde-format
-msgid "Viewer"
-msgstr "Afficheur"
+#: src/models/folders/placesmodel.cpp:20
+msgid "Camera"
+msgstr "Appareil photo"
 
-#: src/widgets/SettingsDialog.qml:85
-#, kde-format
-msgid "Tag Bar"
-msgstr "Barre d'étiquettes"
+#: src/models/folders/placesmodel.cpp:108
+#: src/models/folders/placesmodel.cpp:110
+#: src/models/folders/placesmodel.cpp:112
+#: src/models/folders/placesmodel.cpp:114
+#: src/models/folders/placesmodel.cpp:116
+#: src/models/folders/placesmodel.cpp:118
+msgid "Categories"
+msgstr "Catégories"
 
-#: src/widgets/SettingsDialog.qml:86
-#, kde-format
+#: src/models/folders/placesmodel.cpp:21 src/widgets/SettingsDialog.qml:111
+#: src/widgets/ShortcutsDialog.qml:33
+msgid "Collection"
+msgstr "Collection"
+
+#: src/main.qml:511
+msgid "Collections"
+msgstr "Collections"
+
+#: src/widgets/SettingsDialog.qml:200
+msgid "Confidence Threshold"
+msgstr "Seuil de confiance"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cf9c17ef16fb87d67380567e0ab7f070e76608f2aa1a3bebf19fedf39c0d206b",
+# "contextual:a1a684685a9321422c7c9b517176a571763ba36acced95642bb9ec795cd6c5c2"]]
+#: src/view_models/PixMenu.qml:99
+msgid "Copy Path to Clipboard"
+msgstr "Copier le chemin dans le presse-papiers"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2e847b498e4673a8bdf831821dd54e28dd0d44a30d65d59a566301c9a6a4441c",
+# "contextual:7cd69b2e840715d86631da3b3757a67d6ef9fce57bb584886dbbe0b9be964588"]]
+#: src/models/gallery/gallery.cpp:440
+msgid "Could not delete the selected files."
+msgstr "Il n’a pas été possible de supprimer les fichiers sélectionnés."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["52760dd623bf731c1ff515acfd9221b8ed536ec215ea01aa58027a4ece7b92a9",
+# "contextual:79512b7d14b23883a0190e5e2b0b6b50080a572f646920b0737a826b5381582c"]]
+#: src/models/gallery/gallery.cpp:466
+msgid "Could not start deleting the selected files."
+msgstr ""
+"Il n’a pas été possible de commencer la suppression des fichiers "
+"sélectionnés."
+
+#: src/widgets/views/Viewer/OCROverlay.qml:161
+msgid "Create Event"
+msgstr "Créer un évènement"
+
+#: src/main.qml:250 src/view_models/PixGrid.qml:234
+msgid "Date"
+msgstr "Date"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["28f2ce82d1c5ec3692ba8111c9ce49e16b24fe0cc76ccca86ce612f473e74c63",
+# "contextual:c90de70db97024c651d30b1930b4bbead8ab93c535d7074330723919fff8cfbb"]]
+#: src/main.qml:322 src/main.qml:656 src/main.qml:657
+msgid "Date (newest)"
+msgstr "Date (nouvelle)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2d975f9f1c6107f7c6143cb353d8ea3a17c528c0489cf55dea6cdccc566fda97",
+# "contextual:c90de70db97024c651d30b1930b4bbead8ab93c535d7074330723919fff8cfbb"]]
+#: src/main.qml:331 src/main.qml:656 src/main.qml:657
+msgid "Date (oldest)"
+msgstr "Date (anciennelle)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["76ab9a6925dd751cdc976c0a29366b05bc29b8dbafaa61644abeee728c256504",
+# "contextual:2547c1d54abc0802e7cf829d5beb73097178f1c777b7d713c3203bf628e7099b"]]
+#: src/widgets/ShortcutsDialog.qml:123
+msgid "Decrease Thumbnail Size"
+msgstr "Diminuer la taille de la miniature"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d80c5fb15f3808bedfccceb69484d9c7697e70383b92d3ea60942a3a111367d9",
+# "contextual:3f3303b63fea0400f79c4ea04267465cbdc9a28a1e69f72a0f67f8933bc6786b"]]
+#: src/widgets/ShortcutsDialog.qml:214
+msgid "Delete Image"
+msgstr "Supprimer une image"
+
+#: src/main.qml:271 src/view_models/PixGrid.qml:255
+msgid "Descending"
+msgstr "Décroissant"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4e1a3d53e8e51ccfd9dda343c26d588fd43356bf84b618e026e270852c8c206f",
+# "contextual:5e6cdab1af4a9f70903d35d45f1fdff33d0c1f043b9b329d5f8360f744e34aa7"]]
+#: src/widgets/SettingsDialog.qml:23
+msgid "Detect both the page layout and its rotation before reading the text."
+msgstr ""
+"Détermine à la fois le format de la page et son orientation avant la lecture"
+" du texte"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7e153d7902990145d0c6e1a8af8474b2006a8c8c297005ed534dd1d9415b48d2",
+# "contextual:1f9e4f65c4f86faf11f763e5e996c8d8a5a570f0e1e2ce8ae99c2c6d5d3ee52c"]]
+#: src/widgets/SettingsDialog.qml:160
+msgid "Detect selectable text in images while viewing them."
+msgstr ""
+"Détection du texte sélectionnable dans les images pendant leur affichage."
+
+#: src/main.cpp:119 src/main.cpp:120
+msgid "Developer"
+msgstr "Développeur"
+
+#: src/models/folders/placesmodel.cpp:17
+msgid "Downloads"
+msgstr "Téléchargements"
+
+#: src/widgets/AppView.qml:279
+msgid "Drag and drop images here."
+msgstr "Glisser et déposer des images ici."
+
+#: src/widgets/SettingsDialog.qml:291
 msgid "Easy way to add, remove and modify the tags of the current image."
 msgstr ""
 "Une façon simple d'ajouter, de supprimer et de modifier des étiquettes dans "
 "l'image courante."
 
-#: src/widgets/SettingsDialog.qml:98
-#, kde-format
-msgid "Preview Bar"
-msgstr "Barre d'aperçu"
+#: src/view_models/PixMenu.qml:71
+msgid "Edit"
+msgstr "Modifier"
 
-#: src/widgets/SettingsDialog.qml:111
-#, kde-format
-msgid "Configure settings for text detection in images."
-msgstr "Configurez les paramètres de détection de texte dans les images."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6e1c445da880798f0d75f53171a564410fc4c6a4aa73139340a47dda128c4546",
+# "contextual:b06c9e6875af12aa0d56120dd9341ac4bf382ea626c2c6320a8f678b15705d56"]]
+#: src/widgets/SettingsDialog.qml:159
+msgid "Enable Text Detection"
+msgstr "Activer la détection du texte."
 
-#: src/widgets/SettingsDialog.qml:125
-#, kde-format
-msgid "Sources"
-msgstr "Sources"
+#: src/models/folders/placesmodel.cpp:16
+msgid "Favorites"
+msgstr "Favoris"
 
-#: src/widgets/SettingsDialog.qml:164
-#, kde-format
-msgid "Add"
-msgstr "Ajouter"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cc7ebbbd3752c776991da40609d16e4cf1e06d27cd9cdc6321e01826eceada58",
+# "contextual:a8d970eaae03804edb51d0320a089e0c1035bcff88dc3093fd6388c25a7a041b"]]
+#: src/widgets/AppView.qml:327
+msgid "File Information"
+msgstr "Informations sur le fichier"
 
-#: src/widgets/Sidebar.qml:56
-#, kde-format
-msgid "Bookmarks!"
-msgstr "Signets !"
+#: src/widgets/AppView.qml:350
+msgid "File was tagged successfully"
+msgstr "Le fichier a été étiqueté avec succès."
 
-#: src/widgets/Sidebar.qml:57
-#, kde-format
-msgid "Your bookmarks will be listed here"
-msgstr "Vos signets seront listés ici."
+#: src/widgets/SettingsDialog.qml:115
+msgid "Fit"
+msgstr "Adapter"
 
-#: src/widgets/views/Cloud/CloudView.qml:33
-#, kde-format
-msgid "Loading content!"
-msgstr "Chargement en cours du contenu !"
+#: src/widgets/SettingsDialog.qml:116
+msgid "Fit the previews and preserve the aspect ratio."
+msgstr "Ajuster les aperçus et maintenir le rapport d'aspect."
 
-#: src/widgets/views/Cloud/CloudView.qml:35
-#, kde-format
-msgid "Nothing here"
-msgstr "Rien ici"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9a2ff92a1c3850285768867da3d9fb428d27ff8c847450fbb368bc4f4a2d7818",
+# "contextual:e6fe9825c418b7dacd13db38b31e70d29459475b610345033a14d5308452f16a"]]
+#: src/widgets/ShortcutsDialog.qml:264
+msgid "Focus Tag Bar"
+msgstr "Focaliser la barre des étiquettes"
 
-#: src/widgets/views/Cloud/CloudView.qml:38
-#, kde-format
-msgid "Almost ready!"
-msgstr "Presque prêt !"
-
-#: src/widgets/views/Cloud/CloudView.qml:40
-#, kde-format
-msgid "Make sure you're online and your cloud account is working"
-msgstr ""
-"Veuillez vous assurer que vous êtes connecté et que votre compte sur le "
-"« Cloud » est en fonctionnement"
-
-#: src/widgets/views/CollectionView.qml:144
-#, kde-format
-msgid "Toggle sidebar"
-msgstr "Afficher / Masquer le panneau latéral"
-
-#: src/widgets/views/Folders/FoldersView.qml:69
-#, kde-format
-msgid "New Folder"
-msgstr "Nouveau dossier"
-
-#: src/widgets/views/Folders/FoldersView.qml:76
-#, kde-format
-msgid "Filter %1 folder"
-msgid_plural "Filter %1 folders"
-msgstr[0] "Filtrer le dossier %1"
-msgstr[1] "Filtrer les %1 dossiers"
-
-#: src/widgets/views/Folders/FoldersView.qml:110
-#, kde-format
-msgid "No Folders!"
-msgstr "Aucun dossier !"
-
-#: src/widgets/views/Folders/FoldersView.qml:110
-#, kde-format
-msgid "Nothing Here!"
-msgstr "Rien ici !"
-
-#: src/widgets/views/Folders/FoldersView.qml:111
-#, kde-format
-msgid "Add new image sources."
-msgstr "Ajouter de nouvelles sources d'images."
-
-#: src/widgets/views/Folders/FoldersView.qml:111
-#, kde-format
-msgid "Try something different."
-msgstr "Veuillez essayer quelque chose de différent."
-
-#: src/widgets/views/Folders/FoldersView.qml:218
-#, kde-format
+#: src/widgets/views/Folders/FoldersView.qml:195
 msgid "Folder is empty!"
 msgstr "Le dossier est vide !"
 
-#: src/widgets/views/Folders/FoldersView.qml:219
-#, kde-format
-msgid "There're no images in this folder. %1"
-msgstr "Il n'y a aucune image dans ce dossier. %1"
+#: src/widgets/SettingsDialog.qml:257
+msgid "Free"
+msgstr "Libre"
 
-#: src/widgets/views/Folders/FoldersView.qml:234
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ef91a2fbc5ce51fcbbce4ef9d468e294c3e13a82a4cfdf01f4bf89558fb033eb",
+# "contextual:2fd677c2c70689e7d01dc4db709fd4d055f7108f7560ccbedd661b0e8986fb3c"]]
+#: src/widgets/ShortcutsDialog.qml:247
+msgid "Fullscreen"
+msgstr "Afficher en plein écran"
+
+#: src/widgets/SettingsDialog.qml:141
+msgid "GPS Tags"
+msgstr "Étiquettes GPS"
+
+#: src/main.qml:502
+msgid "Gallery"
+msgstr "Galerie"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["22d51e852503cd3eadf9ec409424d80f40f084821567cb6ce7fc2803a620669b",
+# "contextual:851fcc56d0cff20296dc703e00d12e9688b058d74a04293dcde3fe89ee79f0bf"]]
+#: src/widgets/ShortcutsDialog.qml:282
+msgid "General"
+msgstr "Général"
+
+#: src/view_models/PixMenu.qml:83
+msgid "Go to Folder"
+msgstr "Se déplacer dans un dossier"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["48616f4e7ff59bdf5efde8f3f556769f4bcdbbbd72722a0e85f54d4cf3df9daa",
+# "contextual:cf5a8fc1dc39ef113e14b1d003dc21d95b3f4dc5feb5d393e4a52692aa40c786"]]
+#: src/widgets/SettingsDialog.qml:278
+msgid "Hide Viewer Chrome in Full Screen"
+msgstr "Cacher la barre Chrome du visualiseur en plein écran."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["56d497b91056b4d174fb31659734d244ba759784fea72f7f58c34667d59cbc94",
+# "contextual:5a8e35d32360667e259a0e858a577c21eff6172618bb3dc4e053d2a4dc3d5613"]]
+#: src/widgets/SettingsDialog.qml:279
+msgid "Hide the header while viewing images in full screen."
+msgstr "Cacher le titre lors de l'affichage des images en plein écran."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["001b676c7230e968e2ab9b8e4f1bd86067ceab27f30cedd8ca5ed0a2041883c8",
+# "contextual:887b56ad34243d8a300003aff3bfa937687d0aafa770e27b26a3ef30e7b75b2f"]]
+#: src/widgets/SettingsDialog.qml:215
+msgid "Highlight Units"
+msgstr "Sélectionner les unités à mettre en évidence."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9dbcc5936dfa17f614f185df05a244d35590238c828d24fda90bd07c94edd9e8",
+# "contextual:466c9ece0d9c14649a2e92e65f431bb23e9ecc6907894d64db7e8a10871ec2d9"]]
+#: src/widgets/SettingsDialog.qml:68 src/widgets/SettingsDialog.qml:74
+msgid "Highlight each detected word separately."
+msgstr "Mettre en évidence chaque mot détecté séparément."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["78f6fba7a5fbe1ac63391e63c0f03e0c37be1df30eecb66929a79aa8f0df5dd1",
+# "contextual:62af4d95d7fc14e85bcb715b85027371c1c35f8f5c01017f5f69aee777b6958d"]]
+#: src/widgets/SettingsDialog.qml:70
+msgid "Highlight full lines of text for easier reading."
+msgstr ""
+"Mettre en évidence des lignes entières de texte pour une meilleure "
+"lisibilité."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c8429141494aef68b081184cd311c6a8f3a3f80d95423d7085eaacb42af8e1f4",
+# "contextual:87910d8520bb4e09c6677857622f96329dd6c62ecc0c5b36b04ce87fbb74fdc6"]]
+#: src/widgets/SettingsDialog.qml:72
+msgid "Highlight larger paragraph blocks instead of smaller fragments."
+msgstr ""
+"Mettre en évidence de plus grands blocs de paragraphe plutôt que de plus "
+"petits fragments."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["28b655be19d0015e559f7bc84942675886b217e97924433a56e3a382c690b08f",
+# "contextual:0b165b07e4a0d780ab8ce191d3c3a7832b0f6cc2f6fdc83a645a5b0ac1aadb3e"]]
+#: src/widgets/SettingsDialog.qml:85
+msgid ""
+"Hold Shift and drag a rectangle to select every detected block inside the "
+"area."
+msgstr ""
+"Maintenez la touche Shift enfoncée et faites glisser le curseur sur les "
+"blocs de texte pour les ajouter un par un à la sélection."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bfe69971a51e368361fe8789c97d869704304ec64c39ceab4a122d3fe2fc126f",
+# "contextual:a4853d2acb68c1ee7ef4a937ea38a2136a28e95a901fe82cba35fc15317c9641"]]
+#: src/widgets/SettingsDialog.qml:83 src/widgets/SettingsDialog.qml:87
+msgid ""
+"Hold Shift and drag across text blocks to add them one by one to the "
+"selection."
+msgstr ""
+"Maintenez la touche Shift enfoncée et faites glisser un rectangle pour "
+"sélectionner tous les blocs de texte détectés dans cette zone."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["291290678177c7ca5ff6895864b500261b2c937d44d65c1abd8ae21e601f9dd4",
+# "contextual:f6c5f3d35d1465e285c371e92c9972914e09eeef5c4e63728980913a5ee68e2f"]]
+#: src/widgets/SettingsDialog.qml:321
+msgid "How long each image is shown before advancing."
+msgstr ""
+"Indiquez la durée pendant laquelle chaque image est affichée avant de passer"
+" à la suivante."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f25237bf2c7ccfbec53c280a4a0ad1025a884f04b81d757bae51a53b87065876",
+# "contextual:9bf3a791dc73fffc89bfc31cc9c9d0c8da2eefa2389590341f71c8a10d6685ee"]]
+#: src/widgets/SettingsDialog.qml:201
+msgid ""
+"Ignore OCR results below this confidence percentage. Lower values keep more "
+"text but may include more mistakes."
+msgstr ""
+"Ignorerez les résultats de la reconnaissance optique de caractères si leur "
+"niveau de confiance est inférieur à ce pourcentage. Des valeurs plus basses "
+"conservent plus de texte, mais peuvent contenir davantage d’erreurs."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4db30c0ebeacf8dfba2b0b879aefc3f4e2acd5e37019ae77e8f8e13326111e6a",
+# "contextual:698f0db5ca702d40f11992dee8e3fc5663300aabf0d807c8b8d1128873fa7027"]]
+#: src/widgets/ShortcutsDialog.qml:56
+msgid "Image Info"
+msgstr "Informations sur l'image"
+
+#: src/widgets/SettingsDialog.qml:172
+msgid "Image Preprocessing"
+msgstr "Prétraitement d'image"
+
+#: src/view_models/PixGrid.qml:146
+msgid "Image Text (OCR)"
+msgstr "Texte d'image (OCR)"
+
+#: src/widgets/SettingsDialog.qml:128
+msgid "Image Titles"
+msgstr "Titres des images"
+
+#: src/widgets/views/Viewer/Viewer.qml:145
+msgid "Image file copied!"
+msgstr "Fichier d'image copié !"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7cc3abd7d4e70d538ecdb24bc0da9e5c5c531930330c308c45b1a6ee5a5e1d90",
+# "contextual:d72909a3ab2438c1e7a7d54fd149cbb9a5b73c2496c04e12cbd490a377537fba"]]
+#: src/widgets/SettingsDialog.qml:173
+msgid ""
+"Improve contrast before recognition. Helpful for photos and low-contrast "
+"scans, but it can be slower."
+msgstr ""
+"Améliorez le contraste des images avant leur reconnaissance. Cela est utile "
+"pour les photos et les scans à faible contraste, mais cela peut ralentir le "
+"processus."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0f6a66b115932a139648ce300ee4157088f07248300d40aba0e58d860e076b20",
+# "contextual:d3b2043153c0bd07856965eb02a5f2e77ce60bf1ff922796f71d38c403c9abb9"]]
+#: src/widgets/ShortcutsDialog.qml:106
+msgid "Increase Thumbnail Size"
+msgstr "Augmenter la taille de la miniature"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9a039e7b1064c767cb1def043a9cc787e3c7794f718038c26a90538cd4368937",
+# "contextual:71ebec44eb7467b9c64e899cbbb4c311fd4dd433cc416ed6b06f018affd45ec1"]]
+#: src/widgets/SettingsDialog.qml:18
+msgid "Let Pix choose the most suitable page layout automatically."
+msgstr ""
+"Permettez à Pix de choisir automatiquement le layout de page le plus "
+"approprié."
+
+#: src/widgets/SettingsDialog.qml:231
+msgid "Line"
+msgstr "Ligne"
+
+#: src/models/folders/placesmodel.cpp:91
+msgid "Locations"
+msgstr "Emplacements"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3b4d48ab7958fad7fd309e951c84ce8fce8aef4dabf8c2b7b8b9f9c92ab5055b",
+# "contextual:bbf6feb634c94799c260c4602fa7c2fb95f0ff054cf9734d36ab0dd3fef964f3"]]
+#: src/widgets/SettingsDialog.qml:337
+msgid "Loop"
+msgstr ""
+"Reprenez la lecture depuis la première image après avoir atteint la fin de "
+"la liste."
+
+#: src/view_models/PixGrid.qml:177
+msgid "M"
+msgstr "M"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0696ca628de656328306ac30e310af2b47618e6f62cb50a2bf88b18b10c343b6",
+# "contextual:331b17ef23d0277d05acfea2fb967ad7063ebec6b9d4d43e1e6d2df532c76a75"]]
+#: src/widgets/ShortcutsDialog.qml:289
+msgid "Main View"
+msgstr "Vue principale"
+
+#: src/widgets/views/Viewer/OCROverlay.qml:138
+msgid "Message"
+msgstr "Message"
+
+#: src/main.qml:232 src/view_models/PixGrid.qml:214
+msgid "Modified"
+msgstr "Modifié"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["33d4b7056313bfb6b0dc1a2a58c3e5c54c525bb483daae78ee106ff395a21931",
+# "contextual:c90de70db97024c651d30b1930b4bbead8ab93c535d7074330723919fff8cfbb"]]
+#: src/main.qml:657
+msgid "Modified (newest)"
+msgstr "Modifié (nouveau)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6489f38c683fe215f647af98344b8cfc95f0331f7a894d17cc77988ca212e972",
+# "contextual:c90de70db97024c651d30b1930b4bbead8ab93c535d7074330723919fff8cfbb"]]
+#: src/main.qml:657
+msgid "Modified (oldest)"
+msgstr "Modifié (ancien)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["99ef7ceb602bb9290f11eb17aef423abde61a83bde7ec0a209498c6fca3e2b97",
+# "contextual:0c770734399d6dffb7621a0212ff8774ca72626ca310ee6649dc0ff3a1ef4771"]]
+#: src/main.qml:304 src/main.qml:656
+msgid "Name (A-Z)"
+msgstr "Nom (A-Z)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1661e2344690a66ea348cabd6631f364054835aef20eaacbc64d182801522929",
+# "contextual:0c770734399d6dffb7621a0212ff8774ca72626ca310ee6649dc0ff3a1ef4771"]]
+#: src/main.qml:313 src/main.qml:656
+msgid "Name (Z-A)"
+msgstr "Nom (Z-A)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0611f50252d8d222e98057b1a613c78425ba41f39edbddb85001a3510b024237",
+# "contextual:9a04f41a763d37db3e47c4b7b34aa222ff79b109cf6e6bb4b0f0a39ab7c78ba9"]]
+#: src/widgets/ShortcutsDialog.qml:148
+msgid "Next Image"
+msgstr "Image suivante"
+
+#: src/widgets/views/Folders/FoldersView.qml:83
+msgid "No Folders!"
+msgstr "Aucun dossier !"
+
+#: src/widgets/views/Tags/TagsView.qml:27
+msgid "No Pics in %1!"
+msgstr "Aucune image dans %1 !"
+
+#: src/widgets/views/Gallery/GalleryView.qml:28
+#: src/widgets/views/Viewer/PixViewer.qml:336
+msgid "No Pics!"
+msgstr "Aucune image !"
+
+#: src/widgets/views/Tags/TagsSidebar.qml:267
+msgid "No Tags!"
+msgstr "Aucune étiquette !"
+
+#: src/widgets/views/Folders/FoldersView.qml:218
 msgid "No images."
 msgid_plural "%1 images"
 msgstr[0] "Aucune image."
 msgstr[1] "%1 images."
 
-#: src/widgets/views/Gallery/GalleryView.qml:20
-#: src/widgets/views/Tags/TagsSidebar.qml:67
-#: src/widgets/views/Viewer/PixViewer.qml:211
-#, kde-format
-msgid "No Pics!"
-msgstr "Aucune image !"
+#: src/models/gallery/gallery.cpp:231
+msgid "No sources found to scan."
+msgstr "Aucune source trouvée à analyser."
 
-#: src/widgets/views/Gallery/GalleryView.qml:21
-#: src/widgets/views/Tags/TagsSidebar.qml:68
-#, kde-format
+#: src/widgets/views/Folders/FoldersView.qml:83
+msgid "Nothing Here!"
+msgstr "Rien ici !"
+
+#: src/widgets/views/Gallery/GalleryView.qml:29
 msgid "Nothing here. You can add new sources or open an image."
 msgstr ""
 "Rien ici. Vous pouvez ajouter de nouvelles sources ou ouvrir une image."
 
-#: src/widgets/views/Gallery/GalleryView.qml:31
-#, kde-format
-msgid "Add sources"
-msgstr "Ajouter de nouvelles sources"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a450f8c13d220f263109a152cc45e347a2d37b880e338089f52da03b4f3caae0",
+# "contextual:f995097f08ed2a39ad1949029b534f77031f61b245dddd784ee604587a16736e"]]
+#: src/widgets/ShortcutsDialog.qml:180
+msgid "Open Editor"
+msgstr "Ouvrir l'éditeur"
 
-#: src/widgets/views/Tags/TagsSidebar.qml:68
-#, kde-format
-msgid "No results found."
-msgstr "Aucun résultat trouvé."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["26b7f528019198ad174fa6c5444879008bcbf2d2d49c871dfe374e26b7dacc4f",
+# "contextual:1094a561b23180c9741c7e50c5aa11687e5cec90ae72957cc7b5fbe507bed272"]]
+#: src/widgets/ShortcutsDialog.qml:40
+msgid "Open Image"
+msgstr "Ouvrir l'image"
 
-#: src/widgets/views/Tags/TagsSidebar.qml:94
-#, kde-format
-msgid "Filter %1 tag"
-msgid_plural "Filter %1 tags"
-msgstr[0] "Filtrer l'étiquette %1"
-msgstr[1] "Filtrer les %1 étiquettes"
-
-#: src/widgets/views/Tags/TagsSidebar.qml:103
-#, kde-format
-msgid "New tag"
-msgstr "Nouvelle étiquette"
-
-#: src/widgets/views/Tags/TagsSidebar.qml:143
-#, kde-format
-msgid "qrc:/assets/add-image.svg"
-msgstr "qrc : /assets/add-image.svg"
-
-#: src/widgets/views/Tags/TagsSidebar.qml:144
-#, kde-format
-msgid "No Tags!"
-msgstr "Aucune étiquette !"
-
-#: src/widgets/views/Tags/TagsSidebar.qml:145
-#, kde-format
-msgid "You can create new tags to organize your gallery"
-msgstr "Vous pouvez créer de nouvelles étiquettes pour organiser votre galerie"
-
-#: src/widgets/views/Tags/TagsSidebar.qml:166
-#: src/widgets/views/Tags/TagsSidebar.qml:206
-#, kde-format
-msgid "GPS based locations"
-msgstr "Emplacement reposant sur la localisation GPS"
-
-#: src/widgets/views/Tags/TagsSidebar.qml:205
-#, kde-format
-msgid "Filters"
-msgstr "Filtres"
-
-#: src/widgets/views/Tags/TagsSidebar.qml:239
-#, kde-format
-msgid "Sunday"
-msgstr "Dimanche"
-
-#: src/widgets/views/Tags/TagsSidebar.qml:247
-#, kde-format
-msgid "PNGs"
-msgstr "PNG"
-
-#: src/widgets/views/Tags/TagsSidebar.qml:271
-#, kde-format
-msgid "Paint"
-msgstr "Dessiner"
-
-#: src/widgets/views/Tags/TagsSidebar.qml:279
-#, kde-format
-msgid "Animals"
-msgstr "Animaux"
-
-#: src/widgets/views/Tags/TagsView.qml:27
-#, kde-format
-msgid "No Pics in %1!"
-msgstr "Aucune image dans %1 !"
-
-#: src/widgets/views/Tags/TagsView.qml:28
-#, kde-format
-msgid "There're no pics associated with the tag"
-msgstr "Aucune image n'est associée à cette étiquette."
-
-#: src/widgets/views/Viewer/OCROverlay.qml:47
-#, kde-format
-msgid "Select all"
-msgstr "Tout sélectionner"
-
-#: src/widgets/views/Viewer/OCROverlay.qml:53
-#, kde-format
-msgid "Call"
-msgstr "Appel"
-
-#: src/widgets/views/Viewer/OCROverlay.qml:65
-#, kde-format
-msgid "Save as Contact"
-msgstr "Enregistrer comme contact"
-
-#: src/widgets/views/Viewer/OCROverlay.qml:72
-#, kde-format
-msgid "Message"
-msgstr "Message"
-
-#: src/widgets/views/Viewer/OCROverlay.qml:85
-#, kde-format
+#: src/widgets/views/Viewer/OCROverlay.qml:151
 msgid "Open Link"
 msgstr "Ouvrir un lien"
 
-#: src/widgets/views/Viewer/OCROverlay.qml:95
-#, kde-format
-msgid "Create Event"
-msgstr "Créer un évènement"
-
-#: src/widgets/views/Viewer/OCROverlay.qml:102
-#, kde-format
-msgid "Save to Note"
-msgstr "Enregistrer dans une note"
-
-#: src/widgets/views/Viewer/OCROverlay.qml:109
-#, kde-format
-msgid "Search Selected Text on Google..."
-msgstr "Rechercher le texte sélectionné sur Google..."
-
-#: src/widgets/views/Viewer/PixViewer.qml:102
-#, kde-format
-msgid "Previous"
-msgstr "Précédent"
-
-#: src/widgets/views/Viewer/PixViewer.qml:162
-#, kde-format
-msgid "The current image file has been modified or removed externally"
-msgstr "Le fichier courant d'image a été modifié ou supprimé de l'extérieur."
-
-#: src/widgets/views/Viewer/PixViewer.qml:163
-#, kde-format
-msgid "The image was deleted"
-msgstr "L'image a été supprimée."
-
-#: src/widgets/views/Viewer/PixViewer.qml:163
-#, kde-format
-msgid "The image was modified"
-msgstr "L'image a été modifiée."
-
-#: src/widgets/views/Viewer/PixViewer.qml:169
-#, kde-format
-msgid "Reload"
-msgstr "Recharger"
-
-#: src/widgets/views/Viewer/PixViewer.qml:195
-#, kde-format
-msgid "Save"
-msgstr "Enregistrer"
-
-#: src/widgets/views/Viewer/PixViewer.qml:212
-#, kde-format
+#: src/widgets/views/Viewer/PixViewer.qml:337
 msgid "Open an image from your collection"
 msgstr "Ouvrir une image à partir de votre collection"
 
-#: src/widgets/views/Viewer/Viewer.qml:92
-#, kde-format
+#: src/widgets/AppView.qml:278
+msgid "Open images"
+msgstr "Ouvrir des images"
+
+#: src/main.cpp:115
+msgid "Organize, browse, and edit your images."
+msgstr "Organiser, naviguer et modifier vos images."
+
+#: src/models/folders/placesmodel.cpp:112
+msgid "PNG"
+msgstr "PNG"
+
+#: src/models/folders/placesmodel.cpp:114
+msgid "PSD"
+msgstr "PSD"
+
+#: src/widgets/SettingsDialog.qml:185
+msgid "Page Segmentation"
+msgstr "Segmentation de page"
+
+#: src/models/folders/placesmodel.cpp:118
+msgid "Paintings"
+msgstr "Dessins"
+
+#: src/widgets/SettingsDialog.qml:238
+msgid "Paragraph"
+msgstr "Paragraphe"
+
+#: src/models/folders/placesmodel.cpp:18
+msgid "Pictures"
+msgstr "Images"
+
+#: src/main.cpp:113
+msgid "Pix"
+msgstr "Pix"
+
+#: src/models/folders/placesmodel.cpp:69
+msgid "Places"
+msgstr "Emplacements"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["20326038710383aa4af8d96f737bb569b9b5d96979924818027508f8d18e0202",
+# "contextual:84782d9b59a23488332cfcaaf4bb797148ce8db30ed4a7ec0255924a29dae990"]]
+#: src/widgets/ShortcutsDialog.qml:306
+msgid "Preferences"
+msgstr "Préférences"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9e8bf4c5c3cb0c6b7343ff1b0c16b929556ca7cd6d9abb6ad868c86328f878be",
+# "contextual:94ac3ab4a98db25a05d5f250690677675208daafebbdbe5b198baa640cdad604"]]
+#: src/widgets/SettingsDialog.qml:316
+msgid "Presentation"
+msgstr "Présentation"
+
+#: src/widgets/SettingsDialog.qml:303
+msgid "Preview Bar"
+msgstr "Barre d'aperçu"
+
+#: src/view_models/PixGrid.qml:158
+msgid "Preview Size"
+msgstr "Présenter la taille"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fe0cc279c5396c4e9b532b93c36055c10e463cb51e24b0703b7509f40287c482",
+# "contextual:f55e72cc4628843c9a2c41f43301e28d617b570250c3864b543387bfb84c9604"]]
+#: src/widgets/ShortcutsDialog.qml:164
+msgid "Previous Image"
+msgstr "Image précédente"
+
+#: src/widgets/SettingsDialog.qml:264
+msgid "Rectangular"
+msgstr "Rectangulaire"
+
+#: src/widgets/views/Viewer/PixViewer.qml:295
+msgid "Reload"
+msgstr "Recharger"
+
+#: src/view_models/PixMenu.qml:108
+msgid "Remove"
+msgstr "Supprimer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0be12482ae1cc32e0f2a90b523a98f5bad0dfb77f5f0c8d273513433120895c0",
+# "contextual:55b81200e6353d8f95ee3e5be436a3644688705ca32467e9da49ce4cd47b919a"]]
+#: src/widgets/SettingsDialog.qml:338
+msgid "Restart from the first image after reaching the end."
+msgstr "Reprendre depuis la première image après avoir atteint la fin."
+
+#: src/view_models/PixGrid.qml:170
+msgid "S"
+msgstr "S"
+
+#: src/widgets/views/Viewer/PixViewer.qml:321
+msgid "Save"
+msgstr "Enregistrer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["73d9a34061de23d8402e9c04b70776fdd3857c432bfd81b8930b030512550647",
+# "contextual:791268ff144181dedb4acf15fa66317767ddb00c3304565b39942e7e8b952854"]]
+#: src/widgets/ShortcutsDialog.qml:197
+msgid "Save As"
+msgstr "Enregistrer sous"
+
+#: src/widgets/views/Viewer/OCROverlay.qml:131
+msgid "Save as Contact"
+msgstr "Enregistrer comme contact"
+
+#: src/widgets/views/Viewer/OCROverlay.qml:168
+msgid "Save to Note"
+msgstr "Enregistrer dans une note"
+
+#: src/widgets/AppView.qml:244
+msgid "Saved"
+msgstr "Enregistré"
+
+#: src/models/folders/placesmodel.cpp:19
+#: src/models/folders/placesmodel.cpp:110
+msgid "Screenshots"
+msgstr "Copies d'écran"
+
+#: src/widgets/views/Viewer/OCROverlay.qml:175
+msgid "Search Selected Text on Google..."
+msgstr "Rechercher le texte sélectionné sur Google..."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["aff0440927cb0e789c06ad0c09e526c3efd441a9c0812e6f4723c2aa02fd3c30",
+# "contextual:2c5d632afd18933a0610de8f128eade241c63f61422909f6a706caa84adfbc8e"]]
+#: src/main.qml:68 src/widgets/views/CollectionView.qml:117
+msgid "Search collections"
+msgstr "Rechercher collections"
+
+#: src/view_models/PixGrid.qml:107 src/widgets/views/Tags/TagsSidebar.qml:95
+msgid "Search image"
+msgid_plural "Search %1 images"
+msgstr[0] "Rechercher une image"
+msgstr[1] "Rechercher %1 images"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["59a113ad1d2211129b958644e75b9b4093e9b0e053eebb49b198850173d3a107",
+# "contextual:8d1faefe77ef602b9a5673231ceb03c86a9cefd06825e0ec4ef8da8de6f4390b"]]
+#: src/main.qml:66 src/main.qml:68 src/main.qml:69
+#: src/widgets/views/CollectionView.qml:117
+#: src/widgets/views/Gallery/GalleryView.qml:57
+msgid "Search pictures"
+msgstr "Rechercher photos"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["67b40c6aecae8b75a648105d53a6139432ac598c6f8e79b5fed955c8bbae349b",
+# "contextual:22aaf19fd818d86817c7ec761a6312e563076617d32ba348ef4a6a35e4fb791f"]]
+#: src/main.qml:66
+msgid "Search tags"
+msgstr "Rechercher des tags"
+
+#: src/view_models/PixMenu.qml:32
+msgid "Select"
+msgstr "Sélectionner"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["90f299e2edc2f46a53444abc451960ea74d3418257546ac5eaf6ebc88d580cf3",
+# "contextual:ae8015f20ee052278b0a3fd9b2d7a49d5618102dfee3a44d72a36a7604540dd5"]]
+#: src/widgets/ShortcutsDialog.qml:72
+msgid "Select Current Image"
+msgstr "Sélectionner l'image actuelle"
+
+#: src/widgets/ShortcutsDialog.qml:89
+#: src/widgets/views/Viewer/OCROverlay.qml:113
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7c4122bbc80ab3b81ccb07e87501ae79774e7ce0f3739ff7bed13181c018c4bf",
+# "contextual:bfd816420d1c9045c4f1f9ef86670f7a2b9f7571b2d511b9dd825e7d9428d238"]]
+#: src/widgets/SettingsDialog.qml:248
+msgid "Selection Mode"
+msgstr "Mode de sélection"
+
+#: src/main.qml:182 src/widgets/AppView.qml:67
+msgid "Settings"
+msgstr "Configuration"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1224a1cc563d17bd7a8da7ee70504ce6fac17008c5ce30b50e260b6440b61eab",
+# "contextual:47fc4318ef24703b2957c0a29fd543ecf89f98e1dc39de6a5aa2c9fca6c07288"]]
+#: src/main.qml:175 src/widgets/ShortcutsDialog.qml:26
+msgid "Shortcuts"
+msgstr "Raccourcis"
+
+#: src/widgets/SettingsDialog.qml:142
+msgid "Show GPS tags."
+msgstr "Afficher les étiquettes GPS"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["65beeb41ff072c1c5e59659d77c8e80794fa5c4371f2abddd82e05746113a6f8",
+# "contextual:58c27d3536a6b7da43d83cbd6e2c1796f15b828cff6aaa6cec10ca5c6163cdc1"]]
+#: src/widgets/ShortcutsDialog.qml:323
+msgid "Show Shortcuts"
+msgstr "Afficher les raccourcis"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["67c7194003d03b7b1632e3d570f52e9803726d193342dade20e505df250afc87",
+# "contextual:fc8e85b4d80c4b4c189bc5910c852cfb98983898e3126422d63856c216dfd86b"]]
+#: src/widgets/SettingsDialog.qml:304
+msgid "Show a strip of nearby images while viewing the current one."
+msgstr ""
+"Afficher une bande d'images voisines pendant la visualisation de l'image "
+"actuelle."
+
+#: src/widgets/SettingsDialog.qml:129
+msgid "Show the file name of the images."
+msgstr "Afficher le nom des fichiers d'images"
+
+#: src/widgets/SettingsDialog.qml:36
+msgid "Single Block"
+msgstr "Bloc unique"
+
+#: src/widgets/SettingsDialog.qml:26
+msgid "Single Column"
+msgstr "Colonne unique"
+
+#: src/widgets/SettingsDialog.qml:31
+msgid "Single Line"
+msgstr "Ligne unique"
+
+#: src/widgets/SettingsDialog.qml:41
+msgid "Single Word"
+msgstr "Mot unique"
+
+#: src/main.qml:241 src/view_models/PixGrid.qml:224
+msgid "Size"
+msgstr "Taille"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9634540b2e8dd0e8c891bc3ff45534f1c5ce5e194758ca520783013a0d245399",
+# "contextual:c90de70db97024c651d30b1930b4bbead8ab93c535d7074330723919fff8cfbb"]]
+#: src/main.qml:657
+msgid "Size (largest)"
+msgstr "Taille (plus grande)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7edc848c18a3270d0cc26792d646ac122ddd97d28dde46a1e0693f04e5143ddf",
+# "contextual:c90de70db97024c651d30b1930b4bbead8ab93c535d7074330723919fff8cfbb"]]
+#: src/main.qml:657
+msgid "Size (smallest)"
+msgstr "Taille (plus petite)"
+
+#: src/view_models/PixGrid.qml:159
+msgid "Size of the thumbnails in the collection views."
+msgstr "Taille des vignettes dans les affichages des collections."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2d5070b90defdffab77c82e26fb51461c2bce01702291b59a1527bf746c14e0a",
+# "contextual:283d8b0d39e34c27b6b86c9fa86489d8994924eaa7ff466119486c291cc26f09"]]
+#: src/widgets/SettingsDialog.qml:320
+msgid "Slide Interval"
+msgstr "Intervalle entre les diapositives"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fa9a9adc0b0b88c90322701486e0c91928fe4b3ae8fbf8f2b65765a5da7b1237",
+# "contextual:673d3cea9f49654edef87d2759ebab63f75c86d7fe143ed7652eb93689363638"]]
+#: src/main.qml:209 src/main.qml:290 src/main.qml:646
+msgid "Sort"
+msgstr "Trier"
+
+#: src/widgets/SettingsDialog.qml:351
+msgid "Sources"
+msgstr "Sources"
+
+#: src/widgets/SelectionBar.qml:53
+msgid "Tag"
+msgstr "Étiqueter"
+
+#: src/widgets/SettingsDialog.qml:290
+msgid "Tag Bar"
+msgstr "Barre d'étiquettes"
+
+#: src/widgets/AppView.qml:349
+msgid "Tagged"
+msgstr "Étiqueté"
+
+#: src/main.qml:520 src/models/folders/placesmodel.cpp:54
+#: src/models/folders/placesmodel.cpp:134
+msgid "Tags"
+msgstr "Étiquettes"
+
+#: src/widgets/SettingsDialog.qml:155
+msgid "Text Detection"
+msgstr "Détection de texte"
+
+#: src/widgets/views/Viewer/Viewer.qml:141
 msgid "Text copied!"
 msgstr "Texte copié !"
 
-#: src/widgets/views/Viewer/Viewer.qml:96
+#: src/widgets/views/Viewer/PixViewer.qml:288
+msgid "The current image file has been modified or removed externally"
+msgstr "Le fichier courant d'image a été modifié ou supprimé de l'extérieur."
+
+#: src/widgets/AppView.qml:245
+msgid "The image has been saved correctly."
+msgstr "L'image a été enregistrée correctement."
+
+#: src/widgets/views/Viewer/PixViewer.qml:289
+msgid "The image was deleted"
+msgstr "L'image a été supprimée."
+
+#: src/widgets/views/Viewer/PixViewer.qml:289
+msgid "The image was modified"
+msgstr "L'image a été modifiée."
+
+#: src/widgets/views/Folders/FoldersView.qml:196
+msgid "There're no images in this folder. %1"
+msgstr "Il n'y a aucune image dans ce dossier. %1"
+
+#: src/widgets/views/Tags/TagsView.qml:28
+msgid "There're no pics associated with the tag"
+msgstr "Aucune image n'est associée à cette étiquette."
+
+#: src/main.qml:223 src/view_models/PixGrid.qml:205
+msgid "Title"
+msgstr "Titre"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a0545420b39005a9084f1475ac7375ac97b5093a36d33fa3f2a0fcf94d3a9cac",
+# "contextual:c90de70db97024c651d30b1930b4bbead8ab93c535d7074330723919fff8cfbb"]]
+#: src/main.qml:657
+msgid "Title (A-Z)"
+msgstr "Titre (A-Z)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["61eaf8e18612b67d23b981b3cf64440276d4f506d92860822e0112236617630d",
+# "contextual:c90de70db97024c651d30b1930b4bbead8ab93c535d7074330723919fff8cfbb"]]
+#: src/main.qml:657
+msgid "Title (Z-A)"
+msgstr "Titre (Z-A)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e7cb95f1d5d75d1c9c9261b747154f77d25b103459714812fb991a14f27de7fa",
+# "contextual:e60787650271a26b6ec73dcf372fd1177e951e8371d4bcd9c83174caf5e7ff69"]]
+#: src/widgets/ShortcutsDialog.qml:231
+msgid "Toggle Slideshow"
+msgstr "Activer/désactiver diaporama"
+
+#: src/widgets/views/Folders/FoldersView.qml:84
+msgid "Try something different."
+msgstr "Veuillez essayer quelque chose de différent."
+
+#: src/models/folders/placesmodel.cpp:116
+msgid "Vectors"
+msgstr "Vecteurs"
+
+#: src/widgets/AppView.qml:249 src/widgets/SelectionBar.qml:45
+msgid "View"
+msgstr "Affichage"
+
+#: src/widgets/SettingsDialog.qml:274 src/widgets/ShortcutsDialog.qml:141
+msgid "Viewer"
+msgstr "Afficheur"
+
+#: src/widgets/SettingsDialog.qml:98
+msgid "Watch for changes in the collection sources."
+msgstr "Surveiller les modifications dans les sources de la collection."
+
+#: src/widgets/SettingsDialog.qml:224
+msgid "Word"
+msgstr "Mot"
+
+#: src/view_models/PixGrid.qml:185
+msgid "X"
+msgstr "X"
+
+#: src/view_models/PixGrid.qml:193
+msgid "XL"
+msgstr "XL"
+
+#: src/widgets/views/Tags/TagsSidebar.qml:268
+msgid "You can create new tags to organize your gallery"
+msgstr ""
+"Vous pouvez créer de nouvelles étiquettes pour organiser votre galerie"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["58888b99b892cc1ef327952f9c2e2abd23ecc69af7d0173ae6599a34d6b11c91",
+# "contextual:f839f0387306688b44368ca82f3d2aa4273758b873b21e37b8284836e6d494d4"]]
+#: src/main.cpp:117
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Créé par Nitrux | Construit avec MauiKit"
+
 #, kde-format
-msgid "Image file copied!"
-msgstr "Fichier d'image copié !"
+#~ msgid ""
+#~ "There are multiple windows still open. Are you sure you want to close the "
+#~ "application?"
+#~ msgstr ""
+#~ "Plusieurs fenêtres sont encore ouvertes. Voulez-vous vraiment fermer la "
+#~ "fenêtre de l'application ?"
+
+#, kde-format
+#~ msgid "UnFav it"
+#~ msgstr "Retirer des signets"
+
+#, kde-format
+#~ msgid "Info"
+#~ msgstr "Informations"
+
+#, kde-format
+#~ msgid "Share"
+#~ msgstr "Partager"
+
+#, kde-format
+#~ msgid "Open in new window"
+#~ msgstr "Ouvrir dans une nouvelle fenêtre"
+
+#, kde-format
+#~ msgid "Add to Album"
+#~ msgstr "Ajouter à l'album"
+
+#, kde-format
+#~ msgid "Save as"
+#~ msgstr "Enregistrer sous"
+
+#, kde-format
+#~ msgid "Open with"
+#~ msgstr "Ouvrir avec"
+
+#, kde-format
+#~ msgid "Open Location"
+#~ msgstr "Ouvrir un emplacement"
+
+#, kde-format
+#~ msgid "Open"
+#~ msgstr "Ouvrir"
+
+#, kde-format
+#~ msgid "Image Modified"
+#~ msgstr "Image modifiée"
+
+#, kde-format
+#~ msgid ""
+#~ "The image has been edited. Save or discard the changes before continuing"
+#~ msgstr ""
+#~ "L'image a été modifiée. Veuillez enregistrer ou annuler les modifications "
+#~ "avant de poursuivre."
+
+#, kde-format
+#~ msgid "Discard"
+#~ msgstr "Annuler"
+
+#, kde-format
+#~ msgid "Delete %1 file?"
+#~ msgid_plural "Delete %1 files?"
+#~ msgstr[0] "Supprimer le fichier %1 ?"
+#~ msgstr[1] "Supprimer les %1 fichiers ?"
+
+#, kde-format
+#~ msgid "Are sure you want to delete this file? This action can not be undone."
+#~ msgid_plural ""
+#~ "Are sure you want to delete these files? This action can not be undone."
+#~ msgstr[0] ""
+#~ "Voulez-vous vraiment supprimer ce fichier ? Cette action ne peut être "
+#~ "annulée."
+#~ msgstr[1] ""
+#~ "Voulez-vous vraiment supprimer ces fichiers ? Cette action ne peut être "
+#~ "annulée."
+
+#, kde-format
+#~ msgid "Cancel"
+#~ msgstr "Annuler"
+
+#, kde-format
+#~ msgid "Enable Auto Detection"
+#~ msgstr "Activer la détection automatique"
+
+#, kde-format
+#~ msgid "Enable image preprocessing."
+#~ msgstr "Activer le prétraitement d'image."
+
+#, kde-format
+#~ msgid "Auto OSD"
+#~ msgstr "Incrustation Vidéo Auto"
+
+#, kde-format
+#~ msgid "Text Block Detection"
+#~ msgstr "Détection de bloc de texte"
+
+#, kde-format
+#~ msgid "Text Block Selection"
+#~ msgstr "Sélection de bloc de texte"
+
+#, kde-format
+#~ msgid ""
+#~ "For selecting multiple blocks in the free mode, hold down the Shift key "
+#~ "while moving around."
+#~ msgstr ""
+#~ "Pour sélectionner plusieurs blocs en mode libre, veuillez maintenir la "
+#~ "touche « Maj » enfoncée tout en vous déplaçant."
+
+#, kde-format
+#~ msgid "Un/Fav"
+#~ msgstr "Ajouter / Retirer des signets"
+
+#, kde-format
+#~ msgid "Export"
+#~ msgstr "Exporter"
+
+#, kde-format
+#~ msgid "Configure settings for text detection in images."
+#~ msgstr "Configurez les paramètres de détection de texte dans les images."
+
+#, kde-format
+#~ msgid "Bookmarks!"
+#~ msgstr "Signets !"
+
+#, kde-format
+#~ msgid "Your bookmarks will be listed here"
+#~ msgstr "Vos signets seront listés ici."
+
+#, kde-format
+#~ msgid "Loading content!"
+#~ msgstr "Chargement en cours du contenu !"
+
+#, kde-format
+#~ msgid "Nothing here"
+#~ msgstr "Rien ici"
+
+#, kde-format
+#~ msgid "Almost ready!"
+#~ msgstr "Presque prêt !"
+
+#, kde-format
+#~ msgid "Make sure you're online and your cloud account is working"
+#~ msgstr ""
+#~ "Veuillez vous assurer que vous êtes connecté et que votre compte sur le "
+#~ "« Cloud » est en fonctionnement"
+
+#, kde-format
+#~ msgid "Toggle sidebar"
+#~ msgstr "Afficher / Masquer le panneau latéral"
+
+#, kde-format
+#~ msgid "New Folder"
+#~ msgstr "Nouveau dossier"
+
+#, kde-format
+#~ msgid "Filter %1 folder"
+#~ msgid_plural "Filter %1 folders"
+#~ msgstr[0] "Filtrer le dossier %1"
+#~ msgstr[1] "Filtrer les %1 dossiers"
+
+#, kde-format
+#~ msgid "Add sources"
+#~ msgstr "Ajouter de nouvelles sources"
+
+#, kde-format
+#~ msgid "No results found."
+#~ msgstr "Aucun résultat trouvé."
+
+#, kde-format
+#~ msgid "Filter %1 tag"
+#~ msgid_plural "Filter %1 tags"
+#~ msgstr[0] "Filtrer l'étiquette %1"
+#~ msgstr[1] "Filtrer les %1 étiquettes"
+
+#, kde-format
+#~ msgid "New tag"
+#~ msgstr "Nouvelle étiquette"
+
+#, kde-format
+#~ msgid "qrc:/assets/add-image.svg"
+#~ msgstr "qrc : /assets/add-image.svg"
+
+#, kde-format
+#~ msgid "GPS based locations"
+#~ msgstr "Emplacement reposant sur la localisation GPS"
+
+#, kde-format
+#~ msgid "Filters"
+#~ msgstr "Filtres"
+
+#, kde-format
+#~ msgid "Sunday"
+#~ msgstr "Dimanche"
+
+#, kde-format
+#~ msgid "PNGs"
+#~ msgstr "PNG"
+
+#, kde-format
+#~ msgid "Paint"
+#~ msgstr "Dessiner"
+
+#, kde-format
+#~ msgid "Animals"
+#~ msgstr "Animaux"
+
+#, kde-format
+#~ msgid "Previous"
+#~ msgstr "Précédent"
 
 #~ msgid "Sort by"
 #~ msgstr "Trier par"
@@ -851,8 +1272,7 @@ msgstr "Fichier d'image copié !"
 #~ msgstr "Supprimer le fichier ?"
 
 #~ msgctxt "Remove one file"
-#~ msgid ""
-#~ "Are sure you want to delete this file? This action can not be undone."
+#~ msgid "Are sure you want to delete this file? This action can not be undone."
 #~ msgstr ""
 #~ "Voulez-vous vraiment supprimer ce fichier ? Cette action ne peut être "
 #~ "annulée."
@@ -862,9 +1282,6 @@ msgstr "Fichier d'image copié !"
 
 #~ msgid "Switch between light and dark colorscheme."
 #~ msgstr "Basculer entre les thèmes clair et sombre de couleurs."
-
-#~ msgid "Pix"
-#~ msgstr "Pix"
 
 #~ msgid "© 2019-2023 Maui Development Team"
 #~ msgstr "© 2019 - 2023 L'équipe de développement de Maui"
@@ -890,9 +1307,6 @@ msgstr "Fichier d'image copié !"
 #~ msgstr ""
 #~ "Ajouter de nouvelles sources pour gérer et naviguer dans votre collection "
 #~ "d'images."
-
-#~ msgid "Collections"
-#~ msgstr "Collections"
 
 #~ msgid "Documents"
 #~ msgstr "Documents"
@@ -999,9 +1413,7 @@ msgstr "Fichier d'image copié !"
 #~ msgstr "Créer une nouvelle étiquette pour organiser votre galerie"
 
 #, fuzzy
-#~| msgid "Are sure you want to delete %1 files"
-#~ msgid ""
-#~ "Are sure you want to delete this files? This action can not be undone."
+#~ msgid "Are sure you want to delete this files? This action can not be undone."
 #~ msgid_plural ""
 #~ "Are sure you want to delete these files? This action can not be undone."
 #~ msgstr[0] "Voulez-vous vraiment supprimer les %1 fichiers ?"
