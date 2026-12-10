@@ -19,14 +19,14 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["cf6df9d1828c42dbe81f91d52675c9af865336f1efda01eb48b6519e72a75eb7",
-# "contextual:1689be14aa8bd787130ab023f565ab43943fb5daa47cc5c41b55019326ab520f"],
+# [["2b60d10dca51b8affbf1b33888644dfd90bd5f3e05f5e0cbc07f71f4ae76a59a",
+# "contextual:9f37e54bbaa9b284148939c6b3a7abd2e77a49a37e32a603afdcda9de532aadd"],
 # ["ed56bdb2308248efad9ff744b37398f368dcc91172a78b4bff6fe8f38ae5ec3c",
-# "contextual:4272516a78510c3761f3acef2cabae30412d8bf6603a9dda888319b528b5c43b"]]
+# "contextual:43c767d8845018b346baeaa1ec8025cda5619f987bc1c9eb84dabcf9ac9b0a3e"]]
 #: src/widgets/SettingsDialog.qml:330
 msgid "%1 second"
 msgid_plural "%1 seconds"
-msgstr[0] "%1 secondo"
+msgstr[0] "%1 1 secondo"
 msgstr[1] "%1 secondi"
 
 #: src/main.qml:189
@@ -52,7 +52,7 @@ msgstr "Animata"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["20a064de619032b389a4c115d1c39d370794110b90028876e6433d763acbb653",
-# "contextual:61edbfa92275bf4f9caead0c26df74bb0196cb08853b99b76a13e75d9719a7c1"]]
+# "contextual:59a004fd873c845f0e568e9cb8e8083dcdc3033624c0b336bd29fdaa149ad2fa"]]
 #: src/models/gallery/gallery.cpp:427
 msgid "Another file operation is already running."
 msgstr "Un’altra operazione su file è già in corso."
@@ -72,11 +72,11 @@ msgstr "Ricarica automaticamente"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["13dbf67644f6142d985eb721ec62440eae151510b03d936c059c099dbcd570cf",
-# "contextual:d669a7a96ddf35fa118b3f86b6050b497b994af6c7fd7a840040960d6f69657f"]]
+# [["c567804a5024524991deebacf16702bacddac6b53129d93048abf60ff172a19d",
+# "contextual:f326cf5d17ccc8d122a169de1ba3829de207dd42d99711b6e19a4d04dbb2c81b"]]
 #: src/widgets/SettingsDialog.qml:21
 msgid "Auto with Orientation"
-msgstr "Con orientamento automatico"
+msgstr "Autoregolazione dell’orientamento"
 
 #: src/widgets/SettingsDialog.qml:93
 msgid "Behavior"
@@ -84,42 +84,42 @@ msgstr "Comportamento"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["76a94988608ed78dae04db8ff263c0e0ee5dda6a31b6d83e536637ff4f503dd0",
-# "contextual:675fe05ca1757e5366bfd13c60338d950e7df780dd98a3910301a3482ec0794d"]]
+# [["3ede905f212285fef7a1b2ba6a05d408ed48ea63d9eaaae180aa3fd7170b5485",
+# "contextual:9e445f83aaa86672b21e2d7503952583dace9b058457be661be14d81b6e742b2"]]
 #: src/widgets/SettingsDialog.qml:38
 msgid "Best for a single paragraph or one compact block of text."
-msgstr "Ideale per un singolo paragrafo o un blocco di testo compatto"
+msgstr "Ideale per un singolo paragrafo o un blocco di testo compatto."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["73e9befd46796876253f203f27fdef0a7307232075d5dc648076dd7517c2d3af",
-# "contextual:f1839bb4cdb29aae6560cbc12d623f563e80bb7e6c79426f912b24c6ba465eb1"]]
+# [["4de9387ab16bbd0ec777efc04e5cec8ea8c27711073bf172e888a739e14380c4",
+# "contextual:9d854b703388f4732426df25eb07db437d9a1a554d3dca225151b51384d69a41"]]
 #: src/widgets/SettingsDialog.qml:28
 msgid ""
 "Best for article-style pages or screenshots with one vertical column of "
 "text."
 msgstr ""
-"Ideale per pagine in stile articolo o screenshot con una colonna verticale "
-"di testo"
+"Ideale per pagine in stile articolo o screenshot con una sola colonna di "
+"testo verticale."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["140a1e52cf4eba92f2569f97903070f0d362745fe04ac6b4e9513b7cbe55a008",
-# "contextual:70d1ab25673de6738027ac6f4b309816e2b633ab3160e1a8a0626a8d244d6b18"]]
+# [["7dc5ae22cc3930b854816c5fd37959d349448cf90c046aa022d15ce7bae0c3e5",
+# "contextual:473c6cbe8639454650ba7e63b175cb770606bbd4c9d012f8c4c0caf073182b74"]]
 #: src/widgets/SettingsDialog.qml:33
 msgid ""
 "Best for captions, labels, or any image that only contains one line of text."
 msgstr ""
-"Ideale per didascalie, etichette o qualsiasi immagine che contenga una sola "
-"riga di testo"
+"Ideale per sottotitoli, etichette o qualsiasi immagine che contenga una sola"
+" riga di testo."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4ff3c3c0c0d721cf4021a78fe04845639536f67f72df501fd0a3ca5115711c37",
-# "contextual:e6458a7d9093e4e695d5bff59295bd581782616efab8d91fb8f399fe707b0391"]]
+# [["0870e3bc0711176178cfbd9f1b144e41a8626decebafe502475982af77213854",
+# "contextual:a13217e751ca362ce31b8c3ea0fe56e7b5029cd80694efd9c9775a7ce1ed8974"]]
 #: src/widgets/SettingsDialog.qml:43
 msgid "Best for isolated words, buttons, and short labels."
-msgstr "Ideale per parole isolate, pulsanti e etichette brevi"
+msgstr "Ideale per parole isolate, pulsanti e etichette brevi."
 
 #: src/widgets/views/Viewer/OCROverlay.qml:119
 msgid "Call"
@@ -153,27 +153,27 @@ msgstr "Soglia di fiducia"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7061cbae10cfae130c6cabb3ecc1a9931de225769c8fbfa11fe767116f57d875",
-# "contextual:b3480b8865c85e5b1edf3b2e1b1f3488ce7183878d3f6f5886011619407f6b63"]]
+# [["7e29ca8a8c218df833cd3fdc426ea951080316872d20bdfa9caa1ce54075c804",
+# "contextual:7472d2afc4f5c8e237d5118f4cec0d00f4da4bc5602e341058dc7e53d299d3bb"]]
 #: src/view_models/PixMenu.qml:99
 msgid "Copy Path to Clipboard"
-msgstr "Copia percorso nella clipboard"
+msgstr "Copia percorso negli appunti"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["b01082847c63880370f5bfc1ed08c04f77cbe650600f9e674e9fe84c48cf4ca9",
-# "contextual:185a340e08775a6145556ba5b6b33f3d1e1495addbf9aca54530ee0b9043043c"]]
+# "contextual:5a9d941887dddd595c40ecd3d044d4068a50f441953fd7513e7350959af34671"]]
 #: src/models/gallery/gallery.cpp:440
 msgid "Could not delete the selected files."
 msgstr "Non è stato possibile eliminare i file selezionati."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["eb58f7e196be2aa3681e3b68c54f480c8851b5c153f736908ad2b6c8db197de5",
-# "contextual:6def02f41d6e925954c8f3a603f56ba3adc064bf7530c6c6a12afa516385516b"]]
+# [["34dbb9f4adbc820b2b0c64fdb2c643e08e6a92ba4900970838b57c100c239d25",
+# "contextual:4897149e0cc9513aa24ff9da42b397e7168d5bf6fe67c15fe878750382efdcb6"]]
 #: src/models/gallery/gallery.cpp:466
 msgid "Could not start deleting the selected files."
-msgstr "Non è stato possibile avviare la cancellazione dei file selezionati."
+msgstr "Non è stato possibile iniziare la cancellazione dei file selezionati."
 
 #: src/widgets/views/Viewer/OCROverlay.qml:161
 msgid "Create Event"
@@ -186,7 +186,7 @@ msgstr "Data"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e072ebd81820bac91875c45b9fba2cf03fb3f15d57fd1129769820267be1e9b2",
-# "contextual:c94a10e359e8eeff15c1783f553dc7d08a916292c3604a7fbea98a4ae98b0235"]]
+# "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
 #: src/main.qml:322 src/main.qml:656 src/main.qml:657
 msgid "Date (newest)"
 msgstr "Data (più recente)"
@@ -194,26 +194,26 @@ msgstr "Data (più recente)"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3189df105ff9b113219b55c76d00f73e0a849beb9a6c50485cb7accefde2a731",
-# "contextual:c94a10e359e8eeff15c1783f553dc7d08a916292c3604a7fbea98a4ae98b0235"]]
+# "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
 #: src/main.qml:331 src/main.qml:656 src/main.qml:657
 msgid "Date (oldest)"
 msgstr "Data (più antica)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["8cee8a9d23ec3632f0b592351bbf2f635e4474e640d2fbf16e37c51744de7cdc",
-# "contextual:576e349627d479338012b3e483450ccc344b76196b0c00caed21d57303b918d2"]]
+# [["78be00989098a07555da4baf3f3e423c548dd03f2db3dafdd661ef9105fcca25",
+# "contextual:7ae2bfbb591fdf7cdcb3b27f4f5b32c0dca1a1af1588a079a72296c11ee9d997"]]
 #: src/widgets/ShortcutsDialog.qml:123
 msgid "Decrease Thumbnail Size"
-msgstr "Diminuire dimensioni della miniature"
+msgstr "Diminuire le dimensioni della miniature"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["6cb9169351fec9f9cb06175a31910ddc54c3a3f79d50aa1f40e9c798ba96ab2a",
-# "contextual:7ba2fb98e352b44e6c33991b3e181839e1721aedd44360ce34c890a09ac2b5dd"]]
+# [["8cb06cd0df83ab819a491706cd80fe85398c8f008435282bfeb4d1185ea480d8",
+# "contextual:9af3dc0f03cb1c548cdea209408f2b53ffdc80858b905d63a7562cf96724e47a"]]
 #: src/widgets/ShortcutsDialog.qml:214
 msgid "Delete Image"
-msgstr "Eliminare immagine"
+msgstr "Elimina Immagine"
 
 #: src/main.qml:271 src/view_models/PixGrid.qml:255
 msgid "Descending"
@@ -221,18 +221,18 @@ msgstr "Decrescente"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["c5d579d8cfc3dffe54825e07e0fbbe8943068329803a3b243412f132462998d0",
-# "contextual:e1be0a19c44dd0c1a1f114e4c4937b14080b500715d02a9f6e658dc62e753456"]]
+# [["c6a161928aece4f74eddc832aba1ca9bf2f34cdff0dc3b8f45973867c4000d9f",
+# "contextual:e5623fff8962960285f1a88bd52a19ed7b577a324e7a22eb13c54ef846798ee1"]]
 #: src/widgets/SettingsDialog.qml:23
 msgid "Detect both the page layout and its rotation before reading the text."
 msgstr ""
-"Rileva sia la disposizione della pagina che la sua rotazione prima di "
-"leggere il testo"
+"Individuare sia la disposizione della pagina che la sua rotazione prima di "
+"leggere il testo."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c04b3f8ad4c9c70d0549802bb7fe2ef420bc8fb27606d42111b56227b9690b3e",
-# "contextual:46060971d1480f271273670219176db525ef4b2a0d3f74baeededb28bb3b814c"]]
+# "contextual:118e97aa652dbc5a30a20c8c2e2f0e4b5e5a611c795f504bee598eef1989263e"]]
 #: src/widgets/SettingsDialog.qml:160
 msgid "Detect selectable text in images while viewing them."
 msgstr ""
@@ -262,11 +262,11 @@ msgstr "Modifica"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e1cae39e06ce7fec625e6f6eadd3ebd2368b34555e022ff7accb59d671aa3b03",
-# "contextual:f578a492ca44e370c0d236e0685834a1709848e037ed389feaae09143f1eec7d"]]
+# [["b64d5e6bca30c034bf5fa035628b591d957b9ea586d8f370511f0af190b495cd",
+# "contextual:b55b755089e40fc4ba769d8d49ef3994b8174f66b62fd8ccec6954db4c25ec33"]]
 #: src/widgets/SettingsDialog.qml:159
 msgid "Enable Text Detection"
-msgstr "Abilita la rilevazione del testo."
+msgstr "Abilita la rilevazione del testo"
 
 #: src/models/folders/placesmodel.cpp:16
 msgid "Favorites"
@@ -275,7 +275,7 @@ msgstr "Preferiti"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["110704e97ec139574b06bb7cae9cc92a9cee33b0c6f3f07071237c7509df5954",
-# "contextual:88df9059269e2d5ea42414dda2988573887d8d7d13e591891527121189ee8353"]]
+# "contextual:61ef67bbb2eba523680ad2a15efad5043cfac84d6627db777ed6ffc961fcaba5"]]
 #: src/widgets/AppView.qml:327
 msgid "File Information"
 msgstr "Informazioni sul file"
@@ -294,11 +294,11 @@ msgstr "Adatta le anteprime e mantieni il rapporto d'aspetto."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["806e07c320bba8bf685f441c02cb17d22982852cdffe3c5bfd04ea549389441c",
-# "contextual:df5c482dd2285cbf6c6895683c3af0c4a91ecea9b6f67d1bd7557523dd9b6844"]]
+# [["fb4c01972034e103728a362e307b71466a212ff402689b5e711ab83cad26ad8b",
+# "contextual:5774c5e615e9fca73893fbb1701114170a3fdcc1fc3e5dd821df923fd49365f7"]]
 #: src/widgets/ShortcutsDialog.qml:264
 msgid "Focus Tag Bar"
-msgstr "Focalizzare la barra delle etichette"
+msgstr "Barra di tag di focus"
 
 #: src/widgets/views/Folders/FoldersView.qml:195
 msgid "Folder is empty!"
@@ -311,7 +311,7 @@ msgstr "Libero"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["833129176ae4b75d7d416bcac58d4bdabf3f8f2fc9f782fba3d9dcdb9738f5a3",
-# "contextual:b59e416db44bc5417e646dde1cc3fa9ad2f55633b9aa2728540afc05bf413263"]]
+# "contextual:87b3b0b9391d6eead45bc5f0024493fa02e2459e09f455f887866807319ee395"]]
 #: src/widgets/ShortcutsDialog.qml:247
 msgid "Fullscreen"
 msgstr "Modalità a schermo intero"
@@ -327,7 +327,7 @@ msgstr "Galleria"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["0e1bb76be12b39ee0afe7b0800f5b2a3f22e4896ac262a1e399720314b525cb0",
-# "contextual:b9d0586fc3e745034739ab92c2ecaca6516f35193729dded31d0472651482e9c"]]
+# "contextual:3f33a0e49db757b7585fc4da7ad772dd5fd195126b6e50f18950cfdca8319a36"]]
 #: src/widgets/ShortcutsDialog.qml:282
 msgid "General"
 msgstr "Generale"
@@ -338,108 +338,107 @@ msgstr "Vai alla cartella"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["6308b634347e1fb9c236ebf719fb95beb1d5b9e13d115f122b2a12e42436c704",
-# "contextual:ab292e8f8dbc2960d0e98cce7ac1af4d610b4bce0204901dd049fbabad244284"]]
+# [["300ff240ac239330d0d7c143582c98e7e5c0876c00a1f0e83807191196719f76",
+# "contextual:0a39b7e4c6b5424da0eebabea7bf8f7865ccd32bc56d2bed019b3a8198877d9a"]]
 #: src/widgets/SettingsDialog.qml:278
 msgid "Hide Viewer Chrome in Full Screen"
 msgstr ""
-"Nascondi la barra degli strumenti del visualizzatore in modalità full "
-"screen."
+"Nascondi la barra di navigazione di Chrome nella modalità a schermo intero"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e2b22358b3d31708d45a209489161db58c6f36a84a598a927a6a560c24ce90b2",
-# "contextual:0336bc627028b6b074814ffd076c4928a1bebf98cbb48bbd7408cc70695a84f5"]]
+# [["507ad08130eb4edfc1327501d8cbd7408ca6b7e420ed98b3ff70e0ce01b7380d",
+# "contextual:4441e084050ba059f8663890e8b1132a7dfe73de77f3979ebf54b2222f7c5812"]]
 #: src/widgets/SettingsDialog.qml:279
 msgid "Hide the header while viewing images in full screen."
 msgstr ""
-"Nascondi il titolo mentre si visualizzano le immagini in modalità full "
-"screen."
+"Nascondi la barra di titolo mentre si visualizzano le immagini in modalità a"
+" schermo intero."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["b58cf9dcfa5f9ded2d618bbb473dafeb4d4b17d4190d92525e87b1d894334f34",
-# "contextual:32d54d1252ae4535a800cbb2e87f3a4db504521102d54f62570fcc942fd4e15a"]]
+# [["05a3dff7d22b86f120e0d92ffef62e91b0038673c30e511fd7b76c51712f4de9",
+# "contextual:0ae9a9ca9bda7979a1bba6ce93c4aa9425dcad596754a31810fcd8a044e35b16"]]
 #: src/widgets/SettingsDialog.qml:215
 msgid "Highlight Units"
-msgstr "evidenzia le unità di misura."
+msgstr "Scegliere unità di visualizzazione"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["822f18e963f6a18cc7f70823f41f28c3796e8dc9be25dde03ec629ec9b398771",
-# "contextual:63b1b3037577768226485f829b1b57450c22a91d3153592df4800e22d7838517"]]
+# [["682add935e5b5dfef2ad1e56400edaa62cedf5c56b5b5987457eb9da37d81c72",
+# "contextual:1d9119773bc37d32d15791070414c870124bb180a7ff1399f5eb1c74beb5f232"]]
 #: src/widgets/SettingsDialog.qml:68 src/widgets/SettingsDialog.qml:74
 msgid "Highlight each detected word separately."
-msgstr "Evidenzia ciascuna parola rilevata separatamente."
+msgstr "evidenziare ciascuna parola rilevata separatamente."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["8b031fcc776aabbe27c72c1f21408693002f7246ea565ab84ebf88a98b864c24",
-# "contextual:d935c992e757f14559c2fe6d669c24ddeb32029a56ec0f62762fbb02c883eb75"]]
+# [["896deebf7e120b473dd6738bdf02acf0c53e8e0ca7386df2c7b80d65bdd05fdc",
+# "contextual:7c9b2d911e368ad4d9c60839377951b9a303692e03eeaf4cf7308e4cb255eff7"]]
 #: src/widgets/SettingsDialog.qml:70
 msgid "Highlight full lines of text for easier reading."
-msgstr "Evidenzia intere righe di testo per una lettura più facile."
+msgstr "evidenziare le intere righe di testo per una lettura più facile."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["061f7e487c4f6d7d5795f9e3c09dd38af0bea2af2f275ebeda4cd784027ab48e",
-# "contextual:6e1089c80af40d5445c9c86c9b0aa4da6e337fd62ce4d0635fbfc804f7ecce7b"]]
+# [["61bd0a72aaed72d77f8a7f9981aba75dfeea1900e1764bc4b0df77f562eeb6b3",
+# "contextual:1f9527e231856356f672978f7d12faa45bd54c8ed39d7cf046bac342db6bb320"]]
 #: src/widgets/SettingsDialog.qml:72
 msgid "Highlight larger paragraph blocks instead of smaller fragments."
 msgstr ""
-"Evidenzia blocchi di paragrafo più lunghi invece di frammenti più corti."
+"evidenziare blocchi di paragrafo più lunghi invece di frammenti più corti."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["95c5014b95f0fd5a87fcec00a65822612d11722919f42305314527cecdf3aaf6",
-# "contextual:8562947ae6a1b646591b41933342bd228d94c81bab25df2b6e3eaff1f8b7e925"]]
+# [["72b5372ff23cabaaa86d2a47b5add8cfc9c954f66d92f10a4a70a44d73443283",
+# "contextual:23051878bcabd5d633caeeac5d03113a8412d1d764173a4d43ea82213216d2a2"]]
 #: src/widgets/SettingsDialog.qml:85
 msgid ""
 "Hold Shift and drag a rectangle to select every detected block inside the "
 "area."
 msgstr ""
-"Tenere premuto Shift e trascinare un rettangolo per selezionare tutti i "
-"blocchi di testo all’interno dell’area."
+"Tenere premuto il tasto Shift e trascinare un rettangolo per selezionare "
+"tutti i blocchi di testo rilevati nell’area."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["0329aae1cfc117112503d2973761a389c9d25d199171beb47ae33a261ed448d3",
-# "contextual:1cf9eddfb9ab7d3885d25a905bffdbc7d3e3cfb84a75880ae78a0979f17f947c"]]
+# [["18c1f284f4b062e1c1fa705b73b2840fb12d97a78ca7a5eef85d77633b0ae9fe",
+# "contextual:b519f69b095e5c58499d845c5fb0432316c46bfe55449b7341b07afb518ee504"]]
 #: src/widgets/SettingsDialog.qml:83 src/widgets/SettingsDialog.qml:87
 msgid ""
 "Hold Shift and drag across text blocks to add them one by one to the "
 "selection."
 msgstr ""
-"Tenere premuto Shift e trascinare un rettangolo per selezionare tutti i "
-"blocchi rilevati nell’area."
+"Tenere premuto il tasto Shift e trascinare sui blocchi di testo per "
+"aggiungerli uno per uno alla selezione."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["722d1ca1fb3611c66ffe6e73806c5ad0029de50d36f885348a3527813b24d331",
-# "contextual:037004efb1a3ec32d0005b75e0a49af67abdc5573afb7470939ce9637f5afecc"]]
+# [["811aefc75bb178175a45bb1ee05aafba3bb9dc8fd650f2771448fae899641ff3",
+# "contextual:02a6df5b803e2786499350f743bd325544228b73e798e4aba948fe28a6cafb30"]]
 #: src/widgets/SettingsDialog.qml:321
 msgid "How long each image is shown before advancing."
 msgstr ""
-"Per quanto tempo viene visualizzata ciascuna immagine prima di passare alla "
+"Quanto tempo viene mostrata ciascuna immagine prima di passare alla "
 "successiva."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["8b0bc31537d299f0a04f2f2f369f629cdf7f5362e7e0028f9dfd7c9eaff88da8",
-# "contextual:46a740fe79cce4dd6198c63a43ae026efc3f18a3de07f756c826e4334c04817a"]]
+# [["e2a4da18717269e77667fc1b3222e6558ceaaae024a97ebe3704fc5bcdf97bbb",
+# "contextual:642cfed723acadcee2d96ecf71bfdb66f51e980463a072c051f7ca3e868e6134"]]
 #: src/widgets/SettingsDialog.qml:201
 msgid ""
 "Ignore OCR results below this confidence percentage. Lower values keep more "
 "text but may include more mistakes."
 msgstr ""
-"Ignorare i risultati dell’OCR se il loro livello di affidabilità è inferiore"
-" a questo valore. Valori più bassi conservano più testo, ma possono "
-"contenere più errori."
+"Ignora i risultati dell’OCR al di sotto di questo valore di affidabilità. "
+"Valori più bassi consentono di conservare più testo, ma possono contenere "
+"più errori."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6ef3febf2102469bdbe6c752e0c34fc3800977d9740423b5def7c458550d4814",
-# "contextual:ce80ba2fe5b137050325992279b809449af8a0d24556923a6f46c3e8429e7750"]]
+# "contextual:ba390c283806db0ed01c62dfd346fd029a121b3640ce572c4b50958fae1b841f"]]
 #: src/widgets/ShortcutsDialog.qml:56
 msgid "Image Info"
 msgstr "Informazioni sull’immagine"
@@ -462,33 +461,33 @@ msgstr "File immagine copiato."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["45d801f34e466fcf6692059c7460f3fe9399e392597861b02bd5df6a0eb74148",
-# "contextual:5608ef31882562707b6bf3252b61d95c900f3b6b4a1e23c6ff8cd17a179ef500"]]
+# [["2b24275184130eae59e8becedc6dc68a70399411d740748db76f0a08cb861974",
+# "contextual:41eb07634c1eb53cc3bce6bc8d7d61bf43a9ebf154ae3f65dd6c70351594f027"]]
 #: src/widgets/SettingsDialog.qml:173
 msgid ""
 "Improve contrast before recognition. Helpful for photos and low-contrast "
 "scans, but it can be slower."
 msgstr ""
-"Migliorare il contrasto delle immagini prima del riconoscimento. Utile per "
-"foto e scansioni a basso contrasto, ma può rallentare i processi."
+"Migliora il contrasto prima del riconoscimento. Utile per foto e scansioni a"
+" basso contrasto, ma può risultare più lento."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4fe53715bbf815c316d1e6a169db943d6e82fcf0252b8d4003f7e5e24c29289d",
-# "contextual:23d9fe1bd15dcad3ea11630ea62630147d2bbb9a1054ad62055f4960b0a00526"]]
+# [["f8a256bd512f5b74d03ae6e4c0eba3d871c3a3571d5fa824cd6bfe1ba5828852",
+# "contextual:4b807324b9e04cbc5342bc075126a68a3426987870e997c55a96090ab7247323"]]
 #: src/widgets/ShortcutsDialog.qml:106
 msgid "Increase Thumbnail Size"
-msgstr "Aumentare dimensioni della miniature"
+msgstr "Aumenta le dimensioni della miniature"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["9d390e02ed42c2a49b75ba2feaa59221b6cc64563eca61259753859701fc4246",
-# "contextual:0277a97a9d43d386990aa5586c0d8cf9f5a63924b79965a34d4ce906ccf4a660"]]
+# [["f3273fc98bf5eca5967804a7815a917566cdbaa8ff99a403775b3a638f912552",
+# "contextual:563e4be2929a528810580ec73a52dde74bbdaca41d2dc36143915938385ef1e6"]]
 #: src/widgets/SettingsDialog.qml:18
 msgid "Let Pix choose the most suitable page layout automatically."
 msgstr ""
-"Lasciare che Pix selezioni automaticamente la disposizione più adatta per le"
-" pagine."
+"Lascia che Pix scelga automaticamente la disposizione della pagina più "
+"adatta."
 
 #: src/widgets/SettingsDialog.qml:231
 msgid "Line"
@@ -500,13 +499,11 @@ msgstr "Posizioni"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4303d5cf8fa59e80cfba2b3bc46ebd958d4e961bbfd4bd181dcfc21ab775aad7",
-# "contextual:65f7bf15f4aee0d4da08989022b68865f88ed1885357ba1adc40b40747348d71"]]
+# [["9fa93a0ba72325ca621ea255fab82b3c1fffebcfe55ed57aa9f019b8f1582c58",
+# "contextual:2f8ece62009795713f5dca86839fee42e617a14db8235008b5b6249d2d6821d4"]]
 #: src/widgets/SettingsDialog.qml:337
 msgid "Loop"
-msgstr ""
-"Ripetere l’esecuzione dall’immagine iniziale dopo aver raggiunto la fine "
-"della sequenza."
+msgstr "Ripetizione"
 
 #: src/view_models/PixGrid.qml:177
 msgid "M"
@@ -515,7 +512,7 @@ msgstr "M"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["b4b9d5fc419b9f2b4e7461867a943dba990ba19c44086c822d24526261aa20ab",
-# "contextual:fa378b5f82360f0fa7dd4fc21ddd2f2a60096079ffefb0b6515720f44afeaddb"]]
+# "contextual:c2b9d09dec9eead37c82fb25a25d8b644f5284bf2753ec6795c21fe5474fdd35"]]
 #: src/widgets/ShortcutsDialog.qml:289
 msgid "Main View"
 msgstr "Vista principale"
@@ -530,24 +527,24 @@ msgstr "Modificato"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["51a2bacec762432f64c940634c4b29785106bcc4c04a81ac0c5e36970caedadd",
-# "contextual:c94a10e359e8eeff15c1783f553dc7d08a916292c3604a7fbea98a4ae98b0235"]]
+# [["82b24018f83b0d386c0f36731223210af95438187638054928d970e1537e8d7c",
+# "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
 #: src/main.qml:657
 msgid "Modified (newest)"
-msgstr "Modificato (più recente)"
+msgstr "Modificato (più recentemente)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["627e8776acc25afa5eef5a6f30d7f76cb83f5b769911cf0b60637231c5a65fa1",
-# "contextual:c94a10e359e8eeff15c1783f553dc7d08a916292c3604a7fbea98a4ae98b0235"]]
+# [["1555ddc9d08bf595dcaf1275ecea893d54dbd53779ec49ab838ad73d75c6accc",
+# "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
 #: src/main.qml:657
 msgid "Modified (oldest)"
-msgstr "Modificato (più antico)"
+msgstr "Modificato (più vecchio)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e21e118b6ce8a385d309ba232202e19be14bcdb3a12d2e9638199f41be97e60c",
-# "contextual:238f2e4a8919c7ac7c4884857e080bd8303c5099ec26148ae7cd3b5caf798247"]]
+# "contextual:4974989cb0b7a6792116b3a9cbfbe4f6b39dc3244513661f77ce1ecc6d45590c"]]
 #: src/main.qml:304 src/main.qml:656
 msgid "Name (A-Z)"
 msgstr "Nome (A-Z)"
@@ -555,18 +552,18 @@ msgstr "Nome (A-Z)"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6d0a28711618264bf040b0608bb46fb9cc12f800728b5dfedd705d87debf5af4",
-# "contextual:238f2e4a8919c7ac7c4884857e080bd8303c5099ec26148ae7cd3b5caf798247"]]
+# "contextual:4974989cb0b7a6792116b3a9cbfbe4f6b39dc3244513661f77ce1ecc6d45590c"]]
 #: src/main.qml:313 src/main.qml:656
 msgid "Name (Z-A)"
 msgstr "Nome (Z-A)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["ce1361469fcc8c7a648956f41305b14e31eaea76310ba9f1697d6bcc8203d4a5",
-# "contextual:3fd1c3015894c570f720487e3398b953d031192d3cb4df3bb225f012021865a4"]]
+# [["99954e1cbb855fe90674d59dc912810d82ab8c40f713cf80c8dedae7ea7949a1",
+# "contextual:54cb74b10dc2868578f905dc5a21d7592b69936e03893cd931095cb9af68ac51"]]
 #: src/widgets/ShortcutsDialog.qml:148
 msgid "Next Image"
-msgstr "Immagine successiva"
+msgstr "Prossima immagine"
 
 #: src/widgets/views/Folders/FoldersView.qml:83
 msgid "No Folders!"
@@ -605,19 +602,19 @@ msgstr "Non c'è niente qui. Puoi aggiungere nuove fonti o aprire un'immagine."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["1c7af04ed7f9891f0a053382c9dfc49b816a1aefda68b015ceb6280f7d7c952a",
-# "contextual:c51a4218a8c1137122f4b1bbdcd588a467b2c5a07ba501662462287f13625d77"]]
+# [["39e174407723e1e2e69e2540b20dbd864220d699e56c0f16fbbbd9f796f78778",
+# "contextual:474b0d634f77f209e611b29f4b8fb15d1314a6f52f7d39d78c059548501fcaea"]]
 #: src/widgets/ShortcutsDialog.qml:180
 msgid "Open Editor"
-msgstr "Apri editor"
+msgstr "Apri Editor"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["fea3552e2ac497d700f19002db39d3cb40e4a689f80ac5371b2485ec7c1fce7e",
-# "contextual:38ea4ecafba57a7fa2af9599b6ae3533ef1392ee5154a24d5b9a50909a4b0237"]]
+# [["54331f0cc769281d90d2848b1580f6e5ee1cc2bdd24b13c5823f85dd7db27c84",
+# "contextual:e823afb63b2b08ab2b2c8c4ca6e45c36ed91af26d4f460b1f2a96a2131661d83"]]
 #: src/widgets/ShortcutsDialog.qml:40
 msgid "Open Image"
-msgstr "Apri immagine"
+msgstr "Apri Immagine"
 
 #: src/widgets/views/Viewer/OCROverlay.qml:151
 msgid "Open Link"
@@ -669,16 +666,16 @@ msgstr "Risorse"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7b855ce7525ebc189ccc123e62029548b2fcae15429d851c9db5bd52909cb482",
-# "contextual:aa26761f199b3da495f6c4d8b932ed069b995295083058169c9f3615a99e46ab"]]
+# [["7a5377dab842e5e0c95b2ab46e5347b09d68b6083f7782eb76cbf6378faf823b",
+# "contextual:2cf5b6c40ef81b30bdedf25d340cc8a4c33993f03a01849a177edaae21f3e141"]]
 #: src/widgets/ShortcutsDialog.qml:306
 msgid "Preferences"
-msgstr "Impostazioni"
+msgstr "Preferenze"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["65c286caa2c36162dcba65af840f457975b151a63f599070d2e11e6da64467a4",
-# "contextual:476c7b463e72095de83ee51f18e2fb93e29947b72ec105b6d143439a67ebc702"]]
+# "contextual:43dc5cfcdbe068a5a73d609edfdafcb1e6e68cd43927b62201b324c83d14d6c5"]]
 #: src/widgets/SettingsDialog.qml:316
 msgid "Presentation"
 msgstr "Presentazione"
@@ -694,7 +691,7 @@ msgstr "Dimensione anteprima"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["bbdf3ea9fd2d4009009745a6d1ebb611be6ae9a3b8ece79659816264d6266500",
-# "contextual:24ae6fcf21eb9d443720bb579ffd05183c8a0ed7ed832d8d98d0064cdc583edf"]]
+# "contextual:dacd4259cbc584da3e7f022f7da489f24c7dd1335a0b4245b7f0f06c53fab584"]]
 #: src/widgets/ShortcutsDialog.qml:164
 msgid "Previous Image"
 msgstr "Immagine precedente"
@@ -714,7 +711,7 @@ msgstr "Rimuovi"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d00ca1532b90e603b309895e316dfd22b5f0f61365befa7240cc7a5e24429add",
-# "contextual:42d1feffb6d92ff1bc5da247b421e94e7b86a0237f280d72d32e4c87b7d6011f"]]
+# "contextual:9fdd5baaf84ed688a7513f76282af1c8d0645f6b6de49ac85d9a5f19b8a98a9c"]]
 #: src/widgets/SettingsDialog.qml:338
 msgid "Restart from the first image after reaching the end."
 msgstr "Riavvia dalla prima immagine dopo aver raggiunto la fine."
@@ -730,7 +727,7 @@ msgstr "Salva"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7ad95d2b46795d366d541860145b879a3eb7f862d1484988e15e68432d56f1f3",
-# "contextual:b12bb0c6f549e4f2247e91bd5b15bef6a341b76d9e5881b6fe6744d0e6144d5c"]]
+# "contextual:d2635feb54040af1e2c7b174c3bb09468eaa846d49de03895abef815e65c3e7e"]]
 #: src/widgets/ShortcutsDialog.qml:197
 msgid "Save As"
 msgstr "Salva con nome"
@@ -759,7 +756,7 @@ msgstr "Cerca in Google il testo selezionato..."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["62095b2148bd1a26376dce9ed39082efc9c403a88c8d0f7da8c0ec628591492e",
-# "contextual:eae4fdafcae42467486422bb69899fd7ea7ed614a6fcd293c1afd6f5182577d5"]]
+# "contextual:87ce5abd90d4196d6049fa9cf07e21eb1cb3f40cd563b032b3450b5d833d202c"]]
 #: src/main.qml:68 src/widgets/views/CollectionView.qml:117
 msgid "Search collections"
 msgstr "Cerca collezioni"
@@ -773,7 +770,7 @@ msgstr[1] "Cerca %1 immagini"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a50560ddc2ccc7749df258c6cee9babc6eba117c2d63b612c92b4f47eadc9870",
-# "contextual:3ae5caa584efc420a3b54caa99f5161fd7e770f2f10ce8d66da66e85b636db46"]]
+# "contextual:0df6460e122d06602c2b254a0ce15cedc39f892f4678918e3274cf83378eb912"]]
 #: src/main.qml:66 src/main.qml:68 src/main.qml:69
 #: src/widgets/views/CollectionView.qml:117
 #: src/widgets/views/Gallery/GalleryView.qml:57
@@ -783,7 +780,7 @@ msgstr "Cerca immagini"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["bd101f93d4aadf9dbc7541015c84f92b24e640365df207a53dd50eef88cc1ac8",
-# "contextual:1c2cb46a5475a36a82d13e0f8344dd36f48ee2f12eb1869479282ab8b7832510"]]
+# "contextual:a4db2ebde527e88057f513c906db6bff563f3ececf8f4b7e03d8a1680e28ece1"]]
 #: src/main.qml:66
 msgid "Search tags"
 msgstr "Cerca tag"
@@ -795,7 +792,7 @@ msgstr "Seleziona"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["1e967ba086e67e334bc78feca412cb04c28508079997e4201fdf57ba86cb508c",
-# "contextual:f570458725460f493728054ad944cc808b4b2ea10890514c7fa62ec9556f9d8c"]]
+# "contextual:c3599fe3ae3a8071478eb5fc8efc01dd37cab8d740abef814dfe234f34ca874a"]]
 #: src/widgets/ShortcutsDialog.qml:72
 msgid "Select Current Image"
 msgstr "Seleziona l’immagine attuale"
@@ -808,7 +805,7 @@ msgstr "Seleziona tutto"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ad9c15571dad380b5e292b2eb2637ef6dacfc576a0e52b62bbc1121a45cdace0",
-# "contextual:b188201f0765b18b290213f0cac2cf24b532f3a81290068817c48f692c1f0082"]]
+# "contextual:9309af87b964df5f8ebc6c7a95b87931cd651744f7a4599343f88dceaa5d90ff"]]
 #: src/widgets/SettingsDialog.qml:248
 msgid "Selection Mode"
 msgstr "Modalità di selezione"
@@ -819,11 +816,11 @@ msgstr "Impostazioni"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["5753ea3780f34ad1295fb9957f1575e7e7578aa0e891d89524c26ad6f504cb1d",
-# "contextual:917e1ef3e66a91834b0fdd94c87cf3b847a7e96f888fd2ad29cb8d4b92abab5c"]]
+# [["f0a28a9c44190598a9d8c658ef0426962a48e3bba3f170c720a405a52635ad15",
+# "contextual:bff13e1900e5fc4d7427d15d3bf1f5a7fb7c3578594a709fddb2f21ee3664478"]]
 #: src/main.qml:175 src/widgets/ShortcutsDialog.qml:26
 msgid "Shortcuts"
-msgstr "Shortcut"
+msgstr "Funzioni di accesso rapido"
 
 #: src/widgets/SettingsDialog.qml:142
 msgid "Show GPS tags."
@@ -832,7 +829,7 @@ msgstr "Mostra le etichette GPS."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["03dda2344c7f6a264137c7c266ea8d623ae260bc040b320280f5ab0803605c30",
-# "contextual:075ed9666e254cb8252b1da3add69b6a2bc2225d8cdc390259d4c72e9812eac8"]]
+# "contextual:17eade11ccf54d6bb5d9d6f4c5835b0e70a0bf7bbe6b07719428455ba53727a7"]]
 #: src/widgets/ShortcutsDialog.qml:323
 msgid "Show Shortcuts"
 msgstr "Mostra scorciatoie"
@@ -840,7 +837,7 @@ msgstr "Mostra scorciatoie"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6a1e82ba3cf70e1a78b04c6c34833e879348c5836e54fa54713ea7ed2012ba8f",
-# "contextual:84d2a661bd4bbed4f89b066778cf37e32b228d006527082cafa6dbbb39088613"]]
+# "contextual:4ccc80c336e81b9bb1b472214b3970eca23be2ccfa6167a9e9ccc41faca023e6"]]
 #: src/widgets/SettingsDialog.qml:304
 msgid "Show a strip of nearby images while viewing the current one."
 msgstr ""
@@ -874,7 +871,7 @@ msgstr "Dimensione"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9b15928906b9fe995d3bcf292acdc36f1d9398f4a52f9ee232d3a411f095fc66",
-# "contextual:c94a10e359e8eeff15c1783f553dc7d08a916292c3604a7fbea98a4ae98b0235"]]
+# "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
 #: src/main.qml:657
 msgid "Size (largest)"
 msgstr "Dimensioni (massime)"
@@ -882,7 +879,7 @@ msgstr "Dimensioni (massime)"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6484641a3d3c52b0ea52077a07cffa00b5fff906595e0baa9dd22696b6c462cf",
-# "contextual:c94a10e359e8eeff15c1783f553dc7d08a916292c3604a7fbea98a4ae98b0235"]]
+# "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
 #: src/main.qml:657
 msgid "Size (smallest)"
 msgstr "Dimensioni (minime)"
@@ -894,7 +891,7 @@ msgstr "Dimensione delle miniature nelle viste della collezione."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["de97201ab6451d8409988b78560c75ba165c9f600e831ad2fdcd4d1f952f9c1a",
-# "contextual:d283f77ef0bd8c0c733d7d47865aa1acfb1682927b1a73fc58633de446ba909c"]]
+# "contextual:b59294444f58e40513bb3e09756624376cdbc2eebe3ebf9d13f91e946e855107"]]
 #: src/widgets/SettingsDialog.qml:320
 msgid "Slide Interval"
 msgstr "Intervallo tra le diapositive"
@@ -902,7 +899,7 @@ msgstr "Intervallo tra le diapositive"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e3eb32a752001be74df5dd5d08fe5e7627fe4ed7abf621850d3966cd11f4f8b9",
-# "contextual:66892ee4249f22746a7f039a0f5e89eaa21f45935a81ce44afcf71d093ff4319"]]
+# "contextual:2dd293720642f5830b1304858a8c2863e5fb403370bda14c48c5ce625c4702c9"]]
 #: src/main.qml:209 src/main.qml:290 src/main.qml:646
 msgid "Sort"
 msgstr "Ordina"
@@ -967,26 +964,26 @@ msgstr "Titolo"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8a3683b03a2fd4a10b38032ead33ad97d47444d2b34ac3e6018ede6a785e6b22",
-# "contextual:c94a10e359e8eeff15c1783f553dc7d08a916292c3604a7fbea98a4ae98b0235"]]
+# "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
 #: src/main.qml:657
 msgid "Title (A-Z)"
 msgstr "Titolo (A-Z)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e81ff68c4537193da360aa03be7f41682f49feb45476800af2ca94923354c2b0",
-# "contextual:c94a10e359e8eeff15c1783f553dc7d08a916292c3604a7fbea98a4ae98b0235"]]
+# [["6d0a28711618264bf040b0608bb46fb9cc12f800728b5dfedd705d87debf5af4",
+# "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
 #: src/main.qml:657
 msgid "Title (Z-A)"
-msgstr "Titolo (Z-A)"
+msgstr "Nome (Z-A)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["829ac9e6d74d0e15dd73b32259f21521fef23655d9c4d8d94b3332b5c08b8758",
-# "contextual:c26214b9b234ab8db6574e157852142622a77f0e2666de2b7d9341b7f0b7cdd3"]]
+# [["ba88748a1dfa8ed269ca08fe0614e22da6488cb1db2f45ed1e5ed0b04df07341",
+# "contextual:8c1be28491acdfbbd6b492235dd3951b81b37068eb96ab1d8aea45e887aca509"]]
 #: src/widgets/ShortcutsDialog.qml:231
 msgid "Toggle Slideshow"
-msgstr "Attiva/Spegni la presentazione di immagini"
+msgstr "Attivare/Disattivare la presentazione di diapositive"
 
 #: src/widgets/views/Folders/FoldersView.qml:84
 msgid "Try something different."
@@ -1027,7 +1024,7 @@ msgstr "Puoi creare nuove etichette per organizzare la tua galleria"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["118e6e84321092061325b12402385d11f80f7e1bca1675723c1d2bcd97ace7c6",
-# "contextual:a9e68690830d26a860c5afd22ccb8993971e3787ffc3126e50621916ccd44f90"]]
+# "contextual:5adb6ee7e1c3b5459c8025cbe42305f88c49ba250b38d84b39e66c3ba50b9e48"]]
 #: src/main.cpp:117
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 Realizzato da Nitrux | Costruito con MauiKit"
