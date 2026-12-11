@@ -236,12 +236,11 @@ msgstr "Größe der Vorschaubildern verringern"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3691ff40984edf246a730f9b6febd2a58c2dcfb4f9c572675af4d232c5d62574",
+# [["71a676d01210a2d48eef19a1f2b3383cfd359e778f81ccc6752bc2d827959ed3",
 # "contextual:abc39e8b6caf75be78fb25da00c1d393af249b73a3c97eb80f390d8916d89b65"]]
 #: src/widgets/ShortcutsDialog.qml:214
-#, fuzzy
 msgid "Delete Image"
-msgstr "Delete Image"
+msgstr "Bild löschen"
 
 #: src/main.qml:271 src/view_models/PixGrid.qml:255
 msgid "Descending"
@@ -480,12 +479,11 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["b5e44f138338b1a1cc4d081748072fa25d6a81115ad7a6848f8060092563c076",
+# [["6fa31db803a1b46a381a801ff90314a037ab15a308a349dd015424b5fbe22ed9",
 # "contextual:8561ab1a6866fa736f4aed0e942eb23505710f433799db5399e5bc2efee4428c"]]
 #: src/widgets/ShortcutsDialog.qml:56
-#, fuzzy
 msgid "Image Info"
-msgstr "Image Info"
+msgstr "Bildinformationen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -683,12 +681,11 @@ msgstr "Öffnen Sie den Editor"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["43b03c1f990c8dd7af9c031661ff14b5c6c8970cece3d10dd58bd9bda74839e2",
+# [["57df026f690e74054e731ab7eea671c6a3d94a72e9799cd4fba397d7bc26e945",
 # "contextual:234b36f55d79be92d900642acecf14ea51ae0a6426a3eca732613b52a8d3b8c7"]]
 #: src/widgets/ShortcutsDialog.qml:40
-#, fuzzy
 msgid "Open Image"
-msgstr "Open Image"
+msgstr "Bild öffnen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -873,15 +870,14 @@ msgstr "Suchen nach Sammlungen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["60f0d584cb10868817719094088b5bbf827d0f9d8d8672d91fcce7fc72619873",
+# [["8a3ac6094def9f5d630796e0551689c6d87687ec83f362ef0350ff967978c4b1",
 # "contextual:ba00a1e750fc49b91223b6cd2309f003089a64e256d76b1e266e815e765ace11"],
 # ["c66845d746fa46274dbffa359f15841dda949135e7f1459f0380eee3088810e3",
 # "contextual:8c6a82a56818d5647d9e9a15c92c52fac27f513de49b807ba851f43637c1a9a9"]]
 #: src/view_models/PixGrid.qml:107 src/widgets/views/Tags/TagsSidebar.qml:95
-#, fuzzy
 msgid "Search image"
 msgid_plural "Search %1 images"
-msgstr[0] "Search image"
+msgstr[0] "Bild suchen"
 msgstr[1] "Suchen Sie nach %1 Bildern"
 
 # Machine translated by TolkTolk.
