@@ -398,6 +398,35 @@ Maui.ApplicationWindow
         footerMargins: Maui.Style.contentMargins
         floatingFooter: root.useSplitToolBars
 
+        readonly property Item toolbarFlickable: {
+            let item = headBar.layout
+            while (item && item !== headBar) {
+                if (typeof item.contentX === "number" && typeof item.contentWidth === "number")
+                    return item
+                item = item.parent
+            }
+            return null
+        }
+
+        // Keep the empty middle section's allocated width out of the viewer's scroll range.
+        Binding
+        {
+            target: _shellPage.toolbarFlickable ? _shellPage.toolbarFlickable.parent : null
+            property: "contentWidth"
+            when: appView.viewerVisible && _shellPage.toolbarFlickable !== null
+            value: _shellPage.headBar.layout.Layout.minimumWidth
+            restoreMode: Binding.RestoreBindingOrValue
+        }
+
+        Binding
+        {
+            target: _shellPage.headBar.middleLayout.parent.Layout
+            property: "preferredWidth"
+            when: appView.viewerVisible
+            value: 0
+            restoreMode: Binding.RestoreBindingOrValue
+        }
+
         Shortcut
         {
             sequence: "Ctrl+,"
@@ -806,6 +835,11 @@ Maui.ApplicationWindow
     {
         for(const i in urls)
             FB.Tagging.toggleFav(urls[i])
+    }
+
+    function openEditorWindow(url : string, windowed : bool)
+    {
+        appView.openEditor(url, appView.stackView)
     }
 
     function view(urls : var, windowed : bool)

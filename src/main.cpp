@@ -155,7 +155,7 @@ Q_DECL_EXPORT int main(int argc, char *argv[])
     }else if(parser.isSet(editCommand))
     {
         arguments.first = "editor";
-        arguments.second = {parser.value(editCommand)};
+        arguments.second = {QUrl::fromUserInput(parser.value(editCommand))};
     }else
     {
         if (!args.isEmpty())
