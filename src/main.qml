@@ -200,6 +200,17 @@ Maui.ApplicationWindow
 
     Component
     {
+        id: _emptySortHeader
+        Item
+        {
+            implicitWidth: 0
+            implicitHeight: 0
+            visible: false
+        }
+    }
+
+    Component
+    {
         id: _browserSortOverflowMenuComponent
 
         OverflowMenu
@@ -208,15 +219,7 @@ Maui.ApplicationWindow
             {
                 title: i18n("Sort")
                 icon.name: "view-sort"
-                Maui.Controls.component: Component
-                {
-                    Item
-                    {
-                        implicitWidth: 0
-                        implicitHeight: 0
-                        visible: false
-                    }
-                }
+                Maui.Controls.component: _emptySortHeader
 
                 MenuItem
                 {
@@ -289,15 +292,7 @@ Maui.ApplicationWindow
             {
                 title: i18n("Sort")
                 icon.name: "view-sort"
-                Maui.Controls.component: Component
-                {
-                    Item
-                    {
-                        implicitWidth: 0
-                        implicitHeight: 0
-                        visible: false
-                    }
-                }
+                Maui.Controls.component: _emptySortHeader
 
                 MenuItem
                 {
