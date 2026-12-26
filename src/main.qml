@@ -403,12 +403,15 @@ Maui.ApplicationWindow
             return null
         }
 
-        // Keep the empty middle section's allocated width out of the viewer's scroll range.
+        // Keep the empty middle section out of the toolbar scroll range.
+        readonly property bool emptyToolbarMiddle: appView.viewerVisible
+                                                   || (!appView.editorVisible && !root.useSplitToolBars && !headBar.forceCenterMiddleContent)
+
         Binding
         {
             target: _shellPage.toolbarFlickable ? _shellPage.toolbarFlickable.parent : null
             property: "contentWidth"
-            when: appView.viewerVisible && _shellPage.toolbarFlickable !== null
+            when: _shellPage.emptyToolbarMiddle && _shellPage.toolbarFlickable !== null
             value: _shellPage.headBar.layout.Layout.minimumWidth
             restoreMode: Binding.RestoreBindingOrValue
         }
@@ -417,7 +420,7 @@ Maui.ApplicationWindow
         {
             target: _shellPage.headBar.middleLayout.parent.Layout
             property: "preferredWidth"
-            when: appView.viewerVisible
+            when: _shellPage.emptyToolbarMiddle
             value: 0
             restoreMode: Binding.RestoreBindingOrValue
         }
