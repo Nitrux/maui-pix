@@ -15,32 +15,32 @@ Maui.SettingsDialog
         {
             text: i18n("Auto"),
             value: IT.OCR.Auto,
-            description: i18n("Let Pix choose the most suitable page layout automatically.")
+            description: i18n("Detect the page layout automatically.")
         },
         {
             text: i18n("Auto with Orientation"),
             value: IT.OCR.Auto_OSD,
-            description: i18n("Detect both the page layout and its rotation before reading the text.")
+            description: i18n("Detect layout and rotation.")
         },
         {
             text: i18n("Single Column"),
             value: IT.OCR.SingleColumn,
-            description: i18n("Best for article-style pages or screenshots with one vertical column of text.")
+            description: i18n("Read one column of text.")
         },
         {
             text: i18n("Single Line"),
             value: IT.OCR.SingleLine,
-            description: i18n("Best for captions, labels, or any image that only contains one line of text.")
+            description: i18n("Read a single line.")
         },
         {
             text: i18n("Single Block"),
             value: IT.OCR.SingleBlock,
-            description: i18n("Best for a single paragraph or one compact block of text.")
+            description: i18n("Read one block of text.")
         },
         {
             text: i18n("Single Word"),
             value: IT.OCR.SingleWord,
-            description: i18n("Best for isolated words, buttons, and short labels.")
+            description: i18n("Read a single word.")
         }
     ]
 
@@ -65,13 +65,13 @@ Maui.SettingsDialog
         switch (value)
         {
         case 0:
-            return i18n("Highlight each detected word separately.")
+            return i18n("Highlight each word.")
         case 1:
-            return i18n("Highlight full lines of text for easier reading.")
+            return i18n("Highlight each line.")
         case 2:
-            return i18n("Highlight larger paragraph blocks instead of smaller fragments.")
+            return i18n("Highlight each paragraph.")
         default:
-            return i18n("Highlight each detected word separately.")
+            return i18n("Highlight each word.")
         }
     }
 
@@ -80,11 +80,11 @@ Maui.SettingsDialog
         switch (value)
         {
         case 0:
-            return i18n("Hold Shift and drag across text blocks to add them one by one to the selection.")
+            return i18n("Hold Shift and drag over text blocks.")
         case 1:
-            return i18n("Hold Shift and drag a rectangle to select every detected block inside the area.")
+            return i18n("Hold Shift and drag to select an area.")
         default:
-            return i18n("Hold Shift and drag across text blocks to add them one by one to the selection.")
+            return i18n("Hold Shift and drag over text blocks.")
         }
     }
 
@@ -157,7 +157,7 @@ Maui.SettingsDialog
         Maui.FlexSectionItem
         {
             label1.text: i18n("Enable Text Detection")
-            label2.text: i18n("Detect selectable text in images while viewing them.")
+            label2.text: i18n("Make text in images selectable.")
 
             Switch
             {
@@ -170,7 +170,7 @@ Maui.SettingsDialog
         {
             enabled: viewerSettings.enableOCR
             label1.text: i18n("Image Preprocessing")
-            label2.text: i18n("Improve contrast before recognition. Helpful for photos and low-contrast scans, but it can be slower.")
+            label2.text: i18n("Boost contrast before recognition.")
 
             Switch
             {
@@ -188,6 +188,7 @@ Maui.SettingsDialog
             ComboBox
             {
                 editable: false
+                implicitWidth: Math.max(Maui.Style.units.gridUnit * 8, implicitContentWidth + leftPadding + rightPadding + implicitIndicatorWidth + spacing)
                 model: control.ocrSegModes.map((mode) => mode.text)
                 currentIndex: control.ocrSegModeIndex(viewerSettings.ocrSegMode)
                 onActivated: viewerSettings.ocrSegMode = control.ocrSegModes[currentIndex].value
@@ -198,7 +199,7 @@ Maui.SettingsDialog
         {
             enabled: viewerSettings.enableOCR
             label1.text: i18n("Confidence Threshold")
-            label2.text: i18n("Ignore OCR results below this confidence percentage. Lower values keep more text but may include more mistakes.")
+            label2.text: i18n("Ignore results below this percentage.")
 
             SpinBox
             {
@@ -276,7 +277,7 @@ Maui.SettingsDialog
         Maui.FlexSectionItem
         {
             label1.text: i18n("Hide Viewer Chrome in Full Screen")
-            label2.text: i18n("Hide the header while viewing images in full screen.")
+            label2.text: i18n("Hide the header in full screen.")
 
             Switch
             {
@@ -288,7 +289,7 @@ Maui.SettingsDialog
         Maui.FlexSectionItem
         {
             label1.text: i18n("Tag Bar")
-            label2.text: i18n("Easy way to add, remove and modify the tags of the current image.")
+            label2.text: i18n("Manage image tags.")
 
             Switch
             {
@@ -301,7 +302,7 @@ Maui.SettingsDialog
         Maui.FlexSectionItem
         {
             label1.text: i18n("Preview Bar")
-            label2.text: i18n("Show a strip of nearby images while viewing the current one.")
+            label2.text: i18n("Show nearby thumbnails.")
             Switch
             {
                 checkable: true
@@ -318,7 +319,7 @@ Maui.SettingsDialog
         Maui.FlexSectionItem
         {
             label1.text: i18n("Slide Interval")
-            label2.text: i18n("How long each image is shown before advancing.")
+            label2.text: i18n("Time per image in seconds.")
 
             SpinBox
             {
@@ -326,16 +327,13 @@ Maui.SettingsDialog
                 to: 60
                 value: viewerSettings.slideshowInterval
                 onValueModified: viewerSettings.slideshowInterval = value
-
-                textFromValue: (val) => i18np("%1 second", "%1 seconds", val)
-                valueFromText: (text) => parseInt(text)
             }
         }
 
         Maui.FlexSectionItem
         {
             label1.text: i18n("Loop")
-            label2.text: i18n("Restart from the first image after reaching the end.")
+            label2.text: i18n("Restart after the last image.")
 
             Switch
             {

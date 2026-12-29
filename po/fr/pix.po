@@ -15,18 +15,6 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: TolkTolk\n"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["2df440b1b707ee38b601118db90dfe2800a27504e9d39c127536d4e5adb0984d",
-# "contextual:cf947a4d31cfcb51aba071325204852ecb52a89c97bd99c87c1d565ee5991faa"],
-# ["b9081c949a5a0d59cc6f531d3b133e35252407bd2f634e9410c8962390df7c74",
-# "contextual:d8e037a48fb28e3c69ff480a9184a2677aaa1d779328d0b5b4f2dc322b5897b0"]]
-#: src/widgets/SettingsDialog.qml:330
-msgid "%1 second"
-msgid_plural "%1 seconds"
-msgstr[0] "%1 Une seconde"
-msgstr[1] "%1 secondes"
-
 #: src/main.qml:189
 msgid "About"
 msgstr "À propos"
@@ -80,44 +68,21 @@ msgstr "Automatique avec orientation"
 msgid "Behavior"
 msgstr "Comportement"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["1363fda5ce593ef60723b7a009029eab99c5e073d26ab59ab3ff662aa622ca86",
-# "contextual:5e6ecc7766899b287dd68266c5c30d015814eb753ca4f2782b0e4f6314731713"]]
 #: src/widgets/SettingsDialog.qml:38
-msgid "Best for a single paragraph or one compact block of text."
-msgstr "Idéal pour un paragraphe unique ou un bloc de texte compact."
+msgid "Read one block of text."
+msgstr "Lire un bloc de texte."
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["0ba2221b792977bcab05a65cfe2a240bbfffd25a959406473588604978a5a12c",
-# "contextual:0989d203df26f1f484744660faa1ce9b13d20d5e4837b5e54e7d68fe9e1cf833"]]
 #: src/widgets/SettingsDialog.qml:28
-msgid ""
-"Best for article-style pages or screenshots with one vertical column of "
-"text."
-msgstr ""
-"Idéal pour les pages de type article ou les captures d'écran qui contiennent"
-" une seule colonne de texte verticale."
+msgid "Read one column of text."
+msgstr "Lire une colonne de texte."
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["6277b7334a298f31072c3116649023d9bf8b2a89af2da1dddd2fea5596c841f5",
-# "contextual:ae1040335a9236ba1f93bb3f22dcc43b77db021fef43f6c0f4a8e9376a4c4dec"]]
 #: src/widgets/SettingsDialog.qml:33
-msgid ""
-"Best for captions, labels, or any image that only contains one line of text."
-msgstr ""
-"Idéal pour les légendes, les étiquettes ou toute image ne contenant qu’une "
-"seule ligne de texte."
+msgid "Read a single line."
+msgstr "Lire une seule ligne."
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["2476f61c1057f4b7232dda87c9129b6d8f0f3065d66027730ba51681cade5af6",
-# "contextual:6243760719dca8a59ffac8c9e7991cea917fb6072b35be1fa834b3a3353b7d0b"]]
 #: src/widgets/SettingsDialog.qml:43
-msgid "Best for isolated words, buttons, and short labels."
-msgstr "Idéal pour les mots isolés, les boutons et les étiquettes courtes."
+msgid "Read a single word."
+msgstr "Lire un seul mot."
 
 #: src/widgets/views/Viewer/OCROverlay.qml:119
 msgid "Call"
@@ -218,24 +183,13 @@ msgstr "Supprimer l'image"
 msgid "Descending"
 msgstr "Décroissant"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["9eba473625eb040af3fb5220332b92cfd4db1ddc168ed6c22fd19c5c1210e6bb",
-# "contextual:802048838ed619cfcc42e38715f777b8680d7137823988c64f3b8325626e3536"]]
 #: src/widgets/SettingsDialog.qml:23
-msgid "Detect both the page layout and its rotation before reading the text."
-msgstr ""
-"Déterminez à la fois le format de la page et son orientation avant de lire "
-"le texte."
+msgid "Detect layout and rotation."
+msgstr "Détecter la mise en page et la rotation."
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["7e153d7902990145d0c6e1a8af8474b2006a8c8c297005ed534dd1d9415b48d2",
-# "contextual:2aa681a102959a5fd5789b9ae133dae9f6ceba307b7c24b6de787af552d49435"]]
 #: src/widgets/SettingsDialog.qml:160
-msgid "Detect selectable text in images while viewing them."
-msgstr ""
-"Détection du texte sélectionnable dans les images pendant leur affichage."
+msgid "Make text in images selectable."
+msgstr "Permettre la sélection du texte des images."
 
 #: src/main.cpp:119 src/main.cpp:120
 msgid "Developer"
@@ -250,10 +204,8 @@ msgid "Drag and drop images here."
 msgstr "Glisser et déposer des images ici."
 
 #: src/widgets/SettingsDialog.qml:291
-msgid "Easy way to add, remove and modify the tags of the current image."
-msgstr ""
-"Une façon simple d'ajouter, de supprimer et de modifier des étiquettes dans "
-"l'image courante."
+msgid "Manage image tags."
+msgstr "Gérer les étiquettes de l’image."
 
 #: src/view_models/PixMenu.qml:71
 msgid "Edit"
@@ -343,14 +295,9 @@ msgstr "Se déplacer dans un dossier"
 msgid "Hide Viewer Chrome in Full Screen"
 msgstr "Cacher la barre de navigation Chrome en plein écran"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["cd2493abc86f18c8f0a9ee0ea76f5f8d4466966c50332940f351d8b10149511b",
-# "contextual:dd3e0fa775c7c862774dbd1f09f5ca8746773936c968a8f1239050124db003af"]]
 #: src/widgets/SettingsDialog.qml:279
-msgid "Hide the header while viewing images in full screen."
-msgstr ""
-"Cacher la barre de titre lorsque l'on affiche des images en plein écran."
+msgid "Hide the header in full screen."
+msgstr "Masquer l’en-tête en plein écran."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -360,78 +307,33 @@ msgstr ""
 msgid "Highlight Units"
 msgstr "Sélectionner les unités"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["d14ce4d767ad6bb461b1d606ee2151c575e3840398494cbbb36efbfd9575ec5c",
-# "contextual:1694ac77fb6fff96dfce386d1486a095de23824b74d32fc018068ad67aacc684"]]
 #: src/widgets/SettingsDialog.qml:68 src/widgets/SettingsDialog.qml:74
-msgid "Highlight each detected word separately."
-msgstr "Sélectionner individuellement chaque mot détecté."
+msgid "Highlight each word."
+msgstr "Surligner chaque mot."
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["7d5af4c87a2892c4a314e4512cb2f93d7a775da0a800f1f6cee20403ee6d983d",
-# "contextual:91b2169c766940a87d2529adc06c55d15ace40f997ecba8fea1be2d6379f3046"]]
 #: src/widgets/SettingsDialog.qml:70
-msgid "Highlight full lines of text for easier reading."
-msgstr ""
-"Sélectionnez les lignes entières de texte pour une meilleure lisibilité."
+msgid "Highlight each line."
+msgstr "Surligner chaque ligne."
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["789b7d5ef7bfeef83db0c9a2d45e49ba9508492279bb6606b37d3b9018ea8755",
-# "contextual:b32bbebd96bf6090368608fc60cc566f1e7248e48d6213b57b306d35c3734c45"]]
 #: src/widgets/SettingsDialog.qml:72
-msgid "Highlight larger paragraph blocks instead of smaller fragments."
-msgstr ""
-"Sélectionnez des blocs de paragraphe plus grands plutôt que de plus petits "
-"fragments."
+msgid "Highlight each paragraph."
+msgstr "Surligner chaque paragraphe."
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["bfe69971a51e368361fe8789c97d869704304ec64c39ceab4a122d3fe2fc126f",
-# "contextual:0add58b19e1a8858f51d448ca4453ca2e75a2bbe3ed7c872b96a9ba4b74e6ff5"]]
 #: src/widgets/SettingsDialog.qml:85
-msgid ""
-"Hold Shift and drag a rectangle to select every detected block inside the "
-"area."
-msgstr ""
-"Maintenez la touche Shift enfoncée et faites glisser un rectangle pour "
-"sélectionner tous les blocs de texte détectés dans cette zone."
+msgid "Hold Shift and drag to select an area."
+msgstr "Maintenez Maj et délimitez une zone."
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["2939b0bcefcc45d11aeccc52617e07c702f1971d0ef7486956eca79561abf8a4",
-# "contextual:4de57a15e7c00b59c7a201332c122950eb96cdb4afabc1b6cc83a6b526349ec7"]]
 #: src/widgets/SettingsDialog.qml:83 src/widgets/SettingsDialog.qml:87
-msgid ""
-"Hold Shift and drag across text blocks to add them one by one to the "
-"selection."
-msgstr ""
-"Maintenez la touche Shift enfoncée et faites glisser votre curseur sur les "
-"blocs de texte pour les ajouter un par un à la sélection."
+msgid "Hold Shift and drag over text blocks."
+msgstr "Maintenez Maj et faites glisser sur les blocs."
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["55dca51c1f7e4cf78e13e8406467d30bfb0f66a297844dc5b7a4042809e679b8",
-# "contextual:2d1c3dcfd98e496e4d58c27f2a0fa7b02e439933ea82fe8be5ede58e00039053"]]
-#: src/widgets/SettingsDialog.qml:321
-msgid "How long each image is shown before advancing."
-msgstr ""
-"Combien de temps chaque image est affichée avant de passer à la suivante."
+#: src/widgets/SettingsDialog.qml:322
+msgid "Time per image in seconds."
+msgstr "Durée par image en secondes."
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["f8e55375011f1998e3f0db7ec56a4b5adb03df282c6b0c948fc965c10d9e8eb5",
-# "contextual:012fa341e8880e6d6ffe2ecf4ea2f4bc10889ee6df4d11571e1d88c478e15f87"]]
 #: src/widgets/SettingsDialog.qml:201
-msgid ""
-"Ignore OCR results below this confidence percentage. Lower values keep more "
-"text but may include more mistakes."
-msgstr ""
-"Ignorer les résultats de la reconnaissance optique de caractères en dessous "
-"de ce pourcentage de confiance. Des valeurs plus basses conservent plus de "
-"texte, mais peuvent contenir davantage d’erreurs."
+msgid "Ignore results below this percentage."
+msgstr "Ignorer les résultats sous ce pourcentage."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -457,17 +359,9 @@ msgstr "Titres des images"
 msgid "Image file copied!"
 msgstr "Fichier d'image copié !"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["e5356468c753847c4c9cb889ffe2c4f33b9a30628d4c160a55192283d915f52c",
-# "contextual:05213f904d95129a6f12cda7600280bee1db65016c13d76845201b81dcbb4485"]]
 #: src/widgets/SettingsDialog.qml:173
-msgid ""
-"Improve contrast before recognition. Helpful for photos and low-contrast "
-"scans, but it can be slower."
-msgstr ""
-"Améliorer le contraste avant la reconnaissance. Utile pour les photos et les"
-" scans à faible contraste, mais cela peut ralentir le processus."
+msgid "Boost contrast before recognition."
+msgstr "Augmenter le contraste avant la reconnaissance."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -477,15 +371,9 @@ msgstr ""
 msgid "Increase Thumbnail Size"
 msgstr "Agrandir la taille de la miniature"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["74ac3ead59a70a7d018dfdd74b7873e115a41782be5e4227534c67897f356afb",
-# "contextual:f33e6de8317e1dbcd21932aa1c927e65c8882c435869a4eaa92fe6387654b31b"]]
 #: src/widgets/SettingsDialog.qml:18
-msgid "Let Pix choose the most suitable page layout automatically."
-msgstr ""
-"Permettre à Pix de choisir automatiquement le format de page le plus "
-"approprié."
+msgid "Detect the page layout automatically."
+msgstr "Détecter automatiquement la mise en page."
 
 #: src/widgets/SettingsDialog.qml:231
 msgid "Line"
@@ -707,13 +595,9 @@ msgstr "Recharger"
 msgid "Remove"
 msgstr "Supprimer"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["0be12482ae1cc32e0f2a90b523a98f5bad0dfb77f5f0c8d273513433120895c0",
-# "contextual:c4348b528629cf581a46047388b316d4992ba112aae95019485058bd5a364f89"]]
 #: src/widgets/SettingsDialog.qml:338
-msgid "Restart from the first image after reaching the end."
-msgstr "Reprendre depuis la première image après avoir atteint la fin."
+msgid "Restart after the last image."
+msgstr "Recommencer après la dernière image."
 
 #: src/view_models/PixGrid.qml:170
 msgid "S"
@@ -833,15 +717,9 @@ msgstr "Afficher les étiquettes GPS"
 msgid "Show Shortcuts"
 msgstr "Afficher les raccourcis"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["a449ec6f686c444326d894e1105302d165798ad2398307eb87c6fed7e9373c0a",
-# "contextual:d7457b9187535488c46e57676667b6278029e976d945d36c3d3e1598ca33f491"]]
 #: src/widgets/SettingsDialog.qml:304
-msgid "Show a strip of nearby images while viewing the current one."
-msgstr ""
-"Affichez une bande d'images voisines pendant la visualisation de l'image "
-"actuelle."
+msgid "Show nearby thumbnails."
+msgstr "Afficher les vignettes voisines."
 
 #: src/widgets/SettingsDialog.qml:129
 msgid "Show the file name of the images."

@@ -17,12 +17,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: src/widgets/SettingsDialog.qml:330
-msgid "%1 second"
-msgid_plural "%1 seconds"
-msgstr[0] ""
-msgstr[1] ""
-
 #: src/main.qml:189
 msgid "About"
 msgstr ""
@@ -69,22 +63,19 @@ msgid "Behavior"
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:38
-msgid "Best for a single paragraph or one compact block of text."
+msgid "Read one block of text."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:28
-msgid ""
-"Best for article-style pages or screenshots with one vertical column of "
-"text."
+msgid "Read one column of text."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:33
-msgid ""
-"Best for captions, labels, or any image that only contains one line of text."
+msgid "Read a single line."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:43
-msgid "Best for isolated words, buttons, and short labels."
+msgid "Read a single word."
 msgstr ""
 
 #: src/widgets/views/Viewer/OCROverlay.qml:119
@@ -158,11 +149,11 @@ msgid "Descending"
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:23
-msgid "Detect both the page layout and its rotation before reading the text."
+msgid "Detect layout and rotation."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:160
-msgid "Detect selectable text in images while viewing them."
+msgid "Make text in images selectable."
 msgstr ""
 
 #: src/main.cpp:119 src/main.cpp:120
@@ -178,7 +169,7 @@ msgid "Drag and drop images here."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:291
-msgid "Easy way to add, remove and modify the tags of the current image."
+msgid "Manage image tags."
 msgstr ""
 
 #: src/view_models/PixMenu.qml:71
@@ -246,7 +237,7 @@ msgid "Hide Viewer Chrome in Full Screen"
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:279
-msgid "Hide the header while viewing images in full screen."
+msgid "Hide the header in full screen."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:215
@@ -254,37 +245,31 @@ msgid "Highlight Units"
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:68 src/widgets/SettingsDialog.qml:74
-msgid "Highlight each detected word separately."
+msgid "Highlight each word."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:70
-msgid "Highlight full lines of text for easier reading."
+msgid "Highlight each line."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:72
-msgid "Highlight larger paragraph blocks instead of smaller fragments."
+msgid "Highlight each paragraph."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:85
-msgid ""
-"Hold Shift and drag a rectangle to select every detected block inside the "
-"area."
+msgid "Hold Shift and drag to select an area."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:83 src/widgets/SettingsDialog.qml:87
-msgid ""
-"Hold Shift and drag across text blocks to add them one by one to the "
-"selection."
+msgid "Hold Shift and drag over text blocks."
 msgstr ""
 
-#: src/widgets/SettingsDialog.qml:321
-msgid "How long each image is shown before advancing."
+#: src/widgets/SettingsDialog.qml:322
+msgid "Time per image in seconds."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:201
-msgid ""
-"Ignore OCR results below this confidence percentage. Lower values keep more "
-"text but may include more mistakes."
+msgid "Ignore results below this percentage."
 msgstr ""
 
 #: src/widgets/ShortcutsDialog.qml:56
@@ -308,9 +293,7 @@ msgid "Image file copied!"
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:173
-msgid ""
-"Improve contrast before recognition. Helpful for photos and low-contrast "
-"scans, but it can be slower."
+msgid "Boost contrast before recognition."
 msgstr ""
 
 #: src/widgets/ShortcutsDialog.qml:106
@@ -318,7 +301,7 @@ msgid "Increase Thumbnail Size"
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:18
-msgid "Let Pix choose the most suitable page layout automatically."
+msgid "Detect the page layout automatically."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:231
@@ -493,7 +476,7 @@ msgid "Remove"
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:338
-msgid "Restart from the first image after reaching the end."
+msgid "Restart after the last image."
 msgstr ""
 
 #: src/view_models/PixGrid.qml:170
@@ -583,7 +566,7 @@ msgid "Show Shortcuts"
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:304
-msgid "Show a strip of nearby images while viewing the current one."
+msgid "Show nearby thumbnails."
 msgstr ""
 
 #: src/widgets/SettingsDialog.qml:129

@@ -19,15 +19,6 @@ msgstr ""
 "X-Crowdin-Project-ID: 269464\n"
 "X-Generator: TolkTolk\n"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["6c52b84d941475c4e85bc4c4c9d1f65dae852a0a87c461f01118fe0e4db0e31b",
-# "contextual:75413526253a75b28aba0e0a1013139f557405157c32f87cce1f3e74395ff1cb"]]
-#: src/widgets/SettingsDialog.qml:330
-msgid "%1 second"
-msgid_plural "%1 seconds"
-msgstr[0] "%1 1秒"
-
 #: src/main.qml:189
 msgid "About"
 msgstr "关于"
@@ -97,40 +88,21 @@ msgstr "自动识别方向"
 msgid "Behavior"
 msgstr "行为"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["249f056653c499d59dac0f7a4aa6d5bf1bbaafd4f2678fec8e064421845f4759",
-# "contextual:7e4ad959854365851bebe708ca8641bc0272cf52a0da9a628b459fa268d05c3e"]]
 #: src/widgets/SettingsDialog.qml:38
-msgid "Best for a single paragraph or one compact block of text."
-msgstr "最适合用于单段文本或紧凑的文本块。"
+msgid "Read one block of text."
+msgstr "识别单个文本块。"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["7f053a14f0033e3abfd4131218b3e3352dcbdcbbfd1d99474636720e9446fb7f",
-# "contextual:50a6de6569b99636675b3da92aa0627a5dc60f36451f1a10055a94d4a404adb2"]]
 #: src/widgets/SettingsDialog.qml:28
-msgid ""
-"Best for article-style pages or screenshots with one vertical column of "
-"text."
-msgstr "最适合用于文章风格的页面或仅包含一列垂直文本的截图。"
+msgid "Read one column of text."
+msgstr "识别单列文本。"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["4f42bdc8c3f865c248e524dfbe7751ca0a7010b3cf456752b38b122f720d4cdf",
-# "contextual:1e87ac02150a150bea821675e191999c52846750021958b55045686e3a799f05"]]
 #: src/widgets/SettingsDialog.qml:33
-msgid ""
-"Best for captions, labels, or any image that only contains one line of text."
-msgstr "最适合用于字幕、标签或任何仅包含一行文本的图片。"
+msgid "Read a single line."
+msgstr "识别单行文本。"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["aecc82f66b89ce789d42a162fa18e004bb0d21f24658e466450285995e6ce2ea",
-# "contextual:282086cf52e8185047b16d2f5a1126c1058d1cf4588ae3526d1354b3c2c2a30c"]]
 #: src/widgets/SettingsDialog.qml:43
-msgid "Best for isolated words, buttons, and short labels."
-msgstr "最适合用于独立的单词、按钮和简短的标签。"
+msgid "Read a single word."
+msgstr "识别单个词。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -254,21 +226,13 @@ msgstr "删除图片"
 msgid "Descending"
 msgstr "降序"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["bcfc0d07dd1d574c9dba6573c1afc87db75cd160694e52976f3e5ac59510e045",
-# "contextual:7cba0c1d9b448abc05eb516a8c72c038dd73b22a3110ff5112d3bbac02acd590"]]
 #: src/widgets/SettingsDialog.qml:23
-msgid "Detect both the page layout and its rotation before reading the text."
-msgstr "在读取文本之前，先检测页面布局及其旋转方向。"
+msgid "Detect layout and rotation."
+msgstr "检测布局和旋转角度。"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["66870fbca3a1ceb7ca46d73639423a991d19f8722ececf88a5bbbee37345f29b",
-# "contextual:47cd9b2b3f28968419254a9113222296e527b609945641ecac73658a742e3c70"]]
 #: src/widgets/SettingsDialog.qml:160
-msgid "Detect selectable text in images while viewing them."
-msgstr "在查看图片时检测可选择的文本。"
+msgid "Make text in images selectable."
+msgstr "允许选择图像中的文字。"
 
 #: src/main.cpp:119 src/main.cpp:120
 msgid "Developer"
@@ -291,8 +255,8 @@ msgid "Drag and drop images here."
 msgstr "将图片拖放到此处。"
 
 #: src/widgets/SettingsDialog.qml:291
-msgid "Easy way to add, remove and modify the tags of the current image."
-msgstr "显示标签栏，以便快速添加、移除和修改当前图像的标签。"
+msgid "Manage image tags."
+msgstr "管理图像标签。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -410,13 +374,9 @@ msgstr "进入文件夹"
 msgid "Hide Viewer Chrome in Full Screen"
 msgstr "在全屏查看图片时隐藏查看器工具栏"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["39e99b5e483a18542542bf2de7ecf6a95cecd0b11a167ca8768b1f0e2159299d",
-# "contextual:327c3c1b5b4f2825783eb049af4c4faee022e182aa339e1bd47ee09d6b9dfc53"]]
 #: src/widgets/SettingsDialog.qml:279
-msgid "Hide the header while viewing images in full screen."
-msgstr "在全屏查看图片时隐藏标题。"
+msgid "Hide the header in full screen."
+msgstr "全屏时隐藏顶栏。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -426,67 +386,33 @@ msgstr "在全屏查看图片时隐藏标题。"
 msgid "Highlight Units"
 msgstr "高亮显示单位"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["cfe2e124cdd8784606095844e8ac95e7180b86de9556aa5e6f5e0b6bdf99100d",
-# "contextual:1fe68a4e50f414503006c10a0f89b1fc66d73d2d540686fc88a01dee31576499"]]
 #: src/widgets/SettingsDialog.qml:68 src/widgets/SettingsDialog.qml:74
-msgid "Highlight each detected word separately."
-msgstr "单独高亮显示每个检测到的单词。"
+msgid "Highlight each word."
+msgstr "逐词高亮。"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["5f1db3e16529cbba3d38bb0171a933d88320e97c489b4c32abdcb13ec853b35c",
-# "contextual:29c4c57cc05bfe0d0b09f9aba12e00fa6515807935fc33ade78a93db361a36d0"]]
 #: src/widgets/SettingsDialog.qml:70
-msgid "Highlight full lines of text for easier reading."
-msgstr "高亮显示整行文本以便阅读。"
+msgid "Highlight each line."
+msgstr "逐行高亮。"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["eb3debc973103bdb30ba97249224f8fd39c25ab9f38671bd942ed13d1bd7a9d2",
-# "contextual:fb23f4911f774da61cc3a29d37aee44245b5229fa22c61a71d336323daee412c"]]
 #: src/widgets/SettingsDialog.qml:72
-msgid "Highlight larger paragraph blocks instead of smaller fragments."
-msgstr "突出显示较大的段落块，而不是较小的片段。"
+msgid "Highlight each paragraph."
+msgstr "逐段高亮。"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["32f76729767d22d1b371372b9acacec9fa045a542f4d057e9e30ebd003116931",
-# "contextual:30bdf95fef404e3adb3f1b3fd748105399cda054f5aa74f32a84c9a51a4b9f67"]]
 #: src/widgets/SettingsDialog.qml:85
-msgid ""
-"Hold Shift and drag a rectangle to select every detected block inside the "
-"area."
-msgstr "按住Shift键并拖动一个矩形，即可选中该区域内的所有检测到的文本块。"
+msgid "Hold Shift and drag to select an area."
+msgstr "按住 Shift 键拖选区域。"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["e69601b48b8a0535af5b1d1628b1e18222e1a3fd2d09dc1dcd848711a8088685",
-# "contextual:8a6e20bbbe1bc7399eab67b578646ce842cf72efb8ecb2c8f5979ec660b9de72"]]
 #: src/widgets/SettingsDialog.qml:83 src/widgets/SettingsDialog.qml:87
-msgid ""
-"Hold Shift and drag across text blocks to add them one by one to the "
-"selection."
-msgstr "按住Shift键并拖动文本块，可将它们逐个添加到选中区域。"
+msgid "Hold Shift and drag over text blocks."
+msgstr "按住 Shift 键拖过文本块。"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["dd03f402c1f638ccb23ccb1f633de6009d2f63604bc335a157e457951a6b9abd",
-# "contextual:d3c3151fb09a3de8ef70d14c4c320e4079106ceb57ab9312eb48038a2acde77f"]]
-#: src/widgets/SettingsDialog.qml:321
-msgid "How long each image is shown before advancing."
-msgstr "每张图片显示多久后才会进入下一张。"
+#: src/widgets/SettingsDialog.qml:322
+msgid "Time per image in seconds."
+msgstr "每张图片的显示时间（秒）。"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["d499dd5345f1b8db3648a758287defe19fb05912d0a68fff7da28aa9b6cad06f",
-# "contextual:51e108b6938caa8ee218fa3bd7a2460a979183ede13258f9d6c721e6da573258"]]
 #: src/widgets/SettingsDialog.qml:201
-msgid ""
-"Ignore OCR results below this confidence percentage. Lower values keep more "
-"text but may include more mistakes."
-msgstr "忽略置信度低于此百分比的OCR结果。较低的数值能保留更多文本，但可能会包含更多错误。"
+msgid "Ignore results below this percentage."
+msgstr "忽略置信度低于此百分比的结果。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -524,15 +450,9 @@ msgstr "图像标题"
 msgid "Image file copied!"
 msgstr "图像文件已复制！"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["904892007a35fc314bfed378a464b6b0fe6fea2c7fdad43e9905bca04d6645d9",
-# "contextual:87a218fe7ed35a48fdb261f3fea79e58ce5d2526a1269835a75ef8fb34cbc318"]]
 #: src/widgets/SettingsDialog.qml:173
-msgid ""
-"Improve contrast before recognition. Helpful for photos and low-contrast "
-"scans, but it can be slower."
-msgstr "在识别之前提高对比度。这对照片和低对比度扫描很有帮助，但可能会变慢一些。"
+msgid "Boost contrast before recognition."
+msgstr "识别前增强对比度。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -542,13 +462,9 @@ msgstr "在识别之前提高对比度。这对照片和低对比度扫描很有
 msgid "Increase Thumbnail Size"
 msgstr "增大缩略图大小"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["4224a6d226029fb5b1f76f6450e543b58aea808d2630313bccdec3354e5745b5",
-# "contextual:5fdad5e976b9072a544ee185b68bdff179d8359226bd3bb8502d6f66fb36e17b"]]
 #: src/widgets/SettingsDialog.qml:18
-msgid "Let Pix choose the most suitable page layout automatically."
-msgstr "让Pix自动选择最合适的页面布局。"
+msgid "Detect the page layout automatically."
+msgstr "自动检测页面布局。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
@@ -840,13 +756,9 @@ msgstr "重新加载"
 msgid "Remove"
 msgstr "移除"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["d620fd234a1bbcd404c3688ba551419498a5afdbc58b72c098a4eabac6b3210b",
-# "contextual:3965d9291972964598928003f1f3369fa2ad5109b9ac9531a11abc9c09068e82"]]
 #: src/widgets/SettingsDialog.qml:338
-msgid "Restart from the first image after reaching the end."
-msgstr "到达末尾后从第一张图片重新开始。"
+msgid "Restart after the last image."
+msgstr "最后一张后重新播放。"
 
 #: src/view_models/PixGrid.qml:170
 msgid "S"
@@ -997,13 +909,9 @@ msgstr "显示GPS标签。"
 msgid "Show Shortcuts"
 msgstr "显示快捷方式"
 
-# Machine translated by TolkTolk.
-# TolkTolk records:
-# [["eefcd09aa511d3886511978dd3879e84f46a4e6ec77dc924825ee7ed14408e36",
-# "contextual:3de54c3085d0b1319312d07d0a0bdf90aa20fa01f72f9072e7525294053ec27a"]]
 #: src/widgets/SettingsDialog.qml:304
-msgid "Show a strip of nearby images while viewing the current one."
-msgstr "在查看当前图片时，显示附近的一排图片。"
+msgid "Show nearby thumbnails."
+msgstr "显示相邻图片的缩略图。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
