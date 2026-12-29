@@ -132,7 +132,7 @@ Item
     {
         id: _copyAction
         shortcut: "Ctrl+c"
-        text: "Copy"
+        text: i18n("Copy")
         onTriggered:
         {
             if(control.textSelected.length>0)

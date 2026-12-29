@@ -56,7 +56,7 @@ Maui.ApplicationWindow
     property bool browserSearchExpanded: false
     property string browserSearchText: ""
     readonly property bool verticallyBiasedLayout: root.height > root.width * 1.15
-    readonly property bool useSplitToolBars: !appView.viewerVisible && !appView.editorVisible && root.height > root.width
+    readonly property bool useSplitToolBars: !appView.viewerVisible && !appView.editorVisible && root.width < Maui.Style.units.gridUnit * 50
     readonly property var previewSizes: ({small: 72,
                                              medium: 90,
                                              large: 120,
@@ -642,6 +642,13 @@ Maui.ApplicationWindow
                 topPadding: 10
             },
 
+            ToolButton
+            {
+                visible: root.useSplitToolBars && appView.currentSlideshowModel
+                icon.name: "media-playback-start"
+                onClicked: startSlideshowForCurrentRoute()
+            },
+
             Loader
             {
                 active: true
@@ -653,7 +660,7 @@ Maui.ApplicationWindow
             }
         ]
 
-        footBar.visible: footerControlsVisible || (root.useSplitToolBars && (appView.browserSortVisible || appView.currentSlideshowModel))
+        footBar.visible: footerControlsVisible || (root.useSplitToolBars && appView.browserSortVisible)
         footBar.preferredHeight: Maui.Style.rowHeightAlt
         footBar.topPadding: Maui.Style.defaultPadding
         footBar.bottomPadding: Maui.Style.defaultPadding
@@ -749,13 +756,6 @@ Maui.ApplicationWindow
                 Layout.fillWidth: true
             }
         ]
-
-        footBar.rightContent: ToolButton
-        {
-            visible: root.useSplitToolBars && appView.currentSlideshowModel
-            icon.name: "media-playback-start"
-            onClicked: startSlideshowForCurrentRoute()
-        }
 
         AppView
         {

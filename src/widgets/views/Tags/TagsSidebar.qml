@@ -120,7 +120,7 @@ StackView
 
                 Loader
                 {
-                    sourceComponent: ApplicationWindow.window.commonOverflowMenuComponent
+                    sourceComponent: ApplicationWindow.window ? ApplicationWindow.window.commonOverflowMenuComponent : null
                 }
             ]
         }
@@ -225,7 +225,7 @@ Component
 
                 Loader
                 {
-                    sourceComponent: ApplicationWindow.window.commonOverflowMenuComponent
+                    sourceComponent: ApplicationWindow.window ? ApplicationWindow.window.commonOverflowMenuComponent : null
                 }
             ]
 

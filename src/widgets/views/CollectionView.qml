@@ -139,7 +139,7 @@ Maui.Page
 
         Loader
         {
-            sourceComponent: ApplicationWindow.window.commonOverflowMenuComponent
+            sourceComponent: ApplicationWindow.window ? ApplicationWindow.window.commonOverflowMenuComponent : null
         }
     ]
 

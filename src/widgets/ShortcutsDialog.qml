@@ -44,7 +44,7 @@ Maui.InfoDialog
                 checkable: false
                 autoExclusive: false
 
-                Action { text: "Enter" }
+                Action { text: i18n("Enter") }
             }
         }
 
@@ -60,7 +60,7 @@ Maui.InfoDialog
                 checkable: false
                 autoExclusive: false
 
-                Action { text: "Space" }
+                Action { text: i18n("Space") }
             }
         }
 
@@ -152,7 +152,7 @@ Maui.InfoDialog
                 checkable: false
                 autoExclusive: false
 
-                Action { text: "Right" }
+                Action { text: i18n("Right") }
             }
         }
 
@@ -168,7 +168,7 @@ Maui.InfoDialog
                 checkable: false
                 autoExclusive: false
 
-                Action { text: "Left" }
+                Action { text: i18n("Left") }
             }
         }
 
@@ -294,7 +294,7 @@ Maui.InfoDialog
                 autoExclusive: false
 
                 Action { text: "Ctrl" }
-                Action { text: "Home" }
+                Action { text: i18n("Home") }
             }
         }
 

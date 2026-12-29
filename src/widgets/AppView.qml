@@ -324,7 +324,48 @@ Item
         id: _infoDialogComponent
         IT.ImageInfoDialog
         {
-            page.title: i18n("File Information")
+            id: infoDialog
+            readonly property var fileInfo: FB.FM.getFileInfo(url)
+            page.title: fileInfo.label || ""
+            maxWidth: Maui.Style.units.gridUnit * 32
+            maxHeight: implicitHeight
+            spacing: Maui.Style.space.medium
+
+            preview: Loader
+            {
+                asynchronous: true
+                clip: true
+                sourceComponent: infoDialog.fileInfo.mime === "image/gif" || infoDialog.fileInfo.mime === "image/avif"
+                                 ? animatedPreview : imagePreview
+
+                Component
+                {
+                    id: animatedPreview
+                    Maui.AnimatedImageViewer
+                    {
+                        clip: true
+                        source: infoDialog.url
+                    }
+                }
+
+                Component
+                {
+                    id: imagePreview
+                    Maui.ImageViewer
+                    {
+                        clip: true
+                        readonly property bool webp: infoDialog.fileInfo.mime === "image/webp"
+                        readonly property string thumbnail: String(infoDialog.fileInfo.thumbnail || "")
+                        readonly property string fullSource: thumbnail.startsWith("image://thumbnailer/")
+                            ? "image://thumbnailer/preview/" + thumbnail.slice("image://thumbnailer/".length)
+                            : "image://thumbnailer/preview/" + infoDialog.url
+                        source: webp ? (thumbnail || infoDialog.url)
+                                     : String(infoDialog.url).startsWith("file:") ? fullSource : infoDialog.url
+                        sourceSize: webp ? Qt.size(width, height) : Qt.size(-1, -1)
+                    }
+                }
+            }
+
             onGpsEdited:(url) => Pix.Collection.allImagesModel.updateGpsTag(url)
             onClosed:
             {
@@ -369,7 +410,8 @@ Item
                     _openTagAction.tag = tags[0]
                     _taggedNotification.dispatch()
                 }
-                browserSettings.lastUsedTag = tags[0]
+                if (tags.length > 0)
+                    browserSettings.lastUsedTag = tags[0]
             }
 
             composerList.strict: false

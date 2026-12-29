@@ -18,6 +18,30 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: TolkTolk\n"
 
+#: src/widgets/views/Viewer/Viewer.qml:135
+msgid "Copy"
+msgstr "Copiar"
+
+#: src/widgets/ShortcutsDialog.qml:47
+msgid "Enter"
+msgstr "Intro"
+
+#: src/widgets/ShortcutsDialog.qml:63
+msgid "Space"
+msgstr "Espacio"
+
+#: src/widgets/ShortcutsDialog.qml:155
+msgid "Right"
+msgstr "Derecha"
+
+#: src/widgets/ShortcutsDialog.qml:171
+msgid "Left"
+msgstr "Izquierda"
+
+#: src/widgets/ShortcutsDialog.qml:297
+msgid "Home"
+msgstr "Inicio"
+
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a4ed1ed65ab671d5ff4df2b4169e4a2bfca77f35dc360dd808ea02c107f38dee",
@@ -27,8 +51,8 @@ msgstr ""
 #: src/widgets/SettingsDialog.qml:330
 msgid "%1 second"
 msgid_plural "%1 seconds"
-msgstr[0] "%1 Un segundo"
-msgstr[1] "\"%1 segundos\""
+msgstr[0] "%1 segundo"
+msgstr[1] "%1 segundos"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
