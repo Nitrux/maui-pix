@@ -120,8 +120,26 @@ Item
             viewItem.returnToBounds()
     }
 
-    function prepareCurrentItemForNavigation()
+    NumberAnimation
     {
+        id: jumpFade
+        target: viewerList
+        property: "opacity"
+        from: 0
+        to: 1
+        duration: Maui.Style.units.longDuration
+        easing.type: Easing.OutQuad
+    }
+
+    function prepareCurrentItemForNavigation(distance : int)
+    {
+        const animate = Maui.Style.enableEffects && !slideshowActive
+        viewerList.highlightMoveDuration = animate && distance === 1 ? Maui.Style.units.longDuration : 0
+
+        // Avoid scrolling through intermediate pictures on jumps and wraparound.
+        if (animate && distance > 1)
+            jumpFade.restart()
+
         if (!viewerList.currentItem || !viewerList.currentItem.item)
             return
 

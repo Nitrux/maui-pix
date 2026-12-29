@@ -599,7 +599,7 @@ Maui.Page
             anchors.margins: Maui.Style.defaultPadding
             model: control.model
             currentIndex: control.currentPicIndex
-            onPicClicked: (index) => view(index)
+            onPicClicked: (index) => showPicture(index, true)
             background: Item {}
         }
     }
@@ -613,7 +613,7 @@ Maui.Page
         else
             index= 0
 
-        view(index)
+        showPicture(index, true)
     }
 
     function previous()
@@ -625,7 +625,7 @@ Maui.Page
         else
             index = control.viewer.count-1
 
-        view(index)
+        showPicture(index, true)
     }
 
     function incrementCurrentIndex()
@@ -642,14 +642,17 @@ Maui.Page
 
     function view(index : int)
     {
-        {
-            if (index !== control.currentPicIndex)
-                viewer.prepareCurrentItemForNavigation()
+        showPicture(index, false)
+    }
 
-            control.currentPicIndex = index
-            control.currentPic = control.model.get(control.currentPicIndex) ?? ({url: "", title: ""})
-            viewer.forceActiveFocus()
-        }
+    function showPicture(index : int, animate : bool)
+    {
+        if (index !== control.currentPicIndex)
+            viewer.prepareCurrentItemForNavigation(animate ? Math.abs(index - control.currentPicIndex) : 0)
+
+        control.currentPicIndex = index
+        control.currentPic = control.model.get(control.currentPicIndex) ?? ({url: "", title: ""})
+        viewer.forceActiveFocus()
     }
 
     function focusTagsBar()
