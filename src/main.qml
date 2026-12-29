@@ -67,6 +67,9 @@ Maui.ApplicationWindow
                                                        : (appView.collectionsVisible
                                                           ? (appView.collectionsFolderActive ? i18n("Search pictures") : i18n("Search collections"))
                                                           : i18n("Search pictures"))
+    readonly property real viewerFooterInset: footerControlsVisible
+                                              ? _shellPage.footerContainer.implicitHeight + 2 * _shellPage.footerMargins
+                                              : 0
     readonly property bool footerControlsVisible: verticallyBiasedLayout
                                                   && !appView.editorVisible
                                                   && appView.viewerVisible
@@ -391,7 +394,7 @@ Maui.ApplicationWindow
         autoHideHeader: appView.viewerVisible && !root.fullScreen && appView.pixViewer.viewer.imageZooming
         headerMargins: Maui.Style.contentMargins
         footerMargins: Maui.Style.contentMargins
-        floatingFooter: root.useSplitToolBars
+        floatingFooter: root.useSplitToolBars || root.footerControlsVisible
 
         readonly property Item toolbarFlickable: {
             let item = headBar.layout

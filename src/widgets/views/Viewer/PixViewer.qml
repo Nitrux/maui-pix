@@ -470,6 +470,7 @@ Maui.Page
             anchors.left: parent.left
             anchors.right: parent.right
             anchors.bottom: parent.bottom
+            anchors.bottomMargin: root.viewerFooterInset
             asynchronous: true
             active: !holder.visible && viewerSettings.tagBarVisible && !root.fullScreen
             visible: active
@@ -511,7 +512,7 @@ Maui.Page
         anchors.bottom: parent.bottom
         anchors.bottomMargin: viewer.imageZooming || viewer.focusedMode
                               ? -height
-                              : ((_tagsbarLoader.active && _tagsbarLoader.item)
+                              : root.viewerFooterInset + ((_tagsbarLoader.active && _tagsbarLoader.item)
                                  ? _tagsbarLoader.height + Maui.Style.space.small
                                  : Maui.Style.space.small)
         height: Math.min(72, Math.max(control.height * 0.12, 72))
