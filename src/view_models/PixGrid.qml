@@ -20,6 +20,7 @@ Maui.Page
     Keys.forwardTo: _gridView
     Keys.enabled: true
 
+    property bool safeCollection: false
     property int itemSize
 
     Component.onCompleted:
@@ -272,7 +273,7 @@ Maui.Page
         itemSize : control.itemSize
         itemHeight: browserSettings.showLabels ? _gridView.itemSize * 1.5 : _gridView.itemSize
         cacheBuffer: control.height
-        flickable.reuseItems: true
+        flickable.reuseItems: !control.safeCollection
 
         Component.onCompleted:
         {
@@ -362,6 +363,12 @@ Maui.Page
                             const index = control.currentIndex
                             const item = control.model.get(index)
 
+                            if (control.safeCollection && (event.key === Qt.Key_Space || event.key === Qt.Key_Delete
+                                || (event.key === Qt.Key_O && (event.modifiers & Qt.ControlModifier)))) {
+                                event.accepted = true
+                                return
+                            }
+
                             if(event.key === Qt.Key_Space)
                             {
                                 getFileInfo(item.url)
@@ -432,6 +439,7 @@ Maui.Page
             PixPic
             {
                 id: _gridDelegate
+                privateImage: control.safeCollection
 
                 template.imageWidth: _gridView.itemSize
                 template.imageHeight: _gridView.itemSize
@@ -527,6 +535,8 @@ Maui.Page
 
 function selectAll()
 {
+    if (selectionBox.count && selectionBox.privateSelection !== safeCollection)
+        selectionBox.clear()
     for(var item of pixModel.getAll())
     {
         selectionBox.append(item.url, item)
@@ -546,8 +556,54 @@ function clearSearch()
     model.clearFilters()
 }
 
+Maui.Popup
+{
+    id: privatePreview
+    filling: true
+    modal: true
+    focus: true
+
+    Maui.ImageViewer
+    {
+        id: privateViewer
+        anchors.fill: parent
+        cache: false
+        asynchronous: false
+    }
+
+    ToolButton
+    {
+        icon.name: "go-previous"
+        onClicked: privatePreview.close()
+    }
+
+    onAboutToHide: {
+        const handle = privateViewer.source
+        privateViewer.source = ""
+        safeFolder.releasePreview(handle)
+    }
+
+    Connections
+    {
+        target: safeFolder
+        function onPrepareLock() {
+            privatePreview.close()
+        }
+    }
+}
+
 function openPic(index)
 {
+    if (safeCollection) {
+        if (index < 0 || index >= list.count)
+            return
+        const handle = safeFolder.preview(list.get(index).url)
+        if (String(handle)) {
+            privateViewer.source = handle
+            privatePreview.open()
+        }
+        return
+    }
     VIEWER.open(pixModel, index)
 }
 

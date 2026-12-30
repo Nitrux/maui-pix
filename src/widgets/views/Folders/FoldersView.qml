@@ -1,6 +1,5 @@
 import QtQuick
 import QtQuick.Controls
-import QtQuick.Layouts
 
 import org.mauikit.controls as Maui
 
@@ -129,6 +128,8 @@ StackView
 
                 Maui.CollageItem
                 {
+                    id: collage
+                    readonly property bool isSafe: model.path === "safe:///"
                     imageWidth: 120
                     imageHeight: 120
 
@@ -136,13 +137,45 @@ StackView
                     anchors.margins: !root.isWide ? Maui.Style.space.tiny : Maui.Style.space.big
 
                     isCurrentItem: parent.GridView.isCurrentItem
-                    images: model.preview.split(",")
+                    images: isSafe ? safePreviews() : model.preview.split(",")
 
-                    tooltipText: model.path
+                    Loader
+                    {
+                        id: samples
+                        active: collage.isSafe && !safeFolder.locked && !safeFolder.locking
+                                && !safeFolder.busy && !safeFolder.mountError
+                        sourceComponent: FB.FMList
+                        {
+                            hidden: true
+                            filterType: FB.FMList.IMAGE
+                            path: safeFolder.mountPath
+                        }
+                    }
+
+                    function safePreviews() {
+                        const previews = []
+                        const files = samples.item
+                        const width = iconItem && iconItem.width > 0 ? iconItem.width : imageWidth
+                        for (let i = 0; i < 4; ++i) {
+                            const handle = files && i < files.count ? safeFolder.preview(files.get(i).path) : ""
+                            try {
+                                const tileWidth = i === 0 ? width : width / 3
+                                const iconSize = Math.min(imageWidth, Math.round(Maui.Style.iconSizes.big * imageWidth / tileWidth))
+                                previews.push(foldersList.safePreview(handle, root.Maui.Theme.backgroundColor,
+                                                                     Maui.Theme.textColor, imageWidth, iconSize))
+                            } finally {
+                                if (String(handle))
+                                    safeFolder.releasePreview(handle)
+                            }
+                        }
+                        return previews
+                    }
+
+                    tooltipText: isSafe ? model.label : model.path
                     label1.text: model.label
-                    label2.text: Qt.formatDateTime(new Date(model.modified), "d MMM yyyy")
+                    label2.text: isSafe ? "" : Qt.formatDateTime(new Date(model.modified), "d MMM yyyy")
 
-                    draggable: true
+                    draggable: !isSafe
 
                     Drag.keys: ["text/uri-list"]
                     Drag.mimeData: Drag.active ? { "text/uri-list": model.path } : {}
@@ -181,19 +214,47 @@ Component
     {
         id: _picsView
         property string currentFolder
-        readonly property var folderInfo : list.getFolderInfo(currentFolder)
+        safeCollection: currentFolder === "safe:///"
+        readonly property var folderInfo: safeCollection
+                                         ? Object.assign({}, list.getFolderInfo(safeFolder.mountPath), {label: i18n("Safe Folder")})
+                                         : list.getFolderInfo(currentFolder)
+        property bool locking: false
+
+        StackView.onDeactivating: {
+            if (safeCollection && !locking) {
+                locking = true
+                safeFolder.lock()
+            }
+        }
+
+        Connections
+        {
+            target: safeFolder
+            enabled: _picsView.safeCollection
+            function onPrepareLock() {
+                _picsView.list.clear()
+                if (!_picsView.locking && control.currentItem === _picsView) {
+                    _picsView.locking = true
+                    control.pop(StackView.Immediate)
+                }
+            }
+            function onFinished(action, error) {
+                if (action === "transfer" && !_picsView.locking)
+                    _picsView.list.rescan()
+            }
+        }
 
         background: null
         headBar.visible: false
         title: control.folderInfo ? control.folderInfo.label : ""
 
         list.recursive: false
-        list.urls: [currentFolder]
-        list.activeGeolocationTags: browserSettings.gpsTags && !currentFolder.startsWith("gps:///")
+        list.urls: safeCollection ? [safeFolder.mountPath] : [currentFolder]
+        list.activeGeolocationTags: !safeCollection && browserSettings.gpsTags && !currentFolder.startsWith("gps:///")
 
         holder.emoji: "folder-pictures"
         holder.title : i18n("Folder is empty!")
-        holder.body: i18n("There're no images in this folder. %1", currentFolder)
+        holder.body: i18n("There're no images in this folder.")
 
         list.onStatusChanged: {
             if(list.status === GalleryList.Ready) {
@@ -215,14 +276,14 @@ Component
                     width: parent.width
                     label1.text: folderInfo.label
                     label2.text: folderInfo.url ? (folderInfo.url).replace(FB.FM.homePath(), "") : ""
-                    template.label3.text: i18np("No images.", "%1 images", _picsView.gridView.count)
+                    template.label3.text: i18np("%1 image", "%1 images", _picsView.gridView.count)
                     template.label4.text: Qt.formatDateTime(new Date(folderInfo.modified), "d MMM yyyy")
                     template.iconSource: folderInfo.icon
 
                     template.content: ToolButton
                     {
                         icon.name: "folder-open"
-                        onClicked: Qt.openUrlExternally(currentFolder)
+                        onClicked: _picsView.safeCollection ? safeFolder.lock() : Qt.openUrlExternally(currentFolder)
                     }
                 }
 
@@ -278,6 +339,15 @@ function refresh()
 
 function openFolder(url, filters)
 {
+    if (String(url) === "safe:///")
+    {
+        root.accessSafeFolder(() => {
+            control.push(picsViewComponent, {currentFolder: "safe:///"})
+            control.forceActiveFocus()
+        })
+        return
+    }
+
     if(currentFolder === url)
         return;
 

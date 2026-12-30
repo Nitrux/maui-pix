@@ -105,6 +105,14 @@ if (QT_KNOWN_POLICY_QTP0004)
     qt_policy(SET QTP0004 NEW)
 endif()
 
+find_package(MauiKitSafeStorage4 ${REQUIRED_MAUIKIT_VERSION} CONFIG REQUIRED)
+mauikit_add_safestorage_helper(
+    TARGET pix-safefolder
+    APPLICATION pix
+    ORGANIZATION Maui
+    RUNTIME Pix
+    PROFILE nitrux-pix-safefolder)
+
 add_subdirectory(src)
 
 ki18n_install(po)

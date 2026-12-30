@@ -11,6 +11,7 @@
 #include <QThreadPool>
 #include <QtConcurrent/QtConcurrent>
 #include <QFuture>
+#include <QFutureWatcher>
 #include <QCryptographicHash>
 #include <QImageReader>
 #include <QStandardPaths>
@@ -233,6 +234,38 @@ void Gallery::scan(const QList<QUrl> &urls, const bool &recursive, const int &li
     }
 
     this->setStatus(Status::Loading);
+    // Private files must bypass the filesystem scanner and thumbnail cache.
+    if (urls.size() == 1 && FMStatic::isPrivateLocation(urls.first()))
+    {
+        const auto generation = m_generation.load();
+        auto *watcher = new QFutureWatcher<FMH::MODEL_LIST>(this);
+        connect(watcher, &QFutureWatcher<FMH::MODEL_LIST>::finished, this, [this, watcher, generation] {
+            watcher->deleteLater();
+            if (generation != m_generation.load())
+                return;
+
+            Q_EMIT preListChanged();
+            list = watcher->result();
+            Q_EMIT postListChanged();
+            Q_EMIT countChanged();
+            Q_EMIT filesChanged();
+            setStatus(Status::Ready);
+        });
+        watcher->setFuture(QtConcurrent::run([url = urls.first()] {
+            FMH::MODEL_LIST images;
+            const auto entries = FMStatic::privateItems(url, true, false, FMStatic::FILTER_LIST[FMStatic::FILTER_TYPE::IMAGE]);
+            for (auto item : entries)
+            {
+                if (item.value(FMH::MODEL_KEY::IS_DIR) == QStringLiteral("true"))
+                    continue;
+                item[FMH::MODEL_KEY::TITLE] = item.value(FMH::MODEL_KEY::LABEL);
+                images << item;
+            }
+            return images;
+        }));
+        return;
+    }
+
     for(const auto &url : urls)
     {
         if(url.scheme() == "gps")

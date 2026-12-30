@@ -53,7 +53,7 @@ Maui.Page
     property alias currentFolder :_foldersView.currentFolder
     readonly property bool browsingFolder: _foldersView.depth > 1
     readonly property var activeGrid: browsingFolder ? _foldersView.picsView : null
-    readonly property var currentSlideshowModel: browsingFolder ? _foldersView.picsView.list : null
+    readonly property var currentSlideshowModel: browsingFolder && !_foldersView.picsView.safeCollection ? _foldersView.picsView.list : null
 
     Binding
     {
@@ -163,6 +163,11 @@ Maui.Page
             anchors.fill: parent
         }
 
+    }
+
+    StackView.onDeactivating: {
+        if (currentFolder === "safe:///")
+            safeFolder.lock()
     }
 
     function openFolder(url, filters)

@@ -17,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: TolkTolk\n"
 
-#: src/main.qml:189
+#: src/main.qml:443
 msgid "About"
 msgstr "Informazioni su"
 
@@ -25,11 +25,11 @@ msgstr "Informazioni su"
 msgid "Add"
 msgstr "Aggiungi"
 
-#: src/widgets/views/Folders/FoldersView.qml:84
+#: src/widgets/views/Folders/FoldersView.qml:83
 msgid "Add new image sources."
 msgstr "Aggiungi nuove fonti di immagini."
 
-#: src/view_models/PixMenu.qml:54
+#: src/view_models/PixMenu.qml:55
 msgid "Add to '%1'"
 msgstr "Aggiungi a «%1»"
 
@@ -41,11 +41,11 @@ msgstr "Animata"
 # TolkTolk records:
 # [["20a064de619032b389a4c115d1c39d370794110b90028876e6433d763acbb653",
 # "contextual:59a004fd873c845f0e568e9cb8e8083dcdc3033624c0b336bd29fdaa149ad2fa"]]
-#: src/models/gallery/gallery.cpp:427
+#: src/models/gallery/gallery.cpp:460
 msgid "Another file operation is already running."
 msgstr "Un’altra operazione su file è già in corso."
 
-#: src/main.qml:261 src/view_models/PixGrid.qml:246
+#: src/main.qml:518 src/view_models/PixGrid.qml:247
 msgid "Ascending"
 msgstr "Crescente"
 
@@ -108,7 +108,7 @@ msgstr "Categorie"
 msgid "Collection"
 msgstr "Collezione"
 
-#: src/main.qml:511
+#: src/main.qml:792
 msgid "Collections"
 msgstr "Raccolte"
 
@@ -120,7 +120,7 @@ msgstr "Soglia di fiducia"
 # TolkTolk records:
 # [["7e29ca8a8c218df833cd3fdc426ea951080316872d20bdfa9caa1ce54075c804",
 # "contextual:7472d2afc4f5c8e237d5118f4cec0d00f4da4bc5602e341058dc7e53d299d3bb"]]
-#: src/view_models/PixMenu.qml:99
+#: src/view_models/PixMenu.qml:111
 msgid "Copy Path to Clipboard"
 msgstr "Copia percorso negli appunti"
 
@@ -128,7 +128,7 @@ msgstr "Copia percorso negli appunti"
 # TolkTolk records:
 # [["b01082847c63880370f5bfc1ed08c04f77cbe650600f9e674e9fe84c48cf4ca9",
 # "contextual:5a9d941887dddd595c40ecd3d044d4068a50f441953fd7513e7350959af34671"]]
-#: src/models/gallery/gallery.cpp:440
+#: src/models/gallery/gallery.cpp:473
 msgid "Could not delete the selected files."
 msgstr "Non è stato possibile eliminare i file selezionati."
 
@@ -136,7 +136,7 @@ msgstr "Non è stato possibile eliminare i file selezionati."
 # TolkTolk records:
 # [["34dbb9f4adbc820b2b0c64fdb2c643e08e6a92ba4900970838b57c100c239d25",
 # "contextual:4897149e0cc9513aa24ff9da42b397e7168d5bf6fe67c15fe878750382efdcb6"]]
-#: src/models/gallery/gallery.cpp:466
+#: src/models/gallery/gallery.cpp:499
 msgid "Could not start deleting the selected files."
 msgstr "Non è stato possibile iniziare la cancellazione dei file selezionati."
 
@@ -144,7 +144,7 @@ msgstr "Non è stato possibile iniziare la cancellazione dei file selezionati."
 msgid "Create Event"
 msgstr "Crea evento"
 
-#: src/main.qml:250 src/view_models/PixGrid.qml:234
+#: src/main.qml:507 src/view_models/PixGrid.qml:235
 msgid "Date"
 msgstr "Data"
 
@@ -152,7 +152,7 @@ msgstr "Data"
 # TolkTolk records:
 # [["e072ebd81820bac91875c45b9fba2cf03fb3f15d57fd1129769820267be1e9b2",
 # "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
-#: src/main.qml:322 src/main.qml:656 src/main.qml:657
+#: src/main.qml:571 src/main.qml:944 src/main.qml:945
 msgid "Date (newest)"
 msgstr "Data (più recente)"
 
@@ -160,7 +160,7 @@ msgstr "Data (più recente)"
 # TolkTolk records:
 # [["3189df105ff9b113219b55c76d00f73e0a849beb9a6c50485cb7accefde2a731",
 # "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
-#: src/main.qml:331 src/main.qml:656 src/main.qml:657
+#: src/main.qml:580 src/main.qml:944 src/main.qml:945
 msgid "Date (oldest)"
 msgstr "Data (più antica)"
 
@@ -180,7 +180,7 @@ msgstr "Diminuire le dimensioni della miniature"
 msgid "Delete Image"
 msgstr "Elimina Immagine"
 
-#: src/main.qml:271 src/view_models/PixGrid.qml:255
+#: src/main.qml:528 src/view_models/PixGrid.qml:256
 msgid "Descending"
 msgstr "Decrescente"
 
@@ -192,7 +192,7 @@ msgstr "Rileva layout e rotazione."
 msgid "Make text in images selectable."
 msgstr "Rendi selezionabile il testo nelle immagini."
 
-#: src/main.cpp:119 src/main.cpp:120
+#: src/main.cpp:122 src/main.cpp:123
 msgid "Developer"
 msgstr "Sviluppatore"
 
@@ -208,7 +208,7 @@ msgstr "Trascina qui le immagini."
 msgid "Manage image tags."
 msgstr "Gestisci le etichette dell’immagine."
 
-#: src/view_models/PixMenu.qml:71
+#: src/view_models/PixMenu.qml:81
 msgid "Edit"
 msgstr "Modifica"
 
@@ -252,7 +252,7 @@ msgstr "Adatta le anteprime e mantieni il rapporto d'aspetto."
 msgid "Focus Tag Bar"
 msgstr "Barra di tag di focus"
 
-#: src/widgets/views/Folders/FoldersView.qml:195
+#: src/widgets/views/Folders/FoldersView.qml:256
 msgid "Folder is empty!"
 msgstr "La cartella è vuota."
 
@@ -272,7 +272,7 @@ msgstr "Modalità a schermo intero"
 msgid "GPS Tags"
 msgstr "Etichette GPS"
 
-#: src/main.qml:502
+#: src/main.qml:783
 msgid "Gallery"
 msgstr "Galleria"
 
@@ -284,7 +284,7 @@ msgstr "Galleria"
 msgid "General"
 msgstr "Generale"
 
-#: src/view_models/PixMenu.qml:83
+#: src/view_models/PixMenu.qml:94
 msgid "Go to Folder"
 msgstr "Vai alla cartella"
 
@@ -349,7 +349,7 @@ msgstr "Informazioni sull’immagine"
 msgid "Image Preprocessing"
 msgstr "Pre elaborazione dell'immagine"
 
-#: src/view_models/PixGrid.qml:146
+#: src/view_models/PixGrid.qml:147
 msgid "Image Text (OCR)"
 msgstr "Testo dell'immagine (OCR)"
 
@@ -393,7 +393,7 @@ msgstr "Posizioni"
 msgid "Loop"
 msgstr "Ripetizione"
 
-#: src/view_models/PixGrid.qml:177
+#: src/view_models/PixGrid.qml:178
 msgid "M"
 msgstr "M"
 
@@ -409,7 +409,7 @@ msgstr "Vista principale"
 msgid "Message"
 msgstr "Messaggio"
 
-#: src/main.qml:232 src/view_models/PixGrid.qml:214
+#: src/main.qml:489 src/view_models/PixGrid.qml:215
 msgid "Modified"
 msgstr "Modificato"
 
@@ -417,7 +417,7 @@ msgstr "Modificato"
 # TolkTolk records:
 # [["82b24018f83b0d386c0f36731223210af95438187638054928d970e1537e8d7c",
 # "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Modified (newest)"
 msgstr "Modificato (più recentemente)"
 
@@ -425,7 +425,7 @@ msgstr "Modificato (più recentemente)"
 # TolkTolk records:
 # [["1555ddc9d08bf595dcaf1275ecea893d54dbd53779ec49ab838ad73d75c6accc",
 # "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Modified (oldest)"
 msgstr "Modificato (più vecchio)"
 
@@ -433,7 +433,7 @@ msgstr "Modificato (più vecchio)"
 # TolkTolk records:
 # [["e21e118b6ce8a385d309ba232202e19be14bcdb3a12d2e9638199f41be97e60c",
 # "contextual:4974989cb0b7a6792116b3a9cbfbe4f6b39dc3244513661f77ce1ecc6d45590c"]]
-#: src/main.qml:304 src/main.qml:656
+#: src/main.qml:553 src/main.qml:944
 msgid "Name (A-Z)"
 msgstr "Nome (A-Z)"
 
@@ -441,7 +441,7 @@ msgstr "Nome (A-Z)"
 # TolkTolk records:
 # [["6d0a28711618264bf040b0608bb46fb9cc12f800728b5dfedd705d87debf5af4",
 # "contextual:4974989cb0b7a6792116b3a9cbfbe4f6b39dc3244513661f77ce1ecc6d45590c"]]
-#: src/main.qml:313 src/main.qml:656
+#: src/main.qml:562 src/main.qml:944
 msgid "Name (Z-A)"
 msgstr "Nome (Z-A)"
 
@@ -453,7 +453,7 @@ msgstr "Nome (Z-A)"
 msgid "Next Image"
 msgstr "Prossima immagine"
 
-#: src/widgets/views/Folders/FoldersView.qml:83
+#: src/widgets/views/Folders/FoldersView.qml:82
 msgid "No Folders!"
 msgstr "Nessuna cartella."
 
@@ -470,17 +470,17 @@ msgstr "Nessuna immagine."
 msgid "No Tags!"
 msgstr "Nessuna etichetta."
 
-#: src/widgets/views/Folders/FoldersView.qml:218
-msgid "No images."
+#: src/widgets/views/Folders/FoldersView.qml:279
+msgid "%1 image"
 msgid_plural "%1 images"
-msgstr[0] "Nessuna immagine."
-msgstr[1] "%1 Immagini"
+msgstr[0] "%1 immagine"
+msgstr[1] "%1 immagini"
 
-#: src/models/gallery/gallery.cpp:231
+#: src/models/gallery/gallery.cpp:232
 msgid "No sources found to scan."
 msgstr "Nessuna fonte da analizzare trovata."
 
-#: src/widgets/views/Folders/FoldersView.qml:83
+#: src/widgets/views/Folders/FoldersView.qml:82
 msgid "Nothing Here!"
 msgstr "Non c'è niente qui."
 
@@ -516,7 +516,7 @@ msgstr "Apri un'immagine della tua collezione"
 msgid "Open images"
 msgstr "Apri immagini"
 
-#: src/main.cpp:115
+#: src/main.cpp:118
 msgid "Organize, browse, and edit your images."
 msgstr "Organizza, sfoglia e modifica la tue immagini."
 
@@ -544,7 +544,7 @@ msgstr "Paragrafo"
 msgid "Pictures"
 msgstr "Immagini"
 
-#: src/main.cpp:113
+#: src/main.cpp:116
 msgid "Pix"
 msgstr "Pix"
 
@@ -572,7 +572,7 @@ msgstr "Presentazione"
 msgid "Preview Bar"
 msgstr "Barra delle anteprime"
 
-#: src/view_models/PixGrid.qml:158
+#: src/view_models/PixGrid.qml:159
 msgid "Preview Size"
 msgstr "Dimensione anteprima"
 
@@ -592,7 +592,7 @@ msgstr "Rettangolare"
 msgid "Reload"
 msgstr "Ricarica"
 
-#: src/view_models/PixMenu.qml:108
+#: src/view_models/PixMenu.qml:121
 msgid "Remove"
 msgstr "Rimuovi"
 
@@ -600,7 +600,7 @@ msgstr "Rimuovi"
 msgid "Restart after the last image."
 msgstr "Ricomincia dopo l’ultima immagine."
 
-#: src/view_models/PixGrid.qml:170
+#: src/view_models/PixGrid.qml:171
 msgid "S"
 msgstr "S"
 
@@ -641,11 +641,11 @@ msgstr "Cerca in Google il testo selezionato..."
 # TolkTolk records:
 # [["62095b2148bd1a26376dce9ed39082efc9c403a88c8d0f7da8c0ec628591492e",
 # "contextual:87ce5abd90d4196d6049fa9cf07e21eb1cb3f40cd563b032b3450b5d833d202c"]]
-#: src/main.qml:68 src/widgets/views/CollectionView.qml:117
+#: src/main.qml:319 src/widgets/views/CollectionView.qml:117
 msgid "Search collections"
 msgstr "Cerca collezioni"
 
-#: src/view_models/PixGrid.qml:107 src/widgets/views/Tags/TagsSidebar.qml:95
+#: src/view_models/PixGrid.qml:108 src/widgets/views/Tags/TagsSidebar.qml:95
 msgid "Search image"
 msgid_plural "Search %1 images"
 msgstr[0] "Cerca immagine"
@@ -655,9 +655,7 @@ msgstr[1] "Cerca %1 immagini"
 # TolkTolk records:
 # [["a50560ddc2ccc7749df258c6cee9babc6eba117c2d63b612c92b4f47eadc9870",
 # "contextual:0df6460e122d06602c2b254a0ce15cedc39f892f4678918e3274cf83378eb912"]]
-#: src/main.qml:66 src/main.qml:68 src/main.qml:69
-#: src/widgets/views/CollectionView.qml:117
-#: src/widgets/views/Gallery/GalleryView.qml:57
+#: src/main.qml:317 src/main.qml:319 src/main.qml:320 src/widgets/views/CollectionView.qml:117 src/widgets/views/Gallery/GalleryView.qml:57
 msgid "Search pictures"
 msgstr "Cerca immagini"
 
@@ -665,11 +663,11 @@ msgstr "Cerca immagini"
 # TolkTolk records:
 # [["bd101f93d4aadf9dbc7541015c84f92b24e640365df207a53dd50eef88cc1ac8",
 # "contextual:a4db2ebde527e88057f513c906db6bff563f3ececf8f4b7e03d8a1680e28ece1"]]
-#: src/main.qml:66
+#: src/main.qml:317
 msgid "Search tags"
 msgstr "Cerca tag"
 
-#: src/view_models/PixMenu.qml:32
+#: src/view_models/PixMenu.qml:33
 msgid "Select"
 msgstr "Seleziona"
 
@@ -694,7 +692,7 @@ msgstr "Seleziona tutto"
 msgid "Selection Mode"
 msgstr "Modalità di selezione"
 
-#: src/main.qml:182 src/widgets/AppView.qml:67
+#: src/main.qml:436 src/widgets/AppView.qml:67
 msgid "Settings"
 msgstr "Impostazioni"
 
@@ -702,7 +700,7 @@ msgstr "Impostazioni"
 # TolkTolk records:
 # [["f0a28a9c44190598a9d8c658ef0426962a48e3bba3f170c720a405a52635ad15",
 # "contextual:bff13e1900e5fc4d7427d15d3bf1f5a7fb7c3578594a709fddb2f21ee3664478"]]
-#: src/main.qml:175 src/widgets/ShortcutsDialog.qml:26
+#: src/main.qml:429 src/widgets/ShortcutsDialog.qml:26
 msgid "Shortcuts"
 msgstr "Funzioni di accesso rapido"
 
@@ -742,7 +740,7 @@ msgstr "Riga singola"
 msgid "Single Word"
 msgstr "Parola singola"
 
-#: src/main.qml:241 src/view_models/PixGrid.qml:224
+#: src/main.qml:498 src/view_models/PixGrid.qml:225
 msgid "Size"
 msgstr "Dimensione"
 
@@ -750,7 +748,7 @@ msgstr "Dimensione"
 # TolkTolk records:
 # [["9b15928906b9fe995d3bcf292acdc36f1d9398f4a52f9ee232d3a411f095fc66",
 # "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Size (largest)"
 msgstr "Dimensioni (massime)"
 
@@ -758,11 +756,11 @@ msgstr "Dimensioni (massime)"
 # TolkTolk records:
 # [["6484641a3d3c52b0ea52077a07cffa00b5fff906595e0baa9dd22696b6c462cf",
 # "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Size (smallest)"
 msgstr "Dimensioni (minime)"
 
-#: src/view_models/PixGrid.qml:159
+#: src/view_models/PixGrid.qml:160
 msgid "Size of the thumbnails in the collection views."
 msgstr "Dimensione delle miniature nelle viste della collezione."
 
@@ -778,7 +776,7 @@ msgstr "Intervallo tra le diapositive"
 # TolkTolk records:
 # [["e3eb32a752001be74df5dd5d08fe5e7627fe4ed7abf621850d3966cd11f4f8b9",
 # "contextual:2dd293720642f5830b1304858a8c2863e5fb403370bda14c48c5ce625c4702c9"]]
-#: src/main.qml:209 src/main.qml:290 src/main.qml:646
+#: src/main.qml:474 src/main.qml:547 src/main.qml:934
 msgid "Sort"
 msgstr "Ordina"
 
@@ -786,7 +784,7 @@ msgstr "Ordina"
 msgid "Sources"
 msgstr "Fonti"
 
-#: src/widgets/SelectionBar.qml:53
+#: src/widgets/SelectionBar.qml:64
 msgid "Tag"
 msgstr "Etichetta"
 
@@ -798,8 +796,7 @@ msgstr "Barra delle etichette"
 msgid "Tagged"
 msgstr "Etichettato"
 
-#: src/main.qml:520 src/models/folders/placesmodel.cpp:54
-#: src/models/folders/placesmodel.cpp:134
+#: src/main.qml:801 src/models/folders/placesmodel.cpp:54 src/models/folders/placesmodel.cpp:134
 msgid "Tags"
 msgstr "Etichette"
 
@@ -827,15 +824,15 @@ msgstr "L'immagine è stata eliminata"
 msgid "The image was modified"
 msgstr "L'immagine corrente è stata modificata"
 
-#: src/widgets/views/Folders/FoldersView.qml:196
-msgid "There're no images in this folder. %1"
-msgstr "Non ci sono immagini in questa cartella. %1"
+#: src/widgets/views/Folders/FoldersView.qml:257
+msgid "There're no images in this folder."
+msgstr "Non ci sono immagini in questa cartella."
 
 #: src/widgets/views/Tags/TagsView.qml:28
 msgid "There're no pics associated with the tag"
 msgstr "Non ci sono immagini associate a quest'etichetta"
 
-#: src/main.qml:223 src/view_models/PixGrid.qml:205
+#: src/main.qml:480 src/view_models/PixGrid.qml:206
 msgid "Title"
 msgstr "Titolo"
 
@@ -843,7 +840,7 @@ msgstr "Titolo"
 # TolkTolk records:
 # [["8a3683b03a2fd4a10b38032ead33ad97d47444d2b34ac3e6018ede6a785e6b22",
 # "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Title (A-Z)"
 msgstr "Titolo (A-Z)"
 
@@ -851,7 +848,7 @@ msgstr "Titolo (A-Z)"
 # TolkTolk records:
 # [["6d0a28711618264bf040b0608bb46fb9cc12f800728b5dfedd705d87debf5af4",
 # "contextual:0295915ad23b2086c64a07074fe8d9e47ed95df078976f2b0da072740b21d1ab"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Title (Z-A)"
 msgstr "Nome (Z-A)"
 
@@ -863,7 +860,7 @@ msgstr "Nome (Z-A)"
 msgid "Toggle Slideshow"
 msgstr "Attivare/Disattivare la presentazione di diapositive"
 
-#: src/widgets/views/Folders/FoldersView.qml:84
+#: src/widgets/views/Folders/FoldersView.qml:83
 msgid "Try something different."
 msgstr "Prova qualcosa di diverso."
 
@@ -871,7 +868,7 @@ msgstr "Prova qualcosa di diverso."
 msgid "Vectors"
 msgstr "Vettori"
 
-#: src/widgets/AppView.qml:249 src/widgets/SelectionBar.qml:45
+#: src/widgets/AppView.qml:249 src/widgets/SelectionBar.qml:47
 msgid "View"
 msgstr "Visualizza"
 
@@ -887,11 +884,11 @@ msgstr "Guarda i cambiamenti nelle fonti della collezione."
 msgid "Word"
 msgstr "Parola"
 
-#: src/view_models/PixGrid.qml:185
+#: src/view_models/PixGrid.qml:186
 msgid "X"
 msgstr "X"
 
-#: src/view_models/PixGrid.qml:193
+#: src/view_models/PixGrid.qml:194
 msgid "XL"
 msgstr "XL"
 
@@ -903,7 +900,7 @@ msgstr "Puoi creare nuove etichette per organizzare la tua galleria"
 # TolkTolk records:
 # [["118e6e84321092061325b12402385d11f80f7e1bca1675723c1d2bcd97ace7c6",
 # "contextual:5adb6ee7e1c3b5459c8025cbe42305f88c49ba250b38d84b39e66c3ba50b9e48"]]
-#: src/main.cpp:117
+#: src/main.cpp:120
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 Realizzato da Nitrux | Costruito con MauiKit"
 
@@ -1313,3 +1310,195 @@ msgstr "© %1 Realizzato da Nitrux | Costruito con MauiKit"
 
 #~ msgid "Your pic is almost ready"
 #~ msgstr "La tua immagine è quasi pronta"
+
+#: src/main.qml:145
+msgid "Close Pix anyway?"
+msgstr "Chiudere comunque Pix?"
+
+#: src/main.qml:273
+msgid "Confirm passphrase"
+msgstr "Conferma frase segreta"
+
+#: src/main.qml:190
+msgid "Create"
+msgstr "Crea"
+
+#: src/main.qml:274
+msgid "Enter the same passphrase again."
+msgstr "Inserisci di nuovo la stessa frase segreta."
+
+#: src/main.qml:256
+msgid "Enter your Safe Folder passphrase."
+msgstr "Inserisci la frase segreta della cartella sicura."
+
+#: src/main.qml:169
+msgid "If you forget your passphrase, you may permanently lose access to your files."
+msgstr "Se dimentichi la frase segreta, potresti perdere definitivamente l’accesso ai tuoi file."
+
+#: src/main.qml:53
+msgid "Install gocryptfs and FUSE 3 to use Safe Folder."
+msgstr "Installa gocryptfs e FUSE 3 per usare la cartella sicura."
+
+#: src/main.qml:215
+msgid "Keep your passphrase safe"
+msgstr "Conserva la frase segreta al sicuro"
+
+#: src/main.qml:108
+msgid "Move complete."
+msgstr "Spostamento completato."
+
+#: src/view_models/PixMenu.qml:71 src/widgets/SelectionBar.qml:55
+msgid "Move out of Safe Folder"
+msgstr "Sposta fuori dalla cartella sicura"
+
+#: src/view_models/PixMenu.qml:71 src/widgets/SelectionBar.qml:55
+msgid "Move to Safe Folder"
+msgstr "Sposta nella cartella sicura"
+
+#: src/main.qml:227
+msgid "Moving files to Safe Folder may leave behind previously generated thumbnails, search index entries, or copies created by other applications."
+msgstr "Dopo lo spostamento dei file nella cartella sicura potrebbero rimanere miniature generate in precedenza, voci nell’indice di ricerca o copie create da altre applicazioni."
+
+#: src/main.qml:255
+msgid "Passphrase"
+msgstr "Frase segreta"
+
+#: src/main.qml:146
+msgid "Pix cannot verify that Safe Folder is locked. Its files may remain accessible after Pix closes."
+msgstr "Pix non può verificare se la cartella sicura è bloccata. I file potrebbero rimanere accessibili dopo la chiusura di Pix."
+
+#: src/main.qml:49
+msgid "Pix could not verify the Safe Folder mount."
+msgstr "Pix non ha potuto verificare il montaggio della cartella sicura."
+
+#: src/main.qml:226
+msgid "Protecting your privacy"
+msgstr "Proteggi la tua privacy"
+
+#: src/main.qml:49 src/main.qml:53 src/main.qml:95 src/main.qml:102 src/main.qml:108 src/models/folders/folders.cpp:54 src/widgets/SettingsDialog.qml:409 src/widgets/SettingsDialog.qml:424 src/widgets/views/Folders/FoldersView.qml:219
+msgid "Safe Folder"
+msgstr "Cartella sicura"
+
+#: src/main.qml:168
+msgid "Set up Safe Folder"
+msgstr "Configura la cartella sicura"
+
+#: src/main.qml:190
+msgid "Unlock"
+msgstr "Sblocca"
+
+#: src/main.qml:168
+msgid "Unlock Safe Folder"
+msgstr "Sblocca la cartella sicura"
+
+#: src/main.qml:256
+msgid "Use a unique passphrase of at least 12 characters."
+msgstr "Usa una frase segreta univoca di almeno 12 caratteri."
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "1 hour"
+msgstr "1 ora"
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "1 minute"
+msgstr "1 minuto"
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "15 minutes"
+msgstr "15 minuti"
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "30 minutes"
+msgstr "30 minuti"
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "5 minutes"
+msgstr "5 minuti"
+
+#: src/widgets/SettingsDialog.qml:511
+msgid "All files and folders stored in Safe Folder will be permanently deleted. This action cannot be undone."
+msgstr "Tutti i file e le cartelle nella cartella sicura verranno eliminati definitivamente. Questa azione è irreversibile."
+
+#: src/main.qml:190 src/widgets/SettingsDialog.qml:489
+msgid "Change"
+msgstr "Cambia"
+
+#: src/main.qml:168 src/widgets/SettingsDialog.qml:484
+msgid "Change Passphrase"
+msgstr "Cambia frase segreta"
+
+#: src/main.qml:238
+msgid "Current passphrase"
+msgstr "Frase segreta attuale"
+
+#: src/main.qml:239
+msgid "Enter the passphrase you use to unlock Safe Folder."
+msgstr "Inserisci la frase segreta che usi per sbloccare la cartella sicura."
+
+#: src/widgets/SettingsDialog.qml:485
+msgid "Enter your current passphrase to set a new one."
+msgstr "Inserisci la frase segreta attuale per impostarne una nuova."
+
+#: src/widgets/SettingsDialog.qml:431
+msgid "Lock after inactivity"
+msgstr "Blocca dopo un periodo di inattività"
+
+#: src/widgets/SettingsDialog.qml:472
+msgid "Lock before suspend"
+msgstr "Blocca prima della sospensione"
+
+#: src/widgets/SettingsDialog.qml:449
+msgid "Lock the folder when you close the last window."
+msgstr "Blocca la cartella alla chiusura dell’ultima finestra."
+
+#: src/widgets/SettingsDialog.qml:448
+msgid "Lock when Pix closes"
+msgstr "Blocca alla chiusura di Pix"
+
+#: src/widgets/SettingsDialog.qml:460
+msgid "Lock when the session locks"
+msgstr "Blocca al blocco della sessione"
+
+#: src/widgets/SettingsDialog.qml:410
+msgid "Manage automatic locking and your passphrase."
+msgstr "Gestisci il blocco automatico e la frase segreta."
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "Never"
+msgstr "Mai"
+
+#: src/main.qml:108
+msgid "Passphrase changed."
+msgstr "Frase segreta modificata."
+
+#: src/widgets/SettingsDialog.qml:498
+msgid "Permanently delete all contents and start over without the current passphrase."
+msgstr "Elimina definitivamente tutto il contenuto e ricomincia senza la frase segreta attuale."
+
+#: src/widgets/SettingsDialog.qml:461
+msgid "Require the passphrase again after unlocking the screen."
+msgstr "Richiedi di nuovo la frase segreta dopo lo sblocco dello schermo."
+
+#: src/widgets/SettingsDialog.qml:502 src/widgets/SettingsDialog.qml:513
+msgid "Reset"
+msgstr "Reimposta"
+
+#: src/widgets/SettingsDialog.qml:497
+msgid "Reset Safe Folder"
+msgstr "Reimposta cartella sicura"
+
+#: src/widgets/SettingsDialog.qml:509
+msgid "Reset Safe Folder?"
+msgstr "Reimpostare la cartella sicura?"
+
+#: src/widgets/SettingsDialog.qml:405
+msgid "Security"
+msgstr "Security"
+
+#: src/widgets/SettingsDialog.qml:432
+msgid "Time since your last interaction with Pix."
+msgstr "Tempo trascorso dall’ultima interazione con Pix."
+
+#: src/widgets/SettingsDialog.qml:473
+msgid "Try to lock the folder before the computer goes to sleep."
+msgstr "Prova a bloccare la cartella prima della sospensione del computer."

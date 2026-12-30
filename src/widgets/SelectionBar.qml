@@ -15,6 +15,7 @@ import "../widgets/views/Viewer/Viewer.js" as VIEWER
 Maui.SelectionBar
 {
     id: control
+    readonly property bool privateSelection: count > 0 && safeFolder.contains(uris[0])
 
     onExitClicked:
     {
@@ -29,7 +30,7 @@ Maui.SelectionBar
 
         label1.text: model.title
         label2.text: model.url
-        imageSource: model.url
+        imageSource: control.privateSelection ? "" : model.url
         iconSizeHint: Maui.Style.iconSizes.big
         height: Maui.Style.iconSizes.big + Maui.Style.space.big
         checked: true
@@ -42,6 +43,7 @@ Maui.SelectionBar
 
     Action
     {
+        enabled: !control.privateSelection
         text: i18n("View")
         icon.name: "document-preview-archive"
         onTriggered: VIEWER.openExternalPics(control.uris, 0)
@@ -50,6 +52,15 @@ Maui.SelectionBar
 
     Action
     {
+        text: control.privateSelection ? i18n("Move out of Safe Folder") : i18n("Move to Safe Folder")
+        icon.name: control.privateSelection ? "object-unlocked" : "object-locked"
+        enabled: !safeFolder.busy && !safeFolder.locking && control.count > 0
+        onTriggered: root.moveSafeFiles(Array.from(control.uris), control.privateSelection)
+    }
+
+    Action
+    {
+        enabled: !control.privateSelection
         text: i18n("Tag")
         icon.name: "tag"
         onTriggered:

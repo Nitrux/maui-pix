@@ -40,6 +40,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #include "pix_version.h"
 
 #include <MauiKit4/Core/mauiapp.h>
+#include <QScopeGuard>
+#include <pix-safefolder.h>
+#include <MauiKit4/SafeStorage/moduleinfo.h>
 #include <MauiKit4/FileBrowsing/fmstatic.h>
 
 #include <MauiKit4/ImageTools/moduleinfo.h>
@@ -127,6 +130,9 @@ Q_DECL_EXPORT int main(int argc, char *argv[])
     const auto ITData = MauiKitImageTools::aboutData();
     about.addComponent(ITData.name(), MauiKitImageTools::buildVersion(), ITData.version(), ITData.webAddress());
 
+    const auto safeData = MauiKitSafeStorage::aboutData();
+    about.addComponent(safeData.name(), MauiKitSafeStorage::buildVersion(), safeData.version(), safeData.webAddress());
+
     KAboutData::setApplicationData(about);
     MauiApp::instance()->setIconName("qrc:/pix.svg");
 
@@ -181,7 +187,14 @@ Q_DECL_EXPORT int main(int argc, char *argv[])
     auto server = std::make_unique<Server>();
 
     PortalInhibit portalInhibit(8, QStringLiteral("Image slideshow"), &app);
+    SafeFolderController safeFolder(safeFolderConfiguration());
+    FMStatic::setPrivateLocation(safeFolder.mountPath());
+    FMStatic::setPrivateHandler([&safeFolder](const QString &op, const QUrl &url, const QVariant &argument) {
+        return safeFolder.request(op, url, argument);
+    });
+    const auto unregisterFolder = qScopeGuard([] { FMStatic::setPrivateHandler({}); });
     QQmlApplicationEngine engine;
+    engine.rootContext()->setContextProperty("safeFolder", &safeFolder);
     QUrl url(QStringLiteral("qrc:/app/maui/pix/main.qml"));
     QObject::connect(
         &engine,

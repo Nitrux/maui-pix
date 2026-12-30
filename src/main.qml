@@ -41,6 +41,257 @@ import "widgets/views"
 Maui.ApplicationWindow
 {
     id: root
+    property var afterUnlock: null
+    property bool closingAfterLock: false
+
+    function accessSafeFolder(callback) {
+        if (safeFolder.mountError) {
+            root.notify("dialog-error", i18n("Safe Folder"), i18n("Pix could not verify the Safe Folder mount."))
+            return
+        }
+        if (!safeFolder.available) {
+            root.notify("dialog-error", i18n("Safe Folder"), i18n("Install gocryptfs and FUSE 3 to use Safe Folder."))
+            return
+        }
+        if (safeFolder.busy || safeFolder.locking)
+            return
+        if (!safeFolder.locked) {
+            if (callback)
+                callback()
+            return
+        }
+        safeAuth.createObject(root, {continuation: callback}).open()
+    }
+
+    function moveSafeFiles(urls, exporting) {
+        if (exporting)
+            safeDestination.createObject(root, {sources: urls}).open()
+        else
+            accessSafeFolder(() => safeFolder.transfer(urls, ""))
+    }
+
+    Connections
+    {
+        target: safeFolder
+        function onPrepareLock() {
+            if (root.selectionBox.privateSelection)
+                root.selectionBox.clear()
+        }
+        function onSourcesRemoved(urls) {
+            if (appView.viewerVisible && urls.includes(appView.pixViewer.currentPicUrl))
+                appView.pixViewer.closeRequested()
+            const grid = appView.activePixGrid
+            if (grid && !grid.safeCollection && grid.list && grid.list !== Pix.Collection.allImagesModel)
+                grid.list.rescan()
+            Pix.Collection.allImagesModel.rescan()
+            if (!root.selectionBox)
+                return
+            for (const uri of Array.from(root.selectionBox.uris)) {
+                if (urls.includes(String(uri)))
+                    root.selectionBox.removeAtUri(uri)
+            }
+        }
+        function onWarning(message) {
+            root.notify("dialog-warning", i18n("Safe Folder"), message)
+        }
+        function onFinished(action, error) {
+            const next = root.afterUnlock
+            root.afterUnlock = null
+            if (error.length) {
+                root.closingAfterLock = false
+                root.notify("dialog-error", i18n("Safe Folder"), error)
+                return
+            }
+            if (action === "unlock" && next && !root.closingAfterLock)
+                next()
+            if (action === "transfer" || action === "change") {
+                root.notify("object-locked", i18n("Safe Folder"), action === "transfer" ? i18n("Move complete.") : i18n("Passphrase changed."))
+            }
+            if (root.closingAfterLock) {
+                root.closingAfterLock = false
+                Qt.callLater(() => root.close())
+            }
+        }
+    }
+
+    Component
+    {
+        id: safeDestination
+        FB.FileDialog
+        {
+            id: destinationDialog
+            required property var sources
+            singleSelection: true
+            Component.onCompleted: {
+                browser.settings.onlyDirs = true
+                browser.settings.showThumbnails = Qt.binding(() => !safeFolder.contains(browser.currentPath))
+            }
+            onUrlsSelected: urls => {
+                if (urls.length === 1 && !safeFolder.locked)
+                    safeFolder.transfer(sources, urls[0])
+            }
+            onClosed: destroy()
+            Connections {
+                target: safeFolder
+                function onPrepareLock() { destinationDialog.close() }
+            }
+        }
+    }
+
+    Maui.InfoDialog
+    {
+        id: unverifiedClose
+        property bool acknowledged: false
+        title: i18n("Close Pix anyway?")
+        message: i18n("Pix cannot verify that Safe Folder is locked. Its files may remain accessible after Pix closes.")
+        standardButtons: Dialog.Yes | Dialog.Cancel
+        onAccepted: {
+            acknowledged = true
+            root.close()
+            acknowledged = false
+        }
+    }
+
+    Component
+    {
+        id: safeAuth
+        Maui.InfoDialog
+        {
+            id: auth
+            Connections {
+                target: safeFolder
+                function onPrepareLock() { auth.close() }
+            }
+            property bool changing: false
+            property var continuation: null
+            readonly property bool creating: !safeFolder.initialized
+            title: changing ? i18n("Change Passphrase") : creating ? i18n("Set up Safe Folder") : i18n("Unlock Safe Folder")
+            readonly property string passphraseWarning: i18n("If you forget your passphrase, you may permanently lose access to your files.")
+            message: changing ? passphraseWarning : ""
+            padding: bottomPadding
+            spacing: Maui.Style.space.small
+            width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+            height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+            Binding
+            {
+                target: auth.contentItem
+                property: "rightPadding"
+                value: Maui.Style.contentMargins + auth.contentItem.effectiveScrollBarWidth
+            }
+            Binding
+            {
+                target: auth.footer
+                property: "padding"
+                value: Maui.Style.contentMargins
+            }
+            standardButtons: Dialog.Apply | Dialog.Cancel
+            Component.onCompleted: {
+                const button = standardButton(Dialog.Apply)
+                button.text = changing ? i18n("Change") : creating ? i18n("Create") : i18n("Unlock")
+                button.enabled = Qt.binding(() => !safeFolder.busy && secret.text.length > 0
+                    && (!changing || currentSecret.text.length > 0)
+                    && (!(creating || changing) || (secret.text.length >= 12 && secret.text === confirmSecret.text)))
+            }
+            onOpened: (changing ? currentSecret : secret).forceActiveFocus()
+            onApplied: {
+                confirmSecret.clear()
+                root.afterUnlock = continuation
+                safeFolder.authenticate(changing ? currentSecret.text : secret.text, changing ? secret.text : "")
+                close()
+            }
+            onAboutToHide: {
+                currentSecret.clear()
+                secret.clear()
+                confirmSecret.clear()
+            }
+            onClosed: destroy()
+
+            Maui.FlexSectionItem
+            {
+                Layout.fillWidth: true
+                visible: auth.creating && !auth.changing
+                flat: false
+                iconSource: "emblem-warning"
+                label1.text: i18n("Keep your passphrase safe")
+                label2.text: auth.passphraseWarning
+                label2.wrapMode: Text.Wrap
+            }
+
+            Maui.FlexSectionItem
+            {
+                Layout.fillWidth: true
+                visible: auth.creating && !auth.changing
+                flat: false
+                iconSource: "emblem-warning"
+                label1.text: i18n("Protecting your privacy")
+                label2.text: i18n("Moving files to Safe Folder may leave behind previously generated thumbnails, search index entries, or copies created by other applications.")
+                label2.wrapMode: Text.Wrap
+            }
+
+            Maui.FlexSectionItem
+            {
+                flat: true
+                wide: false
+                leftPadding: auth.padding
+                rightPadding: auth.padding
+                visible: auth.changing
+                label1.text: i18n("Current passphrase")
+                label2.text: i18n("Enter the passphrase you use to unlock Safe Folder.")
+                Maui.PasswordField
+                {
+                    id: currentSecret
+                    Layout.fillWidth: true
+                    inputMethodHints: Qt.ImhHiddenText | Qt.ImhSensitiveData | Qt.ImhNoAutoUppercase
+                    echoMode: TextInput.Password
+                }
+            }
+
+            Maui.FlexSectionItem
+            {
+                flat: true
+                wide: false
+                leftPadding: auth.padding
+                rightPadding: auth.padding
+                label1.text: i18n("Passphrase")
+                label2.text: auth.creating || auth.changing ? i18n("Use a unique passphrase of at least 12 characters.") : i18n("Enter your Safe Folder passphrase.")
+                Maui.PasswordField
+                {
+                    id: secret
+                    Layout.fillWidth: true
+                    inputMethodHints: Qt.ImhHiddenText | Qt.ImhSensitiveData | Qt.ImhNoAutoUppercase
+                    echoMode: TextInput.Password
+                }
+            }
+
+            Maui.FlexSectionItem
+            {
+                flat: true
+                wide: false
+                leftPadding: auth.padding
+                rightPadding: auth.padding
+                visible: auth.creating || auth.changing
+                label1.text: i18n("Confirm passphrase")
+                label2.text: i18n("Enter the same passphrase again.")
+                Maui.PasswordField
+                {
+                    id: confirmSecret
+                    Layout.fillWidth: true
+                    inputMethodHints: Qt.ImhHiddenText | Qt.ImhSensitiveData | Qt.ImhNoAutoUppercase
+                    echoMode: TextInput.Password
+                }
+            }
+        }
+    }
+
+    onClosing: close => {
+        if (safeFolder.canClose(unverifiedClose.acknowledged))
+            return
+        close.accepted = false
+        closingAfterLock = safeFolder.busy
+        if (!closingAfterLock && safeFolder.mountError)
+            unverifiedClose.open()
+    }
+
     title: initData
 
     color: "transparent"
@@ -449,7 +700,7 @@ Maui.ApplicationWindow
         Shortcut
         {
             sequence: "Space"
-            enabled: appView.activePixGridItemUrl.length > 0
+            enabled: appView.activePixGridItemUrl.length > 0 && !appView.activePixGrid.safeCollection
             onActivated: getFileInfo(appView.activePixGridItemUrl)
         }
 
@@ -850,6 +1101,8 @@ Maui.ApplicationWindow
 
     function selectItem(item)
     {
+        if (selectionBox.count && selectionBox.privateSelection !== safeFolder.contains(item.url))
+            selectionBox.clear()
         if(selectionBox.contains(item.url))
         {
             selectionBox.removeAtUri(item.url)

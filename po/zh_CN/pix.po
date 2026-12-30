@@ -19,7 +19,7 @@ msgstr ""
 "X-Crowdin-Project-ID: 269464\n"
 "X-Generator: TolkTolk\n"
 
-#: src/main.qml:189
+#: src/main.qml:443
 msgid "About"
 msgstr "关于"
 
@@ -31,7 +31,7 @@ msgstr "添加"
 # TolkTolk records:
 # [["d89f2ca2a5bc8667fad689798b1b62edc8ebdc75ce227e90c3e0d7171ad8fdd6",
 # "contextual:507e22c8422dd3566f4a6e1c89315eeabfdadfcc7d4afaf1682f909383eb4276"]]
-#: src/widgets/views/Folders/FoldersView.qml:84
+#: src/widgets/views/Folders/FoldersView.qml:83
 msgid "Add new image sources."
 msgstr "添加新的图片来源。"
 
@@ -39,7 +39,7 @@ msgstr "添加新的图片来源。"
 # TolkTolk records:
 # [["6b04472d06164b1e8366475cd85ee0eaa3fd3296b10e89c2d3f3ec2364837503",
 # "contextual:9de80f6f60cf960ab41d0d3c228d87c53cec747db6ab9a4e558c0bbf20266836"]]
-#: src/view_models/PixMenu.qml:54
+#: src/view_models/PixMenu.qml:55
 msgid "Add to '%1'"
 msgstr "添加到‘%1’"
 
@@ -55,11 +55,11 @@ msgstr "动画"
 # TolkTolk records:
 # [["86a0b277a7c909a96136c280a3d9214ae24faf935ac22e1e099fa3da4270f63d",
 # "contextual:681e86e572d59fc5020a4076480b828c946ad705ec1c76161cffed5b2ac454ba"]]
-#: src/models/gallery/gallery.cpp:427
+#: src/models/gallery/gallery.cpp:460
 msgid "Another file operation is already running."
 msgstr "另一个文件操作已经在运行中。"
 
-#: src/main.qml:261 src/view_models/PixGrid.qml:246
+#: src/main.qml:518 src/view_models/PixGrid.qml:247
 msgid "Ascending"
 msgstr "升序"
 
@@ -142,7 +142,7 @@ msgstr "相册视图"
 # TolkTolk records:
 # [["60a53514eb9228a2cee1e6914eb36819fd13716e5df64eb5e9dd1868ebda5a0b",
 # "contextual:5f83d146a6c07feabfbda2f6fa1be3e0ed489c171b2d4de6a08710582a2fba65"]]
-#: src/main.qml:511
+#: src/main.qml:792
 msgid "Collections"
 msgstr "收藏"
 
@@ -158,7 +158,7 @@ msgstr "置信阈值"
 # TolkTolk records:
 # [["767ca613f15ae1be39eb966db9b6283fd3807e13f61c5a0beaeb0cecd179f290",
 # "contextual:8e107694c0afeaad1875e6a75e95c8ebe9cabc1fb44ff9d0d203c13bdbae09ad"]]
-#: src/view_models/PixMenu.qml:99
+#: src/view_models/PixMenu.qml:111
 msgid "Copy Path to Clipboard"
 msgstr "将路径复制到剪贴板"
 
@@ -166,7 +166,7 @@ msgstr "将路径复制到剪贴板"
 # TolkTolk records:
 # [["f28c940adb8706f37365b1b691cd87474c0bfe519a97e1046939753cbfe0279e",
 # "contextual:6dc79592d63f051c24a86b8ba21d76188df2b82f057e8392b9ee3e1759157ca6"]]
-#: src/models/gallery/gallery.cpp:440
+#: src/models/gallery/gallery.cpp:473
 msgid "Could not delete the selected files."
 msgstr "无法删除选中的文件。"
 
@@ -174,7 +174,7 @@ msgstr "无法删除选中的文件。"
 # TolkTolk records:
 # [["dc8c47cc8eab7409c59739a342db13a1a95fae9d5d5292f3b33be96ef048a703",
 # "contextual:63a510950ce6a067d4700eaadbfa14cce68425924b91fe5fd705e985a6a63140"]]
-#: src/models/gallery/gallery.cpp:466
+#: src/models/gallery/gallery.cpp:499
 msgid "Could not start deleting the selected files."
 msgstr "无法开始删除选定的文件。"
 
@@ -186,7 +186,7 @@ msgstr "无法开始删除选定的文件。"
 msgid "Create Event"
 msgstr "创建事件"
 
-#: src/main.qml:250 src/view_models/PixGrid.qml:234
+#: src/main.qml:507 src/view_models/PixGrid.qml:235
 msgid "Date"
 msgstr "日期"
 
@@ -194,7 +194,7 @@ msgstr "日期"
 # TolkTolk records:
 # [["c62e19ecd7e76cbfdcb515dc4407f65c8f74ccca9368611050321139ca846422",
 # "contextual:3e85649a5fac5fa0d32acb6431b51e49ccff524b17ab3a314aa4aa5f7e5bdbb3"]]
-#: src/main.qml:322 src/main.qml:656 src/main.qml:657
+#: src/main.qml:571 src/main.qml:944 src/main.qml:945
 msgid "Date (newest)"
 msgstr "最新日期"
 
@@ -202,7 +202,7 @@ msgstr "最新日期"
 # TolkTolk records:
 # [["ece81ff74e1dad6df1fc6d31c2c6c28eca53b99f847496cad910090a95c25aa4",
 # "contextual:3e85649a5fac5fa0d32acb6431b51e49ccff524b17ab3a314aa4aa5f7e5bdbb3"]]
-#: src/main.qml:331 src/main.qml:656 src/main.qml:657
+#: src/main.qml:580 src/main.qml:944 src/main.qml:945
 msgid "Date (oldest)"
 msgstr "日期（最早）"
 
@@ -222,7 +222,7 @@ msgstr "减小缩略图大小"
 msgid "Delete Image"
 msgstr "删除图片"
 
-#: src/main.qml:271 src/view_models/PixGrid.qml:255
+#: src/main.qml:528 src/view_models/PixGrid.qml:256
 msgid "Descending"
 msgstr "降序"
 
@@ -234,7 +234,7 @@ msgstr "检测布局和旋转角度。"
 msgid "Make text in images selectable."
 msgstr "允许选择图像中的文字。"
 
-#: src/main.cpp:119 src/main.cpp:120
+#: src/main.cpp:122 src/main.cpp:123
 msgid "Developer"
 msgstr "开发人员"
 
@@ -262,7 +262,7 @@ msgstr "管理图像标签。"
 # TolkTolk records:
 # [["051836569928a9f91145a70e00b212b62a06c21a97d2d828cb75acd3fbe851b9",
 # "contextual:192e535b165448796072d88d7f50f5c6c00052cd1f6c259842b333996b62969e"]]
-#: src/view_models/PixMenu.qml:71
+#: src/view_models/PixMenu.qml:81
 msgid "Edit"
 msgstr "编辑"
 
@@ -318,7 +318,7 @@ msgstr "调整预览图的大小以保持宽高比不变。"
 msgid "Focus Tag Bar"
 msgstr "焦点标签栏"
 
-#: src/widgets/views/Folders/FoldersView.qml:195
+#: src/widgets/views/Folders/FoldersView.qml:256
 msgid "Folder is empty!"
 msgstr "文件夹为空"
 
@@ -346,7 +346,7 @@ msgstr "全屏"
 msgid "GPS Tags"
 msgstr "GPS标签"
 
-#: src/main.qml:502
+#: src/main.qml:783
 msgid "Gallery"
 msgstr "相册"
 
@@ -362,7 +362,7 @@ msgstr "通用"
 # TolkTolk records:
 # [["639f913915a558184549a87657c23f35f4b5d937144d70be8cbf36d2d918beff",
 # "contextual:48fefab3662f5fb5f2693d41a869586933d17e61ec4ab83c74e97bd296a2f451"]]
-#: src/view_models/PixMenu.qml:83
+#: src/view_models/PixMenu.qml:94
 msgid "Go to Folder"
 msgstr "进入文件夹"
 
@@ -434,7 +434,7 @@ msgstr "图像预处理"
 # TolkTolk records:
 # [["c798ebefb25bccc8d4e3ebd5e5e0e3622f8e859dbf5e294ef6f844b246c5de85",
 # "contextual:bcf136dbbd46d30a6ece9fc799e416f94a6e78037748a795d0422cb3ecb87c31"]]
-#: src/view_models/PixGrid.qml:146
+#: src/view_models/PixGrid.qml:147
 msgid "Image Text (OCR)"
 msgstr "图像文本（OCR）"
 
@@ -490,7 +490,7 @@ msgstr "位置"
 msgid "Loop"
 msgstr "循环"
 
-#: src/view_models/PixGrid.qml:177
+#: src/view_models/PixGrid.qml:178
 msgid "M"
 msgstr "中"
 
@@ -514,7 +514,7 @@ msgstr "消息"
 # TolkTolk records:
 # [["682d211b7142758a2655363b0aa593e47af92ebdb63517372601d8e43d2636ac",
 # "contextual:29f5c95cc24e8ccc2cb0f957cdd621ed5fbb0b5d8bbc7aa002172a94d159349a"]]
-#: src/main.qml:232 src/view_models/PixGrid.qml:214
+#: src/main.qml:489 src/view_models/PixGrid.qml:215
 msgid "Modified"
 msgstr "已修改"
 
@@ -522,7 +522,7 @@ msgstr "已修改"
 # TolkTolk records:
 # [["55233a1ff2d1a4ab1c1a379290065ca65f6936dbebb791c4b2e66778fa2b9de0",
 # "contextual:3e85649a5fac5fa0d32acb6431b51e49ccff524b17ab3a314aa4aa5f7e5bdbb3"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Modified (newest)"
 msgstr "最新修改"
 
@@ -530,7 +530,7 @@ msgstr "最新修改"
 # TolkTolk records:
 # [["e79173dce8414f7457ce8f9ce048ef14f96670a95654856bdc1936dcd87f0afd",
 # "contextual:3e85649a5fac5fa0d32acb6431b51e49ccff524b17ab3a314aa4aa5f7e5bdbb3"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Modified (oldest)"
 msgstr "修改时间最早"
 
@@ -538,7 +538,7 @@ msgstr "修改时间最早"
 # TolkTolk records:
 # [["b3cc070bdbc15da5b9f9ba81e74db4da0d431508a78c61714d77737857a4c644",
 # "contextual:30638a21bb32d631736f6b2672db9261d8f3d80942b99bbc3d6f26ef2ee19e5b"]]
-#: src/main.qml:304 src/main.qml:656
+#: src/main.qml:553 src/main.qml:944
 msgid "Name (A-Z)"
 msgstr "名称（A-Z）"
 
@@ -546,7 +546,7 @@ msgstr "名称（A-Z）"
 # TolkTolk records:
 # [["fb0ee730693486f18e7f8931cfaa549ace27838636347a91a404c4f32f06cde7",
 # "contextual:30638a21bb32d631736f6b2672db9261d8f3d80942b99bbc3d6f26ef2ee19e5b"]]
-#: src/main.qml:313 src/main.qml:656
+#: src/main.qml:562 src/main.qml:944
 msgid "Name (Z-A)"
 msgstr "名称（Z-A）"
 
@@ -558,7 +558,7 @@ msgstr "名称（Z-A）"
 msgid "Next Image"
 msgstr "下一张图片"
 
-#: src/widgets/views/Folders/FoldersView.qml:83
+#: src/widgets/views/Folders/FoldersView.qml:82
 msgid "No Folders!"
 msgstr "没有文件夹"
 
@@ -579,16 +579,16 @@ msgstr "没有标签"
 # TolkTolk records:
 # [["e73e50062e819bdb36e5365910516b07c44a4abe98570963f277a4762572acaf",
 # "contextual:c168a989a98002a737bad31a37af27271bc471a946bebd820e69dbc689b8a983"]]
-#: src/widgets/views/Folders/FoldersView.qml:218
-msgid "No images."
+#: src/widgets/views/Folders/FoldersView.qml:279
+msgid "%1 image"
 msgid_plural "%1 images"
-msgstr[0] "没有图片。"
+msgstr[0] "%1 张图片"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e31f2a12bdb70fc33317c71083d383dc7a8e3355a945341cf6b2f20f322a80fd",
 # "contextual:ef2fa070eb24bba55bd70a8d77b022051a76f8321fe5d03a562b70fb65ffb4dc"]]
-#: src/models/gallery/gallery.cpp:231
+#: src/models/gallery/gallery.cpp:232
 msgid "No sources found to scan."
 msgstr "未找到可供扫描的来源。"
 
@@ -596,7 +596,7 @@ msgstr "未找到可供扫描的来源。"
 # TolkTolk records:
 # [["1df590699b0cc9ff7a154b758af7f1c344326df18ffd60b23c3972f19d55d92e",
 # "contextual:cfd81609e58d0e7f853c6e833c25b47cf88d85eca0e8fef98077bb49d1db2a56"]]
-#: src/widgets/views/Folders/FoldersView.qml:83
+#: src/widgets/views/Folders/FoldersView.qml:82
 msgid "Nothing Here!"
 msgstr "这里什么都没有！"
 
@@ -636,7 +636,7 @@ msgstr "打开相册中的一张图像"
 msgid "Open images"
 msgstr "打开图像"
 
-#: src/main.cpp:115
+#: src/main.cpp:118
 msgid "Organize, browse, and edit your images."
 msgstr "组织、浏览、编辑图像。"
 
@@ -692,7 +692,7 @@ msgstr "图片"
 # TolkTolk records:
 # [["fa7d3d951464d6e37d8d7f3bc6d71f94b8894c3ed776b6bb9902e4fc09ec8cc3",
 # "contextual:1309de5e848b84e0fdb9298e62bade8fe090c0a818439cb20da9202cb88798d8"]]
-#: src/main.cpp:113
+#: src/main.cpp:116
 msgid "Pix"
 msgstr "Pix"
 
@@ -724,7 +724,7 @@ msgstr "演示文稿"
 msgid "Preview Bar"
 msgstr "缩略图栏"
 
-#: src/view_models/PixGrid.qml:158
+#: src/view_models/PixGrid.qml:159
 msgid "Preview Size"
 msgstr "缩略图大小"
 
@@ -752,7 +752,7 @@ msgstr "矩形"
 msgid "Reload"
 msgstr "重新加载"
 
-#: src/view_models/PixMenu.qml:108
+#: src/view_models/PixMenu.qml:121
 msgid "Remove"
 msgstr "移除"
 
@@ -760,7 +760,7 @@ msgstr "移除"
 msgid "Restart after the last image."
 msgstr "最后一张后重新播放。"
 
-#: src/view_models/PixGrid.qml:170
+#: src/view_models/PixGrid.qml:171
 msgid "S"
 msgstr "小"
 
@@ -821,7 +821,7 @@ msgstr "在谷歌上搜索选中的文本..."
 # TolkTolk records:
 # [["2dcaaaaa431509d4cea01f3623c6c54838df391bddcd5058d45cb2a4ab0ea4cb",
 # "contextual:c88f88860457cd38e66c76ec52135e95c76eed61fb1cae18d96a99017cbbf1be"]]
-#: src/main.qml:68 src/widgets/views/CollectionView.qml:117
+#: src/main.qml:319 src/widgets/views/CollectionView.qml:117
 msgid "Search collections"
 msgstr "搜索收藏"
 
@@ -829,7 +829,7 @@ msgstr "搜索收藏"
 # TolkTolk records:
 # [["8f938fb8345bf5a8d5942430ddd1e7ceefccd9d791a8017e9fb3478080ff4d1c",
 # "contextual:2b7c23ef605a8ffab6747347403c59a1e8b8ab343c0e353608d38e33a5372c32"]]
-#: src/view_models/PixGrid.qml:107 src/widgets/views/Tags/TagsSidebar.qml:95
+#: src/view_models/PixGrid.qml:108 src/widgets/views/Tags/TagsSidebar.qml:95
 msgid "Search image"
 msgid_plural "Search %1 images"
 msgstr[0] "搜索图片"
@@ -838,9 +838,7 @@ msgstr[0] "搜索图片"
 # TolkTolk records:
 # [["8f938fb8345bf5a8d5942430ddd1e7ceefccd9d791a8017e9fb3478080ff4d1c",
 # "contextual:67a72de48469cc2e709aa2400e9fb8f62b04e6eff3d2a26aa7151e08734e3fb4"]]
-#: src/main.qml:66 src/main.qml:68 src/main.qml:69
-#: src/widgets/views/CollectionView.qml:117
-#: src/widgets/views/Gallery/GalleryView.qml:57
+#: src/main.qml:317 src/main.qml:319 src/main.qml:320 src/widgets/views/CollectionView.qml:117 src/widgets/views/Gallery/GalleryView.qml:57
 msgid "Search pictures"
 msgstr "搜索图片"
 
@@ -848,11 +846,11 @@ msgstr "搜索图片"
 # TolkTolk records:
 # [["a03f30e8d07385a282613c15405696b3d3016904a3e6e78fcf2a3c93b2c5cc5d",
 # "contextual:b641cfa2b827a898bebf4361d0f0d106d650ad1c233d9d693f5d70d8d3de33d7"]]
-#: src/main.qml:66
+#: src/main.qml:317
 msgid "Search tags"
 msgstr "搜索标签"
 
-#: src/view_models/PixMenu.qml:32
+#: src/view_models/PixMenu.qml:33
 msgid "Select"
 msgstr "选择"
 
@@ -881,7 +879,7 @@ msgstr "全选"
 msgid "Selection Mode"
 msgstr "选择模式"
 
-#: src/main.qml:182 src/widgets/AppView.qml:67
+#: src/main.qml:436 src/widgets/AppView.qml:67
 msgid "Settings"
 msgstr "设置"
 
@@ -889,7 +887,7 @@ msgstr "设置"
 # TolkTolk records:
 # [["6ab335864461b29576c0b4e9a9f82c34b309b020bdcc58d4e916150889d5d1ea",
 # "contextual:cbfa2689dc7f5a854efe5c752c92ebfb5fe69161d3122396e2c5a088d7ce94f9"]]
-#: src/main.qml:175 src/widgets/ShortcutsDialog.qml:26
+#: src/main.qml:429 src/widgets/ShortcutsDialog.qml:26
 msgid "Shortcuts"
 msgstr "快捷方式"
 
@@ -953,7 +951,7 @@ msgstr "单行"
 msgid "Single Word"
 msgstr "单字"
 
-#: src/main.qml:241 src/view_models/PixGrid.qml:224
+#: src/main.qml:498 src/view_models/PixGrid.qml:225
 msgid "Size"
 msgstr "大小"
 
@@ -961,7 +959,7 @@ msgstr "大小"
 # TolkTolk records:
 # [["f7114e31a0dee31215a42670c7aed2f139fcddcec03012b9c1e9ad2680c4a7c0",
 # "contextual:3e85649a5fac5fa0d32acb6431b51e49ccff524b17ab3a314aa4aa5f7e5bdbb3"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Size (largest)"
 msgstr "最大尺寸"
 
@@ -969,11 +967,11 @@ msgstr "最大尺寸"
 # TolkTolk records:
 # [["5c7cd5d43c5f4f838dbeae899d2dff61df29643b0d88b18bc24969609aa5d834",
 # "contextual:3e85649a5fac5fa0d32acb6431b51e49ccff524b17ab3a314aa4aa5f7e5bdbb3"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Size (smallest)"
 msgstr "最小尺寸"
 
-#: src/view_models/PixGrid.qml:159
+#: src/view_models/PixGrid.qml:160
 msgid "Size of the thumbnails in the collection views."
 msgstr "相册视图的缩略图大小。"
 
@@ -989,7 +987,7 @@ msgstr "幻灯片间隔"
 # TolkTolk records:
 # [["a96c9a854190874dc5d97322bb9a1a2275997a594fca13b7f47ae6a90fdcfa7c",
 # "contextual:da119eb1454955bc814ad658015cd49d0b9b4cf9f93d5f9910f6a91f42cc7840"]]
-#: src/main.qml:209 src/main.qml:290 src/main.qml:646
+#: src/main.qml:474 src/main.qml:547 src/main.qml:934
 msgid "Sort"
 msgstr "排序"
 
@@ -997,7 +995,7 @@ msgstr "排序"
 msgid "Sources"
 msgstr "图像来源位置"
 
-#: src/widgets/SelectionBar.qml:53
+#: src/widgets/SelectionBar.qml:64
 msgid "Tag"
 msgstr "标签"
 
@@ -1013,8 +1011,7 @@ msgstr "标签栏"
 msgid "Tagged"
 msgstr "已标记"
 
-#: src/main.qml:520 src/models/folders/placesmodel.cpp:54
-#: src/models/folders/placesmodel.cpp:134
+#: src/main.qml:801 src/models/folders/placesmodel.cpp:54 src/models/folders/placesmodel.cpp:134
 msgid "Tags"
 msgstr "标签"
 
@@ -1070,15 +1067,15 @@ msgstr "图像已被修改"
 # TolkTolk records:
 # [["dc96c8cff8965623d80e8a2eb5c12314f7717a20ea4001fd3bc2250ab93caced",
 # "contextual:19240f6b605d8af187c31e905afb3d5810af1db0cb0b57b4e15204b350d0e70f"]]
-#: src/widgets/views/Folders/FoldersView.qml:196
-msgid "There're no images in this folder. %1"
-msgstr "这个文件夹中没有图片。%1"
+#: src/widgets/views/Folders/FoldersView.qml:257
+msgid "There're no images in this folder."
+msgstr "这个文件夹中没有图片。"
 
 #: src/widgets/views/Tags/TagsView.qml:28
 msgid "There're no pics associated with the tag"
 msgstr "该标签没有关联图像"
 
-#: src/main.qml:223 src/view_models/PixGrid.qml:205
+#: src/main.qml:480 src/view_models/PixGrid.qml:206
 msgid "Title"
 msgstr "标题"
 
@@ -1086,7 +1083,7 @@ msgstr "标题"
 # TolkTolk records:
 # [["b3cc070bdbc15da5b9f9ba81e74db4da0d431508a78c61714d77737857a4c644",
 # "contextual:3e85649a5fac5fa0d32acb6431b51e49ccff524b17ab3a314aa4aa5f7e5bdbb3"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Title (A-Z)"
 msgstr "名称（A-Z）"
 
@@ -1094,7 +1091,7 @@ msgstr "名称（A-Z）"
 # TolkTolk records:
 # [["fb0ee730693486f18e7f8931cfaa549ace27838636347a91a404c4f32f06cde7",
 # "contextual:3e85649a5fac5fa0d32acb6431b51e49ccff524b17ab3a314aa4aa5f7e5bdbb3"]]
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Title (Z-A)"
 msgstr "名称（Z-A）"
 
@@ -1110,7 +1107,7 @@ msgstr "切换幻灯片"
 # TolkTolk records:
 # [["f25ad6e6965d631d7cb245af8fda6558ce097b36ae26508042f53b54ff666674",
 # "contextual:507e22c8422dd3566f4a6e1c89315eeabfdadfcc7d4afaf1682f909383eb4276"]]
-#: src/widgets/views/Folders/FoldersView.qml:84
+#: src/widgets/views/Folders/FoldersView.qml:83
 msgid "Try something different."
 msgstr "试试别的方法。"
 
@@ -1122,7 +1119,7 @@ msgstr "试试别的方法。"
 msgid "Vectors"
 msgstr "矢量图"
 
-#: src/widgets/AppView.qml:249 src/widgets/SelectionBar.qml:45
+#: src/widgets/AppView.qml:249 src/widgets/SelectionBar.qml:47
 msgid "View"
 msgstr "查看"
 
@@ -1142,11 +1139,11 @@ msgstr "监视图像集合来源位置的变化。"
 msgid "Word"
 msgstr "单词"
 
-#: src/view_models/PixGrid.qml:185
+#: src/view_models/PixGrid.qml:186
 msgid "X"
 msgstr "大"
 
-#: src/view_models/PixGrid.qml:193
+#: src/view_models/PixGrid.qml:194
 msgid "XL"
 msgstr "超大"
 
@@ -1158,7 +1155,7 @@ msgstr "您可以为图像添加标签，以便在此管理图像"
 # TolkTolk records:
 # [["9c9e257ab14b68edb43144a28270f56c8cded8aee2b4573554149e4a1e22e9b9",
 # "contextual:65b441daf6e2c76bc00c27c988fcb8edda4de3580188b0ea54ebef1533a47847"]]
-#: src/main.cpp:117
+#: src/main.cpp:120
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"
 
@@ -1246,3 +1243,195 @@ msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"
 #, kde-format
 #~ msgid "Previous"
 #~ msgstr "返回"
+
+#: src/main.qml:145
+msgid "Close Pix anyway?"
+msgstr "仍要关闭 Pix 吗？"
+
+#: src/main.qml:273
+msgid "Confirm passphrase"
+msgstr "确认密码短语"
+
+#: src/main.qml:190
+msgid "Create"
+msgstr "创建"
+
+#: src/main.qml:274
+msgid "Enter the same passphrase again."
+msgstr "请再次输入相同的密码短语。"
+
+#: src/main.qml:256
+msgid "Enter your Safe Folder passphrase."
+msgstr "请输入安全文件夹的密码短语。"
+
+#: src/main.qml:169
+msgid "If you forget your passphrase, you may permanently lose access to your files."
+msgstr "如果忘记密码短语，您可能会永久失去对文件的访问权限。"
+
+#: src/main.qml:53
+msgid "Install gocryptfs and FUSE 3 to use Safe Folder."
+msgstr "请安装 gocryptfs 和 FUSE 3 以使用安全文件夹。"
+
+#: src/main.qml:215
+msgid "Keep your passphrase safe"
+msgstr "请妥善保管密码短语"
+
+#: src/main.qml:108
+msgid "Move complete."
+msgstr "移动完成。"
+
+#: src/view_models/PixMenu.qml:71 src/widgets/SelectionBar.qml:55
+msgid "Move out of Safe Folder"
+msgstr "移出安全文件夹"
+
+#: src/view_models/PixMenu.qml:71 src/widgets/SelectionBar.qml:55
+msgid "Move to Safe Folder"
+msgstr "移入安全文件夹"
+
+#: src/main.qml:227
+msgid "Moving files to Safe Folder may leave behind previously generated thumbnails, search index entries, or copies created by other applications."
+msgstr "将文件移至安全文件夹后，之前生成的缩略图、搜索索引条目或其他应用创建的副本可能仍会保留。"
+
+#: src/main.qml:255
+msgid "Passphrase"
+msgstr "密码短语"
+
+#: src/main.qml:146
+msgid "Pix cannot verify that Safe Folder is locked. Its files may remain accessible after Pix closes."
+msgstr "Pix 无法确认安全文件夹是否已锁定。关闭 Pix 后，其中的文件可能仍可访问。"
+
+#: src/main.qml:49
+msgid "Pix could not verify the Safe Folder mount."
+msgstr "Pix 无法验证安全文件夹的挂载状态。"
+
+#: src/main.qml:226
+msgid "Protecting your privacy"
+msgstr "保护您的隐私"
+
+#: src/main.qml:49 src/main.qml:53 src/main.qml:95 src/main.qml:102 src/main.qml:108 src/models/folders/folders.cpp:54 src/widgets/SettingsDialog.qml:409 src/widgets/SettingsDialog.qml:424 src/widgets/views/Folders/FoldersView.qml:219
+msgid "Safe Folder"
+msgstr "安全文件夹"
+
+#: src/main.qml:168
+msgid "Set up Safe Folder"
+msgstr "设置安全文件夹"
+
+#: src/main.qml:190
+msgid "Unlock"
+msgstr "解锁"
+
+#: src/main.qml:168
+msgid "Unlock Safe Folder"
+msgstr "解锁安全文件夹"
+
+#: src/main.qml:256
+msgid "Use a unique passphrase of at least 12 characters."
+msgstr "请使用至少包含 12 个字符的唯一密码短语。"
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "1 hour"
+msgstr "1 小时"
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "1 minute"
+msgstr "1 分钟"
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "15 minutes"
+msgstr "15 分钟"
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "30 minutes"
+msgstr "30 分钟"
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "5 minutes"
+msgstr "5 分钟"
+
+#: src/widgets/SettingsDialog.qml:511
+msgid "All files and folders stored in Safe Folder will be permanently deleted. This action cannot be undone."
+msgstr "安全文件夹中的所有文件和文件夹都将被永久删除。此操作无法撤销。"
+
+#: src/main.qml:190 src/widgets/SettingsDialog.qml:489
+msgid "Change"
+msgstr "更改"
+
+#: src/main.qml:168 src/widgets/SettingsDialog.qml:484
+msgid "Change Passphrase"
+msgstr "更改密码短语"
+
+#: src/main.qml:238
+msgid "Current passphrase"
+msgstr "当前密码短语"
+
+#: src/main.qml:239
+msgid "Enter the passphrase you use to unlock Safe Folder."
+msgstr "请输入用于解锁安全文件夹的密码短语。"
+
+#: src/widgets/SettingsDialog.qml:485
+msgid "Enter your current passphrase to set a new one."
+msgstr "输入当前密码短语以设置新的密码短语。"
+
+#: src/widgets/SettingsDialog.qml:431
+msgid "Lock after inactivity"
+msgstr "闲置后锁定"
+
+#: src/widgets/SettingsDialog.qml:472
+msgid "Lock before suspend"
+msgstr "挂起前锁定"
+
+#: src/widgets/SettingsDialog.qml:449
+msgid "Lock the folder when you close the last window."
+msgstr "关闭最后一个窗口时锁定文件夹。"
+
+#: src/widgets/SettingsDialog.qml:448
+msgid "Lock when Pix closes"
+msgstr "关闭 Pix 时锁定"
+
+#: src/widgets/SettingsDialog.qml:460
+msgid "Lock when the session locks"
+msgstr "锁定会话时锁定"
+
+#: src/widgets/SettingsDialog.qml:410
+msgid "Manage automatic locking and your passphrase."
+msgstr "管理自动锁定和密码短语。"
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "Never"
+msgstr "从不"
+
+#: src/main.qml:108
+msgid "Passphrase changed."
+msgstr "密码短语已更改。"
+
+#: src/widgets/SettingsDialog.qml:498
+msgid "Permanently delete all contents and start over without the current passphrase."
+msgstr "永久删除所有内容并重新设置，无需当前密码短语。"
+
+#: src/widgets/SettingsDialog.qml:461
+msgid "Require the passphrase again after unlocking the screen."
+msgstr "解锁屏幕后需重新输入密码短语。"
+
+#: src/widgets/SettingsDialog.qml:502 src/widgets/SettingsDialog.qml:513
+msgid "Reset"
+msgstr "重置"
+
+#: src/widgets/SettingsDialog.qml:497
+msgid "Reset Safe Folder"
+msgstr "重置安全文件夹"
+
+#: src/widgets/SettingsDialog.qml:509
+msgid "Reset Safe Folder?"
+msgstr "重置安全文件夹吗？"
+
+#: src/widgets/SettingsDialog.qml:405
+msgid "Security"
+msgstr "安全"
+
+#: src/widgets/SettingsDialog.qml:432
+msgid "Time since your last interaction with Pix."
+msgstr "自上次操作 Pix 以来的时间。"
+
+#: src/widgets/SettingsDialog.qml:473
+msgid "Try to lock the folder before the computer goes to sleep."
+msgstr "在计算机进入睡眠状态前尝试锁定文件夹。"

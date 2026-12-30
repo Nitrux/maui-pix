@@ -8,10 +8,11 @@ Maui.GridBrowserDelegate
 {
     id: control
 
+    property bool privateImage: false
     property bool fit : false
 
     maskRadius: control.radius
-    draggable: true
+    draggable: !privateImage
 
     tooltipText: model.url.replace("file://", "")
     iconSizeHint: Maui.Style.iconSizes.small
@@ -71,7 +72,16 @@ Maui.GridBrowserDelegate
         {
             id: _iconItem
             iconSource: control.iconSource
-            imageSource: model.thumbnail ?? ""
+            imageSource: control.privateImage ? "" : model.thumbnail ?? ""
+            Component.onCompleted: {
+                if (control.privateImage) {
+                    image.asynchronous = false
+                    image.sourceSize = Qt.size(control.imageWidth, control.imageHeight)
+                    const handle = safeFolder.preview(model.url)
+                    imageSource = handle
+                    safeFolder.releasePreview(handle)
+                }
+            }
 
             highlighted: control.isCurrentItem
             hovered: control.hovered

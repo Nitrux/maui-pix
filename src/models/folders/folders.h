@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QColor>
 #include <QObject>
 
 #include <MauiKit4/Core/mauilist.h>
@@ -23,6 +24,7 @@ private:
 
 public Q_SLOTS:
     void refresh();
+    QString safePreview(const QUrl &handle, QColor background, const QColor &foreground, int size, int iconSize) const;
     QStringList getPreviews(const QString &path);
 
 Q_SIGNALS:

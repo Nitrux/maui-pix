@@ -65,6 +65,7 @@ endif()
 target_link_libraries(${PROJECT_NAME}
     PRIVATE
     MauiKit4
+    pix-safefolder-client
     MauiKit4::FileBrowsing
     MauiKit4::ImageTools
     Qt6::Core

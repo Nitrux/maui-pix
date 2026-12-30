@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: src/main.qml:189
+#: src/main.qml:443
 msgid "About"
 msgstr ""
 
@@ -25,11 +25,11 @@ msgstr ""
 msgid "Add"
 msgstr ""
 
-#: src/widgets/views/Folders/FoldersView.qml:84
+#: src/widgets/views/Folders/FoldersView.qml:83
 msgid "Add new image sources."
 msgstr ""
 
-#: src/view_models/PixMenu.qml:54
+#: src/view_models/PixMenu.qml:55
 msgid "Add to '%1'"
 msgstr ""
 
@@ -37,11 +37,11 @@ msgstr ""
 msgid "Animated"
 msgstr ""
 
-#: src/models/gallery/gallery.cpp:427
+#: src/models/gallery/gallery.cpp:460
 msgid "Another file operation is already running."
 msgstr ""
 
-#: src/main.qml:261 src/view_models/PixGrid.qml:246
+#: src/main.qml:518 src/view_models/PixGrid.qml:247
 msgid "Ascending"
 msgstr ""
 
@@ -100,7 +100,7 @@ msgstr ""
 msgid "Collection"
 msgstr ""
 
-#: src/main.qml:511
+#: src/main.qml:792
 msgid "Collections"
 msgstr ""
 
@@ -108,15 +108,15 @@ msgstr ""
 msgid "Confidence Threshold"
 msgstr ""
 
-#: src/view_models/PixMenu.qml:99
+#: src/view_models/PixMenu.qml:111
 msgid "Copy Path to Clipboard"
 msgstr ""
 
-#: src/models/gallery/gallery.cpp:440
+#: src/models/gallery/gallery.cpp:473
 msgid "Could not delete the selected files."
 msgstr ""
 
-#: src/models/gallery/gallery.cpp:466
+#: src/models/gallery/gallery.cpp:499
 msgid "Could not start deleting the selected files."
 msgstr ""
 
@@ -124,15 +124,15 @@ msgstr ""
 msgid "Create Event"
 msgstr ""
 
-#: src/main.qml:250 src/view_models/PixGrid.qml:234
+#: src/main.qml:507 src/view_models/PixGrid.qml:235
 msgid "Date"
 msgstr ""
 
-#: src/main.qml:322 src/main.qml:656 src/main.qml:657
+#: src/main.qml:571 src/main.qml:944 src/main.qml:945
 msgid "Date (newest)"
 msgstr ""
 
-#: src/main.qml:331 src/main.qml:656 src/main.qml:657
+#: src/main.qml:580 src/main.qml:944 src/main.qml:945
 msgid "Date (oldest)"
 msgstr ""
 
@@ -144,7 +144,7 @@ msgstr ""
 msgid "Delete Image"
 msgstr ""
 
-#: src/main.qml:271 src/view_models/PixGrid.qml:255
+#: src/main.qml:528 src/view_models/PixGrid.qml:256
 msgid "Descending"
 msgstr ""
 
@@ -156,7 +156,7 @@ msgstr ""
 msgid "Make text in images selectable."
 msgstr ""
 
-#: src/main.cpp:119 src/main.cpp:120
+#: src/main.cpp:122 src/main.cpp:123
 msgid "Developer"
 msgstr ""
 
@@ -172,7 +172,7 @@ msgstr ""
 msgid "Manage image tags."
 msgstr ""
 
-#: src/view_models/PixMenu.qml:71
+#: src/view_models/PixMenu.qml:81
 msgid "Edit"
 msgstr ""
 
@@ -204,7 +204,7 @@ msgstr ""
 msgid "Focus Tag Bar"
 msgstr ""
 
-#: src/widgets/views/Folders/FoldersView.qml:195
+#: src/widgets/views/Folders/FoldersView.qml:256
 msgid "Folder is empty!"
 msgstr ""
 
@@ -220,7 +220,7 @@ msgstr ""
 msgid "GPS Tags"
 msgstr ""
 
-#: src/main.qml:502
+#: src/main.qml:783
 msgid "Gallery"
 msgstr ""
 
@@ -228,7 +228,7 @@ msgstr ""
 msgid "General"
 msgstr ""
 
-#: src/view_models/PixMenu.qml:83
+#: src/view_models/PixMenu.qml:94
 msgid "Go to Folder"
 msgstr ""
 
@@ -280,7 +280,7 @@ msgstr ""
 msgid "Image Preprocessing"
 msgstr ""
 
-#: src/view_models/PixGrid.qml:146
+#: src/view_models/PixGrid.qml:147
 msgid "Image Text (OCR)"
 msgstr ""
 
@@ -316,7 +316,7 @@ msgstr ""
 msgid "Loop"
 msgstr ""
 
-#: src/view_models/PixGrid.qml:177
+#: src/view_models/PixGrid.qml:178
 msgid "M"
 msgstr ""
 
@@ -328,23 +328,23 @@ msgstr ""
 msgid "Message"
 msgstr ""
 
-#: src/main.qml:232 src/view_models/PixGrid.qml:214
+#: src/main.qml:489 src/view_models/PixGrid.qml:215
 msgid "Modified"
 msgstr ""
 
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Modified (newest)"
 msgstr ""
 
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Modified (oldest)"
 msgstr ""
 
-#: src/main.qml:304 src/main.qml:656
+#: src/main.qml:553 src/main.qml:944
 msgid "Name (A-Z)"
 msgstr ""
 
-#: src/main.qml:313 src/main.qml:656
+#: src/main.qml:562 src/main.qml:944
 msgid "Name (Z-A)"
 msgstr ""
 
@@ -352,7 +352,7 @@ msgstr ""
 msgid "Next Image"
 msgstr ""
 
-#: src/widgets/views/Folders/FoldersView.qml:83
+#: src/widgets/views/Folders/FoldersView.qml:82
 msgid "No Folders!"
 msgstr ""
 
@@ -369,17 +369,17 @@ msgstr ""
 msgid "No Tags!"
 msgstr ""
 
-#: src/widgets/views/Folders/FoldersView.qml:218
-msgid "No images."
+#: src/widgets/views/Folders/FoldersView.qml:279
+msgid "%1 image"
 msgid_plural "%1 images"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/models/gallery/gallery.cpp:231
+#: src/models/gallery/gallery.cpp:232
 msgid "No sources found to scan."
 msgstr ""
 
-#: src/widgets/views/Folders/FoldersView.qml:83
+#: src/widgets/views/Folders/FoldersView.qml:82
 msgid "Nothing Here!"
 msgstr ""
 
@@ -407,7 +407,7 @@ msgstr ""
 msgid "Open images"
 msgstr ""
 
-#: src/main.cpp:115
+#: src/main.cpp:118
 msgid "Organize, browse, and edit your images."
 msgstr ""
 
@@ -435,7 +435,7 @@ msgstr ""
 msgid "Pictures"
 msgstr ""
 
-#: src/main.cpp:113
+#: src/main.cpp:116
 msgid "Pix"
 msgstr ""
 
@@ -455,7 +455,7 @@ msgstr ""
 msgid "Preview Bar"
 msgstr ""
 
-#: src/view_models/PixGrid.qml:158
+#: src/view_models/PixGrid.qml:159
 msgid "Preview Size"
 msgstr ""
 
@@ -471,7 +471,7 @@ msgstr ""
 msgid "Reload"
 msgstr ""
 
-#: src/view_models/PixMenu.qml:108
+#: src/view_models/PixMenu.qml:121
 msgid "Remove"
 msgstr ""
 
@@ -479,7 +479,7 @@ msgstr ""
 msgid "Restart after the last image."
 msgstr ""
 
-#: src/view_models/PixGrid.qml:170
+#: src/view_models/PixGrid.qml:171
 msgid "S"
 msgstr ""
 
@@ -512,27 +512,25 @@ msgstr ""
 msgid "Search Selected Text on Google..."
 msgstr ""
 
-#: src/main.qml:68 src/widgets/views/CollectionView.qml:117
+#: src/main.qml:319 src/widgets/views/CollectionView.qml:117
 msgid "Search collections"
 msgstr ""
 
-#: src/view_models/PixGrid.qml:107 src/widgets/views/Tags/TagsSidebar.qml:95
+#: src/view_models/PixGrid.qml:108 src/widgets/views/Tags/TagsSidebar.qml:95
 msgid "Search image"
 msgid_plural "Search %1 images"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/main.qml:66 src/main.qml:68 src/main.qml:69
-#: src/widgets/views/CollectionView.qml:117
-#: src/widgets/views/Gallery/GalleryView.qml:57
+#: src/main.qml:317 src/main.qml:319 src/main.qml:320 src/widgets/views/CollectionView.qml:117 src/widgets/views/Gallery/GalleryView.qml:57
 msgid "Search pictures"
 msgstr ""
 
-#: src/main.qml:66
+#: src/main.qml:317
 msgid "Search tags"
 msgstr ""
 
-#: src/view_models/PixMenu.qml:32
+#: src/view_models/PixMenu.qml:33
 msgid "Select"
 msgstr ""
 
@@ -549,11 +547,11 @@ msgstr ""
 msgid "Selection Mode"
 msgstr ""
 
-#: src/main.qml:182 src/widgets/AppView.qml:67
+#: src/main.qml:436 src/widgets/AppView.qml:67
 msgid "Settings"
 msgstr ""
 
-#: src/main.qml:175 src/widgets/ShortcutsDialog.qml:26
+#: src/main.qml:429 src/widgets/ShortcutsDialog.qml:26
 msgid "Shortcuts"
 msgstr ""
 
@@ -589,19 +587,19 @@ msgstr ""
 msgid "Single Word"
 msgstr ""
 
-#: src/main.qml:241 src/view_models/PixGrid.qml:224
+#: src/main.qml:498 src/view_models/PixGrid.qml:225
 msgid "Size"
 msgstr ""
 
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Size (largest)"
 msgstr ""
 
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Size (smallest)"
 msgstr ""
 
-#: src/view_models/PixGrid.qml:159
+#: src/view_models/PixGrid.qml:160
 msgid "Size of the thumbnails in the collection views."
 msgstr ""
 
@@ -609,7 +607,7 @@ msgstr ""
 msgid "Slide Interval"
 msgstr ""
 
-#: src/main.qml:209 src/main.qml:290 src/main.qml:646
+#: src/main.qml:474 src/main.qml:547 src/main.qml:934
 msgid "Sort"
 msgstr ""
 
@@ -617,7 +615,7 @@ msgstr ""
 msgid "Sources"
 msgstr ""
 
-#: src/widgets/SelectionBar.qml:53
+#: src/widgets/SelectionBar.qml:64
 msgid "Tag"
 msgstr ""
 
@@ -629,8 +627,7 @@ msgstr ""
 msgid "Tagged"
 msgstr ""
 
-#: src/main.qml:520 src/models/folders/placesmodel.cpp:54
-#: src/models/folders/placesmodel.cpp:134
+#: src/main.qml:801 src/models/folders/placesmodel.cpp:54 src/models/folders/placesmodel.cpp:134
 msgid "Tags"
 msgstr ""
 
@@ -658,23 +655,23 @@ msgstr ""
 msgid "The image was modified"
 msgstr ""
 
-#: src/widgets/views/Folders/FoldersView.qml:196
-msgid "There're no images in this folder. %1"
+#: src/widgets/views/Folders/FoldersView.qml:257
+msgid "There're no images in this folder."
 msgstr ""
 
 #: src/widgets/views/Tags/TagsView.qml:28
 msgid "There're no pics associated with the tag"
 msgstr ""
 
-#: src/main.qml:223 src/view_models/PixGrid.qml:205
+#: src/main.qml:480 src/view_models/PixGrid.qml:206
 msgid "Title"
 msgstr ""
 
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Title (A-Z)"
 msgstr ""
 
-#: src/main.qml:657
+#: src/main.qml:945
 msgid "Title (Z-A)"
 msgstr ""
 
@@ -682,7 +679,7 @@ msgstr ""
 msgid "Toggle Slideshow"
 msgstr ""
 
-#: src/widgets/views/Folders/FoldersView.qml:84
+#: src/widgets/views/Folders/FoldersView.qml:83
 msgid "Try something different."
 msgstr ""
 
@@ -690,7 +687,7 @@ msgstr ""
 msgid "Vectors"
 msgstr ""
 
-#: src/widgets/AppView.qml:249 src/widgets/SelectionBar.qml:45
+#: src/widgets/AppView.qml:249 src/widgets/SelectionBar.qml:47
 msgid "View"
 msgstr ""
 
@@ -706,11 +703,11 @@ msgstr ""
 msgid "Word"
 msgstr ""
 
-#: src/view_models/PixGrid.qml:185
+#: src/view_models/PixGrid.qml:186
 msgid "X"
 msgstr ""
 
-#: src/view_models/PixGrid.qml:193
+#: src/view_models/PixGrid.qml:194
 msgid "XL"
 msgstr ""
 
@@ -718,6 +715,198 @@ msgstr ""
 msgid "You can create new tags to organize your gallery"
 msgstr ""
 
-#: src/main.cpp:117
+#: src/main.cpp:120
 msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr ""
+
+#: src/main.qml:145
+msgid "Close Pix anyway?"
+msgstr ""
+
+#: src/main.qml:273
+msgid "Confirm passphrase"
+msgstr ""
+
+#: src/main.qml:190
+msgid "Create"
+msgstr ""
+
+#: src/main.qml:274
+msgid "Enter the same passphrase again."
+msgstr ""
+
+#: src/main.qml:256
+msgid "Enter your Safe Folder passphrase."
+msgstr ""
+
+#: src/main.qml:169
+msgid "If you forget your passphrase, you may permanently lose access to your files."
+msgstr ""
+
+#: src/main.qml:53
+msgid "Install gocryptfs and FUSE 3 to use Safe Folder."
+msgstr ""
+
+#: src/main.qml:215
+msgid "Keep your passphrase safe"
+msgstr ""
+
+#: src/main.qml:108
+msgid "Move complete."
+msgstr ""
+
+#: src/view_models/PixMenu.qml:71 src/widgets/SelectionBar.qml:55
+msgid "Move out of Safe Folder"
+msgstr ""
+
+#: src/view_models/PixMenu.qml:71 src/widgets/SelectionBar.qml:55
+msgid "Move to Safe Folder"
+msgstr ""
+
+#: src/main.qml:227
+msgid "Moving files to Safe Folder may leave behind previously generated thumbnails, search index entries, or copies created by other applications."
+msgstr ""
+
+#: src/main.qml:255
+msgid "Passphrase"
+msgstr ""
+
+#: src/main.qml:146
+msgid "Pix cannot verify that Safe Folder is locked. Its files may remain accessible after Pix closes."
+msgstr ""
+
+#: src/main.qml:49
+msgid "Pix could not verify the Safe Folder mount."
+msgstr ""
+
+#: src/main.qml:226
+msgid "Protecting your privacy"
+msgstr ""
+
+#: src/main.qml:49 src/main.qml:53 src/main.qml:95 src/main.qml:102 src/main.qml:108 src/models/folders/folders.cpp:54 src/widgets/SettingsDialog.qml:409 src/widgets/SettingsDialog.qml:424 src/widgets/views/Folders/FoldersView.qml:219
+msgid "Safe Folder"
+msgstr ""
+
+#: src/main.qml:168
+msgid "Set up Safe Folder"
+msgstr ""
+
+#: src/main.qml:190
+msgid "Unlock"
+msgstr ""
+
+#: src/main.qml:168
+msgid "Unlock Safe Folder"
+msgstr ""
+
+#: src/main.qml:256
+msgid "Use a unique passphrase of at least 12 characters."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "1 hour"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "1 minute"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "15 minutes"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "30 minutes"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "5 minutes"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:511
+msgid "All files and folders stored in Safe Folder will be permanently deleted. This action cannot be undone."
+msgstr ""
+
+#: src/main.qml:190 src/widgets/SettingsDialog.qml:489
+msgid "Change"
+msgstr ""
+
+#: src/main.qml:168 src/widgets/SettingsDialog.qml:484
+msgid "Change Passphrase"
+msgstr ""
+
+#: src/main.qml:238
+msgid "Current passphrase"
+msgstr ""
+
+#: src/main.qml:239
+msgid "Enter the passphrase you use to unlock Safe Folder."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:485
+msgid "Enter your current passphrase to set a new one."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:431
+msgid "Lock after inactivity"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:472
+msgid "Lock before suspend"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:449
+msgid "Lock the folder when you close the last window."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:448
+msgid "Lock when Pix closes"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:460
+msgid "Lock when the session locks"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:410
+msgid "Manage automatic locking and your passphrase."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:440
+msgid "Never"
+msgstr ""
+
+#: src/main.qml:108
+msgid "Passphrase changed."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:498
+msgid "Permanently delete all contents and start over without the current passphrase."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:461
+msgid "Require the passphrase again after unlocking the screen."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:502 src/widgets/SettingsDialog.qml:513
+msgid "Reset"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:497
+msgid "Reset Safe Folder"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:509
+msgid "Reset Safe Folder?"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:405
+msgid "Security"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:432
+msgid "Time since your last interaction with Pix."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:473
+msgid "Try to lock the folder before the computer goes to sleep."
 msgstr ""
